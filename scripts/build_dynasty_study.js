@@ -352,8 +352,25 @@ function validate(src, map) {
     if (it.map !== undefined) checkMapTarget(at, it.map, map, err);
   }
   for (const id of Object.keys(src.works)) if (!citedWorks.has(id)) err(`works.${id}`, 'registered here but never cited');
+  checkDateWording(src, err);
   checkChapterPages(src, err);
   return { errors, works, citedWorks };
+}
+
+function checkDateWording(src, err) {
+  const walk = (where, v) => {
+    if (typeof v === 'string') {
+      const preGregorian = (y) => Number(y) < 1582;
+      if (v.includes('公历') && [...v.matchAll(/(前?)(\d+)年/g)].some((m) => m[1] || preGregorian(m[2]))) {
+        err(where, `“公历” in “${v.slice(0, 40)}…”: before 1582 write 折算年份 for years and 儒略历 for day dates`);
+      }
+      for (const m of v.matchAll(/(前?)(\d+)年(\d+)月(\d+)日/g)) {
+        if ((m[1] || preGregorian(m[2])) && !v.slice(Math.max(0, m.index - 3), m.index).includes('儒略历')) err(where, `day date ${m[0]} before 1582 must say 儒略历`);
+      }
+    } else if (Array.isArray(v)) v.forEach((x, i) => walk(`${where}[${i}]`, x));
+    else if (v && typeof v === 'object') for (const [k, x] of Object.entries(v)) walk(`${where}.${k}`, x);
+  };
+  for (const name of ['regimes', 'persons', 'successions', 'periods', 'items']) for (const x of src[name]) walk(`${name}.${x.id}`, x);
 }
 
 function checkChapterPages(src, err) {

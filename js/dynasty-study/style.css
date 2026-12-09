@@ -393,25 +393,51 @@
   outline: 2px solid var(--ds-red);
 }
 
-.ds-bar-within {
-  z-index: 1;
-  border-color: var(--ds-red);
-  background: #e7c2b4;
+.ds-bar.is-narrow {
+  overflow: visible;
 }
 
-.ds-within-label {
+.ds-bar.is-narrow .ds-bar-label {
   position: absolute;
+  top: 0;
+  left: calc(100% + 3px);
+  padding: 0 4px;
+  border-radius: 3px;
+  background: rgba(255, 253, 248, 0.92);
+}
+
+.ds-bar.ds-within {
   z-index: 2;
+  overflow: visible;
+  border: 0;
+  background: none;
+}
+
+.ds-within-fill {
+  position: absolute;
+  inset: 0;
+  border: 1px solid var(--ds-red);
+  border-radius: 4px;
+  background: #d9826d;
+}
+
+.ds-within-text {
+  position: absolute;
   top: 1px;
-  padding: 0 5px;
+  left: calc(100% + 3px);
+  padding: 0 4px;
   border-radius: 3px;
   font-family: var(--ds-serif);
   font-size: 12px;
   line-height: 16px;
   white-space: nowrap;
-  color: #fff;
-  background: var(--ds-red);
-  pointer-events: none;
+  color: var(--ds-red);
+  background: rgba(255, 253, 248, 0.92);
+}
+
+.ds-bar.ds-within:hover .ds-within-text,
+.ds-bar.ds-within:focus-visible .ds-within-text {
+  text-decoration: underline;
 }
 
 .ds-bar-label {

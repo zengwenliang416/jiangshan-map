@@ -24,7 +24,7 @@ NODE_USE_ENV_PROXY=1 node scripts/verify_dynasty_study_pages.js   # 联网核实
 
 ## 约定
 
-- **年份**：公元前为负数，没有公元 0 年。日期对象为 `{ year, precision, calendar?, shifted? }`。`precision` 取 `exact`（确年）、`approx`（约数）、`proposed`（断代工程等拟定年）或 `traditional`（只知传世次序，`year` 为 `null`）。`calendar` 记原历日；`shifted: true` 表示 `year` 是把农历岁末日期折算成公历后的年份，与按农历年编排的年表（如《资治通鉴》）可能差一年。前一任止年与后一任起年因此差一年时，两头都要写 `calendar`（如唐高宗止于弘道元年十二月丁巳、683年12月27日，中宗起于同月甲子、684年1月3日），构建会检查。
+- **年份**：公元前为负数，没有公元 0 年。日期对象为 `{ year, precision, calendar?, shifted? }`。`precision` 取 `exact`（确年）、`approx`（约数）、`proposed`（断代工程等拟定年）或 `traditional`（只知传世次序，`year` 为 `null`）。`calendar` 记原历日。`year` 一律是折算年份（公元纪年），`shifted: true` 表示原历日在农历岁末、折算年份已入次年，与按农历年编排的年表（如《资治通鉴》）可能差一年。写到具体日子时一律注明儒略历（干支日按连续日推算），不写“公历”，例如唐高宗止于弘道元年十二月丁巳（儒略历683年12月27日），中宗起于同月甲子（儒略历684年1月3日）。前一任止年与后一任起年因此差一年时，两头都要写 `calendar`，构建会检查。
 - **交接顺序**：`line` 是交接所在的帝系线，通常等于 `regime`；武周这类插在别国世系中的政权，其交接事件挂在母政权的线上（`regime: "wuzhou"`, `line: "tang"`）。同一条线上的事件按文件顺序排列，`order` 从 1 连续编号，`id` 为 `<line>:<order>`。同年交接靠这个顺序区分，不靠日期排序。
 - **交接性质** `kind`：`accession`（即位）、`restoration`（复位，须在同线上有此人更早的一次在位）、`proclaim`（已在位者称帝或建新国号）、`irregular`（短暂拥立、篡立、并立自立）、`regency`（摄政、称制、监国）。
 - **收录口径** `inclusion`：`continuous` 表示按通行年表收录，各次在位的年份首尾相接、覆盖政权起止。构建只检查年份有没有断档，查不出同一年内被漏掉的短暂在位者，所以它不等于名单已核实完整。`selected` 只收考点君主，`span` 只画起止、不收君主。
