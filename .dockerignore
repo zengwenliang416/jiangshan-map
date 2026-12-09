@@ -1,5 +1,7 @@
 .git
 .github
+.woodpecker
+ops
 .worktrees
 docs
 issues

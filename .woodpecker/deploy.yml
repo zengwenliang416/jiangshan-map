@@ -1,0 +1,25 @@
+labels:
+  location: production-80
+  repo: zengwenliang416/jiangshan-map
+
+when:
+  - event: push
+    branch: main
+    path:
+      exclude:
+        - "**/*.md"
+  - event: manual
+    branch: main
+
+concurrency:
+  limit: 1
+  group: jiangshan-map-production-80
+
+steps:
+  - name: deploy
+    image: docker:29-cli
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+    commands:
+      - apk add --no-cache bash
+      - bash ops/woodpecker/deploy.sh
