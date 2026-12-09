@@ -174,29 +174,31 @@
 
     // ---------------------------------------------------------------- entry / exit
 
-    // opts.dynastyId starts a history round of the cards tied to that dynasty;
-    // opts.panel === 'dynasty' opens the 朝代脉络 panel instead of the board.
-    // `intent` comes from _openStudy (js/app.js); a stale intent never changes the screen.
-    openStudy(opts = {}, intent = null) {
+    // Called by _openStudy (js/app.js) with its mode intent. opts.dynastyId starts a history round of
+    // the cards tied to that dynasty; opts.panel === 'dynasty' opens the 朝代脉络 panel instead.
+    // Nothing on screen changes until everything is loaded and _commitModeIntent agrees.
+    openStudy(opts, intent) {
       if (opts.panel === 'dynasty') return this.openDynastyStudy(opts, intent);
       return this._studyEnsureAssets().then((ok) => {
-        if (intent && !this._isModeIntent(intent)) return false;
-        if (intent) this._settleModeIntent(intent, !ok);
-        if (!ok) return false;
-        this.closeDynastyStudy();
-        let back = null;
-        if (this.challenge && this.challenge.variant !== 'study') {
-          back = this._preChallengeView;
-          this.stopChallenge(true);
-        }
-        if (!this.challenge) this._studyBegin(back);
-        if (opts.dynastyId) {
-          this._studyStartRun({ choice: 'history', count: 40, dynastyId: opts.dynastyId });
-        } else {
-          this._studyShow('start');
-        }
-        return true;
+        if (!this._isModeIntent(intent)) return false;
+        if (!ok) return !this._settleModeIntent(intent, true);
+        return this._commitModeIntent(intent, () => this._studyEnter(opts));
       });
+    }
+
+    _studyEnter(opts) {
+      this.closeDynastyStudy();
+      let back = null;
+      if (this.challenge && this.challenge.variant !== 'study') {
+        back = this._preChallengeView;
+        this.stopChallenge(true);
+      }
+      if (!this.challenge) this._studyBegin(back);
+      if (opts.dynastyId) {
+        this._studyStartRun({ choice: 'history', count: 40, dynastyId: opts.dynastyId });
+      } else {
+        this._studyShow('start');
+      }
     }
 
     // `back` is the map to return to on exit: the one saved before 舆图小试 when switching from it.
@@ -1965,18 +1967,25 @@
           else if (g.type === 'MultiPolygon') out.areas.push(...g.coordinates.flat());
         }
         const rivers = (this.hydroData && this.hydroData.rivers) || [];
+        out.missing = 0;
         for (const hr of props.hydroRefs || []) {
           const r = rivers[hr.index];
-          if (r && r.name === hr.name && this._isHydroVisible(r, year)) out.lines.push(...r.lines);
+          if (!r || r.name !== hr.name) out.missing++;
+          else if (this._isHydroVisible(r, year)) out.lines.push(...r.lines);
         }
         for (const code of props.provinceCodes || []) {
           const p = this.provinces.find((x) => x.code === code);
           if (p) out.areas.push(...p.rings.flat());
+          else out.missing++;
         }
         const nested = depth < 2 ? (props.refs || []).map((r) => this._studyResolve({ kind: 'study-geo', ref: r }, year, depth + 1)) : [];
         return Promise.all(nested).then((parts) => {
           for (const p of parts) {
-            if (!p) continue;
+            if (!p) {
+              out.missing++;
+              continue;
+            }
+            out.missing += p.missing || 0;
             out.points.push(...p.points);
             out.lines.push(...p.lines);
             out.areas.push(...p.areas);
@@ -2192,8 +2201,9 @@
     renderStudyGeoMenu() {
       const list = this._id('study-geo-layer-list');
       const note = this._id('study-geo-layer-note');
-      return Promise.all([this._studyLoadCss(), this._studyGeoModule()]).then(
-        ([, layers]) => {
+      return Promise.all([this._studyLoadCss(), this._studyGeoModule()])
+        .then(([cssOk, layers]) => {
+          if (!cssOk) throw new Error('study_mode.css failed to load');
           const current = this._geoLayerChoice || '';
           const chip = (value, label) =>
             `<label class="layer-chip"><input type="radio" name="study-geo-layer" value="${escHtml(value)}"${value === current ? ' checked' : ''} /><span>${escHtml(label)}</span></label>`;
@@ -2201,28 +2211,32 @@
           list.onchange = (e) => {
             if (e.target.name === 'study-geo-layer') this.setStudyGeoLayer(e.target.value || null);
           };
-          this._renderStudyGeoNote(layers);
+          note.onclick = (e) => {
+            if (e.target.closest('[data-geo-retry]')) this._drawStudyGeoLayer();
+          };
+          this._setStudyGeoNote(current ? null : '');
+          if (current) this._drawStudyGeoLayer();
           if (this.locale === 'zh-tw') this._applyZhHantDom(list.parentElement);
           const checked = list.querySelector('input:checked');
           if (checked) checked.focus();
           return true;
-        },
-        () => {
-          note.textContent = this._zh('开放地理图层加载失败，请检查网络后重试。');
-          note.classList.remove('is-hidden');
+        })
+        .catch(() => {
+          this._setStudyGeoNote(escHtml('图层目录加载失败，可能是网络或服务器暂时不可用。再点「选择图层…」重试。'));
           return false;
-        }
-      );
+        });
     }
 
-    _renderStudyGeoNote(layers) {
+    // html === '' hides the note; null leaves it as it is.
+    _setStudyGeoNote(html) {
       const note = this._id('study-geo-layer-note');
-      const layer = this._geoLayerChoice && layers[this._geoLayerChoice];
-      if (!layer) {
-        note.classList.add('is-hidden');
-        note.innerHTML = '';
-        return;
-      }
+      if (html === null) return;
+      note.innerHTML = html;
+      note.classList.toggle('is-hidden', !html);
+      if (html && this.locale === 'zh-tw') this._applyZhHantDom(note);
+    }
+
+    _studyGeoNoteHtml(layer, missing) {
       const ungraded = layer.schematic || !layer.grading || layer.grading.mode === 'none';
       const sources = layer.sources
         .map((s) =>
@@ -2231,17 +2245,16 @@
             : escHtml(s.attribution || s.title)
         )
         .join(' ');
-      note.innerHTML =
+      return (
         `<b>${escHtml(layer.label)}</b>：${escHtml(layer.description)}` +
         `<br>${ungraded ? '示意图层，不作精确判分。' : `仅供看图，不在此处判分；精度约 ${escHtml(String(layer.precisionKm))} km。`}` +
-        `<br>来源：${sources}`;
-      note.classList.remove('is-hidden');
-      if (this.locale === 'zh-tw') this._applyZhHantDom(note);
+        (missing ? `<br><b>有 ${missing} 处引用的数据没有找到，这些要素没有画出。</b>` : '') +
+        `<br>来源：${sources}`
+      );
     }
 
     setStudyGeoLayer(id) {
       this._geoLayerChoice = id;
-      this._studyGeoModule().then((layers) => this._renderStudyGeoNote(layers));
       return this._drawStudyGeoLayer();
     }
 
@@ -2251,27 +2264,54 @@
       if (g) g.classList.toggle('is-hidden', Boolean(this.challenge));
     }
 
+    // Only the latest request for the chosen layer may draw or set the note.
     _drawStudyGeoLayer() {
       const g = this._id('grp-study-geo');
       const id = this._geoLayerChoice;
       const token = (this._geoDrawToken = (this._geoDrawToken || 0) + 1);
+      const current = () => token === this._geoDrawToken;
       g.innerHTML = '';
       this._syncStudyGeoOverlay();
-      if (!id) return Promise.resolve(0);
+      if (!id) {
+        this._setStudyGeoNote('');
+        return Promise.resolve(0);
+      }
       const year = this.year;
-      return this._studyGeoLayer(id).then(({ fc }) =>
-        Promise.all((fc.features || []).map((f) => this._studyResolve({ kind: 'study-geo', ref: `${id}:${f.id}` }, year))).then(
-          (resolved) => {
-            if (token !== this._geoDrawToken) return 0;
-            const sink = { drawnPoints: [], drawnCount: 0, year };
-            let drawn = 0;
-            for (const r of resolved) if (r && this._studyDrawResolved(r, {}, 'context', sink, g)) drawn++;
-            this._rescaleSvgTypography();
-            if (this.locale === 'zh-tw') this._applyZhHantDom(g);
-            return drawn;
-          }
-        )
-      );
+      return this._studyGeoModule()
+        .then((layers) => {
+          const layer = layers[id];
+          if (current()) this._setStudyGeoNote(`正在加载「${escHtml(layer.label)}」…`);
+          return this._studyGeoLayer(id).then(({ fc }) => {
+            const features = fc.features || [];
+            return Promise.all(features.map((f) => this._studyResolve({ kind: 'study-geo', ref: `${id}:${f.id}` }, year))).then(
+              (resolved) => {
+                if (!current()) return 0;
+                const sink = { drawnPoints: [], drawnCount: 0, year };
+                let drawn = 0;
+                let missing = 0;
+                for (const r of resolved) {
+                  if (!r) missing++;
+                  else {
+                    missing += r.missing || 0;
+                    if (this._studyDrawResolved(r, {}, 'context', sink, g)) drawn++;
+                  }
+                }
+                this._rescaleSvgTypography();
+                if (this.locale === 'zh-tw') this._applyZhHantDom(g);
+                this._setStudyGeoNote(this._studyGeoNoteHtml(layer, missing));
+                return drawn;
+              }
+            );
+          });
+        })
+        .catch(() => {
+          if (!current()) return 0;
+          g.innerHTML = '';
+          this._setStudyGeoNote(
+            `${escHtml('这一层加载失败，可能是网络或服务器暂时不可用。')}<button type="button" class="layers-pop-retry" data-geo-retry>重试</button>`
+          );
+          return 0;
+        });
     }
 
     // ---------------------------------------------------------------- 朝代脉络 host
@@ -2308,26 +2348,30 @@
       return index;
     }
 
-    openDynastyStudy(opts = {}, intent = null) {
-      const stale = () => intent && !this._isModeIntent(intent);
-      const fail = () => {
-        if (intent) this._settleModeIntent(intent, true);
-        return false;
-      };
+    openDynastyStudy(opts, intent) {
+      const fail = () => !this._settleModeIntent(intent, true);
       if (this._dynastyHost) {
-        if (intent) this._settleModeIntent(intent, false);
+        this._settleModeIntent(intent, false);
         return Promise.resolve(true);
       }
       return Promise.all([this._studyEnsureAssets(), this._studyImport(DYNASTY_ENTRY)]).then(
         ([ok, mod]) => {
-          if (stale()) return false;
+          if (!this._isModeIntent(intent)) return false;
           if (!ok || typeof mod.mountDynastyStudy !== 'function') return fail();
-          if (intent) this._settleModeIntent(intent, false);
-          if (this.challenge) this.stopChallenge();
-          this._mountDynastyHost(mod, opts);
-          return true;
+          const view = this._prepareDynastyView(mod, opts);
+          return view.ready.then(
+            () => {
+              if (this._commitModeIntent(intent, () => this._revealDynastyView(view))) return true;
+              this._discardDynastyView(view);
+              return false;
+            },
+            () => {
+              this._discardDynastyView(view);
+              return this._isModeIntent(intent) ? fail() : false;
+            }
+          );
         },
-        () => (stale() ? false : fail())
+        () => (this._isModeIntent(intent) ? fail() : false)
       );
     }
 
@@ -2342,10 +2386,52 @@
       });
     }
 
-    _mountDynastyHost(mod, opts) {
+    // The view mounts in its own box while the host is laid out but invisible, so the current
+    // screen stays usable until its data and styles have loaded.
+    _prepareDynastyView(mod, opts) {
       const host = this._id('dynasty-study-host');
       const cur = this.dynasties[this.dynastyIdx];
+      const box = document.createElement('div');
+      box.className = 'dynasty-mount is-preparing';
+      host.appendChild(box);
       host.classList.remove('is-hidden');
+      host.classList.add('is-preparing');
+      let dispose = null;
+      try {
+        dispose = mod.mountDynastyStudy({
+          container: box,
+          initialDynastyId: opts.initialDynastyId || (cur && cur.key),
+          onMapFocus: (target) => this._dynastyMapFocus(target),
+          onPractice: ({ dynastyId }) => {
+            if (this.canPracticeDynasty(dynastyId)) this._openStudy({ dynastyId });
+          },
+          canPractice: (dynastyId) => this.canPracticeDynasty(dynastyId),
+        });
+      } catch (err) {
+        return { box, dispose: null, ready: Promise.reject(err) };
+      }
+      const ready =
+        dispose.ready && typeof dispose.ready.then === 'function'
+          ? dispose.ready
+          : Promise.reject(new Error('mountDynastyStudy returned no dispose.ready'));
+      return { box, dispose, ready };
+    }
+
+    _discardDynastyView(view) {
+      if (view.dispose) view.dispose();
+      view.box.remove();
+      const host = this._id('dynasty-study-host');
+      if (!this._dynastyHost && !host.querySelector('.dynasty-mount')) {
+        host.classList.add('is-hidden');
+        host.classList.remove('is-preparing');
+      }
+    }
+
+    _revealDynastyView(view) {
+      if (this.challenge) this.stopChallenge();
+      const host = this._id('dynasty-study-host');
+      host.classList.remove('is-hidden', 'is-preparing');
+      view.box.classList.remove('is-preparing');
       const body = this._id('workspace-body');
       if (body) body.classList.add('is-dynasty-open');
       host.onkeydown = (e) => {
@@ -2354,26 +2440,7 @@
           this.closeDynastyStudy();
         }
       };
-      let dispose;
-      try {
-        dispose = mod.mountDynastyStudy({
-          container: host,
-          initialDynastyId: opts.initialDynastyId || (cur && cur.key),
-          onMapFocus: (target) => this._dynastyMapFocus(target),
-          onPractice: ({ dynastyId }) => {
-            if (!this.canPracticeDynasty(dynastyId)) return;
-            this._openStudy({ dynastyId });
-          },
-          canPractice: (dynastyId) => this.canPracticeDynasty(dynastyId),
-        });
-      } catch (err) {
-        host.classList.add('is-hidden');
-        host.onkeydown = null;
-        host.innerHTML = '';
-        if (body) body.classList.remove('is-dynasty-open');
-        throw err;
-      }
-      this._dynastyHost = { dispose };
+      this._dynastyHost = view;
       this._id('act-dynasty-return').onclick = () => this.returnToDynastyStudy();
       this._syncDynastyTriggerUi();
     }
@@ -2426,13 +2493,13 @@
 
     closeDynastyStudy() {
       if (!this._dynastyHost) return false;
-      const host = this._dynastyHost;
+      const view = this._dynastyHost;
       this._dynastyHost = null;
-      host.dispose();
+      view.dispose();
+      view.box.remove();
       const el = this._id('dynasty-study-host');
-      el.classList.add('is-hidden');
       el.onkeydown = null;
-      el.innerHTML = '';
+      el.classList.add(el.querySelector('.dynasty-mount') ? 'is-preparing' : 'is-hidden');
       const ret = this._id('act-dynasty-return');
       ret.classList.add('is-hidden');
       ret.onclick = null;

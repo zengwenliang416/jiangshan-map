@@ -938,7 +938,19 @@
       this._id('act-mode-entry-retry').classList.toggle('is-hidden', state !== 'error');
     }
 
-    // Leaving a 舆图小试 round that has answers asks first, so its score is never dropped silently.
+    // Every mode switch ends here, once the target is fully loaded: the request must still be the
+    // latest, and a 舆图小试 round is confirmed against the answers it has at this moment.
+    _commitModeIntent(intent, enter) {
+      if (!this._isModeIntent(intent)) return false;
+      if (!this._confirmLeaveChallenge()) {
+        this._cancelModeIntent();
+        return false;
+      }
+      this._settleModeIntent(intent, false);
+      enter();
+      return true;
+    }
+
     _confirmLeaveChallenge() {
       const q = this.challenge;
       if (!q || q.variant === 'study' || q.finished) return true;
@@ -960,10 +972,11 @@
       if (!intent) return this._modeIntent.pending;
       this._showModeStatus('loading');
       intent.pending = Promise.all([this._ensureQuiz(), this._ensureGenealogy()]).then(([quizOk, genOk]) => {
-        const ok = Boolean(quizOk && genOk);
-        if (!this._settleModeIntent(intent, !ok)) return false;
-        if (ok && !this.challenge) this.startChallenge(opts);
-        return ok;
+        if (!this._isModeIntent(intent)) return false;
+        if (!quizOk || !genOk) return !this._settleModeIntent(intent, true);
+        return this._commitModeIntent(intent, () => {
+          if (!this.challenge) this.startChallenge(opts);
+        });
       });
       return intent.pending;
     }
@@ -11661,15 +11674,18 @@
           this._closeMorePopover();
         });
         const studyBtn = this._id('act-more-study');
-        if (studyBtn) {
-          studyBtn.addEventListener('click', () => {
-            if (this._confirmLeaveChallenge()) this._openStudy();
-          });
-        }
+        if (studyBtn) studyBtn.addEventListener('click', () => this._openStudy());
         const geoBtn = this._id('act-study-geo-load');
-        if (geoBtn) {
+        const geoNote = this._id('study-geo-layer-note');
+        if (geoBtn && geoNote) {
           geoBtn.addEventListener('click', () => {
-            this._ensureStudyMode().then((ok) => ok && this.renderStudyGeoMenu());
+            geoNote.textContent = this._zh('正在加载图层目录…');
+            geoNote.classList.remove('is-hidden');
+            this._ensureStudyMode().then((ok) => {
+              if (ok) return this.renderStudyGeoMenu();
+              geoNote.textContent = this._zh('图层目录加载失败，可能是网络或服务器暂时不可用。再点「选择图层…」重试。');
+              return false;
+            });
           });
         }
         const copyLinkBtn = this._id('act-more-copy-link');
@@ -11856,16 +11872,12 @@
 
       this._id('act-close-challenge').addEventListener('click', () => this.stopChallenge());
       const chalStudyBtn = this._id('act-challenge-study');
-      if (chalStudyBtn) {
-        chalStudyBtn.addEventListener('click', () => {
-          if (this._confirmLeaveChallenge()) this._openStudy();
-        });
-      }
+      if (chalStudyBtn) chalStudyBtn.addEventListener('click', () => this._openStudy());
       const dynastyBtn = this._id('act-dynasty-study');
       if (dynastyBtn) {
         dynastyBtn.addEventListener('click', () => {
           if (this._dynastyHost) this.closeDynastyStudy();
-          else if (this._confirmLeaveChallenge()) this._openStudy({ panel: 'dynasty' });
+          else this._openStudy({ panel: 'dynasty' });
         });
       }
       const retryBtn = this._id('act-mode-entry-retry');
