@@ -634,8 +634,8 @@
 .ds-verify {
   margin: 8px 0;
   padding: 8px 10px;
-  border-left: 3px solid var(--ds-gold);
-  border-radius: 4px;
+  border: 1px solid rgba(198, 149, 43, 0.45);
+  border-radius: 6px;
   font-size: 13px;
   background: #fbf1da;
 }
