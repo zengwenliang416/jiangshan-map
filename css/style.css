@@ -247,6 +247,17 @@ h2 {
   font-weight: 700;
 }
 
+.layers-pop-note {
+  margin: 6px 0 0;
+  font-size: 11.5px;
+  line-height: 1.55;
+  color: var(--text-secondary);
+}
+
+.layers-pop-note a {
+  color: var(--vermilion);
+}
+
 .action-btn {
   display: inline-flex;
   align-items: center;
@@ -2683,6 +2694,30 @@ html[lang='en'] .study-entry {
 #dynasty-study-host,
 #act-dynasty-return {
   display: none;
+}
+
+#mode-entry-status {
+  position: fixed;
+  top: 58px;
+  left: 50%;
+  z-index: 45;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  max-width: calc(100% - 24px);
+  padding: 6px 8px 6px 14px;
+  transform: translateX(-50%);
+  border: 1px solid var(--hairline);
+  border-radius: 999px;
+  background: rgba(250, 246, 237, 0.97);
+  box-shadow: var(--card-shadow);
+  font-size: 13px;
+  color: var(--text-main);
+}
+
+#mode-entry-status.is-error {
+  border-color: rgba(181, 69, 47, 0.5);
+  color: #7a261c;
 }
 
 .pill-badge {

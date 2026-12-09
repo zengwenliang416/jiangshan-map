@@ -191,7 +191,7 @@ test('progress store persists attempts, sessions, flags and the wrongbook', () =
   const base = { sid: 's1', module: 'geo', type: 'choice', graded: true, points: 0, resp: { key: 'A' } };
   store.recordAttempt({ ...base, id: 'geo-1', correct: false });
   store.recordAttempt({ ...base, id: 'geo-2', correct: true, points: 5 });
-  store.recordAttempt({ ...base, id: 'pol-1', module: 'policy', type: 'card', graded: false, correct: false, rating: 'unknown' });
+  store.recordAttempt({ ...base, id: 'pol-1', module: 'policy', type: 'card', graded: false, correct: false, rating: 'unknown', resp: { rating: 'unknown' } });
   store.saveSession({ sid: 's1', choice: 'mixed', ids: ['geo-1', 'geo-2', 'pol-1', 'geo-3'], index: 3, activeMs: 4200 });
   assert.strictEqual(store.toggleFlag('geo-2'), true);
 
@@ -210,9 +210,41 @@ test('progress store persists attempts, sessions, flags and the wrongbook', () =
 
   reloaded.removeFromWrongbook('pol-1');
   assert.ok(!reloaded.wrongbook().some((e) => e.id === 'pol-1'), 'removed entries leave the book');
-  reloaded.recordAttempt({ ...base, sid: 's4', id: 'pol-1', module: 'policy', type: 'card', graded: false, correct: false, rating: 'fuzzy' });
+  reloaded.recordAttempt({ ...base, sid: 's4', id: 'pol-1', module: 'policy', type: 'card', graded: false, correct: false, rating: 'fuzzy', resp: { rating: 'fuzzy' } });
   assert.ok(reloaded.wrongbook().some((e) => e.id === 'pol-1'), 'a later miss brings it back');
   assert.deepStrictEqual(reloaded.sessionSummaries().map((s) => s.sid), ['s1', 's2', 's3', 's4']);
+});
+
+test('progress store keeps well-formed records and sets aside malformed ones', () => {
+  const good = { sid: 's1', id: 'hist-1', module: 'history', type: 'order', graded: true, correct: false, points: 0, resp: { order: ['B', 'A'] }, at: 5 };
+  const raw = JSON.stringify({
+    v: 1,
+    attempts: [
+      good,
+      { ...good, id: 'hist-2', resp: null },
+      { ...good, id: 'hist-3', type: 'essay' },
+      { ...good, id: 'hist-4', resp: { order: 'B,A' } },
+      { ...good, id: 'hist-5', type: 'card', resp: { rating: 'maybe' } },
+    ],
+    removed: { 'hist-9': 'yesterday' },
+    flags: {},
+    session: { sid: 's1', ids: 'hist-1' },
+  });
+  const storage = memoryStorage({ [engine.STORAGE_KEY]: raw });
+  const store = engine.createProgressStore(storage);
+  assert.strictEqual(store.loadError, 'partial');
+  assert.strictEqual(store.droppedRecords, 6);
+  assert.deepStrictEqual(store.wrongbook().map((e) => e.id), ['hist-1']);
+  assert.strictEqual(store.session, null);
+  assert.strictEqual(storage.data[`${engine.STORAGE_KEY}.unreadable`], raw);
+});
+
+test('the wrongbook reports the type the card had when it was answered', () => {
+  let t = 0;
+  const store = engine.createProgressStore(memoryStorage(), { now: () => ++t });
+  store.recordAttempt({ sid: 's', id: 'hist-9', module: 'history', type: 'locate', graded: true, correct: false, points: 0, resp: { km: 300 } });
+  store.recordAttempt({ sid: 't', id: 'hist-9', module: 'history', type: 'choice', graded: true, correct: false, points: 0, resp: { key: 'A' } });
+  assert.strictEqual(store.wrongbook()[0].type, 'choice');
 });
 
 test('progress store reports unreadable or blocked storage instead of trusting it', () => {
@@ -506,6 +538,19 @@ test('the board does not reveal answers before the reader answers', () => {
     assert.ok(!/sb-opt-tag|sb-sortlabel|sb-verdict|[✓✗]|\bis-(?:right|wrong)\b(?!-)/.test(html), `${card.id} shows a verdict or order labels before the answer`);
     if (card.type === 'locate') assert.ok(!html.includes(card.answer.label), `${card.id} leaks the answer label`);
   }
+});
+
+test('stored answers are rendered as text and never with a stale card type', () => {
+  const ctx = loadStudyController();
+  useBank(ctx, FIXTURE_CARDS);
+  const { ctrl } = ctx;
+  const probe = '<i data-probe="1">B</i>';
+  const order = ctrl._studyRespSummary(FIXTURE_CARDS[2], { order: [probe, 'A'] }, 'order');
+  assert.ok(!order.includes('<i data-probe'), order);
+  assert.ok(order.includes('&lt;i data-probe'), order);
+  const choice = ctrl._studyRespSummary(FIXTURE_CARDS[1], { key: probe }, 'choice');
+  assert.ok(!choice.includes('<i data-probe'), choice);
+  assert.strictEqual(ctrl._studyRespSummary(FIXTURE_CARDS[1], { order: ['A'] }, 'order'), '这道题已改版，旧作答不再显示');
 });
 
 // ---------------------------------------------------------------- grading semantics over the shipped bank

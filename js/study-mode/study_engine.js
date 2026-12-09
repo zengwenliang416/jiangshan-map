@@ -115,16 +115,70 @@
     return Boolean(v) && typeof v === 'object' && !Array.isArray(v);
   }
 
-  function isValidState(s) {
+  const isKeyList = (v) => Array.isArray(v) && v.every((k) => typeof k === 'string');
+  const RESPONSE_SHAPES = {
+    locate: (r) =>
+      Number.isFinite(r.km) &&
+      (r.guess === undefined || (Array.isArray(r.guess) && r.guess.length === 2 && r.guess.every(Number.isFinite))),
+    choice: (r) => typeof r.key === 'string',
+    order: (r) => isKeyList(r.order),
+    match: (r) => isPlainObject(r.pairs) && Object.values(r.pairs).every((k) => typeof k === 'string'),
+    card: (r) => CARD_RATINGS.includes(r.rating),
+  };
+
+  function isValidAttempt(a) {
+    return (
+      isPlainObject(a) &&
+      typeof a.id === 'string' &&
+      typeof a.sid === 'string' &&
+      MODULE_KEYS.includes(a.module) &&
+      Object.prototype.hasOwnProperty.call(RESPONSE_SHAPES, a.type) &&
+      typeof a.graded === 'boolean' &&
+      typeof a.correct === 'boolean' &&
+      Number.isFinite(a.points) &&
+      Number.isFinite(a.at) &&
+      isPlainObject(a.resp) &&
+      RESPONSE_SHAPES[a.type](a.resp)
+    );
+  }
+
+  function isValidSession(s) {
     return (
       isPlainObject(s) &&
-      s.v === 1 &&
-      Array.isArray(s.attempts) &&
-      s.attempts.every((a) => isPlainObject(a) && typeof a.id === 'string' && typeof a.sid === 'string') &&
-      isPlainObject(s.removed) &&
-      isPlainObject(s.flags) &&
-      (s.session === null || isPlainObject(s.session))
+      typeof s.sid === 'string' &&
+      typeof s.choice === 'string' &&
+      isKeyList(s.ids) &&
+      Number.isInteger(s.index) &&
+      s.index >= 0 &&
+      Number.isFinite(s.activeMs)
     );
+  }
+
+  function timestampMap(m) {
+    const out = {};
+    for (const [k, v] of Object.entries(m)) if (Number.isFinite(v)) out[k] = v;
+    return out;
+  }
+
+  // Keeps every well-formed record and reports how many were dropped; null when the
+  // whole document is not a v1 progress record.
+  function sanitizeState(s) {
+    if (!isPlainObject(s) || s.v !== 1 || !Array.isArray(s.attempts) || !isPlainObject(s.removed) || !isPlainObject(s.flags)) {
+      return null;
+    }
+    const attempts = s.attempts.filter(isValidAttempt);
+    const removed = timestampMap(s.removed);
+    const flags = timestampMap(s.flags);
+    const session = s.session === null || isValidSession(s.session) ? s.session : null;
+    const dropped =
+      s.attempts.length -
+      attempts.length +
+      Object.keys(s.removed).length -
+      Object.keys(removed).length +
+      Object.keys(s.flags).length -
+      Object.keys(flags).length +
+      (session === s.session ? 0 : 1);
+    return { state: { v: 1, attempts, removed, flags, session }, dropped };
   }
 
   function wrongbookFrom(state) {
@@ -132,7 +186,7 @@
     for (const a of state.attempts) {
       let e = byId.get(a.id);
       if (!e) {
-        e = { id: a.id, module: a.module, type: a.type, wrongCount: 0, inBook: false, streak: 0, lastWrong: null };
+        e = { id: a.id, wrongCount: 0, inBook: false, streak: 0, lastWrong: null };
         byId.set(a.id, e);
       }
       if (attemptMissed(a)) {
@@ -151,8 +205,8 @@
       if (!e.inBook || (removedAt !== undefined && removedAt >= e.lastWrong.at)) continue;
       out.push({
         id: e.id,
-        module: e.module,
-        type: e.type,
+        module: e.lastWrong.module,
+        type: e.lastWrong.type,
         wrongCount: e.wrongCount,
         lastWrongAt: e.lastWrong.at,
         lastResp: e.lastWrong.resp,
@@ -204,6 +258,7 @@
     let state = freshState();
     let loadError = null;
     let saveError = null;
+    let dropped = 0;
     try {
       const raw = storage.getItem(STORAGE_KEY);
       if (raw !== null) {
@@ -213,10 +268,13 @@
         } catch (err) {
           if (!(err instanceof SyntaxError)) throw err;
         }
-        if (isValidState(parsed)) {
-          state = parsed;
-        } else {
-          loadError = 'invalid';
+        const clean = sanitizeState(parsed);
+        if (clean) {
+          state = clean.state;
+          dropped = clean.dropped;
+        }
+        if (!clean || dropped) {
+          loadError = clean ? 'partial' : 'invalid';
           storage.setItem(`${STORAGE_KEY}.unreadable`, raw);
         }
       }
@@ -238,6 +296,9 @@
     return {
       get loadError() {
         return loadError;
+      },
+      get droppedRecords() {
+        return dropped;
       },
       get saveError() {
         return saveError;

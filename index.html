@@ -401,13 +401,13 @@
     })();
   </script>
   <title>江山时序 · 中国历史地图时间轴（战国至现代历代疆域、州郡政区与古今地名沿革）</title>
-  <link rel="stylesheet" href="css/style.css?v=2930aab4" />
+  <link rel="stylesheet" href="css/style.css?v=8fd42fd3" />
   <script defer src="js/china_geo_data.js?v=aa50363b"></script>
   <script defer src="js/atlas_boot.js?v=5b299b56"></script>
   <script defer src="js/map_data.js?v=291292e4"></script>
   <script defer src="js/lore_core.js?v=1cfcb625"></script>
   <script defer id="atlas-app-script"
-    src="js/app.js?v=593b0e61"
+    src="js/app.js?v=2028cee2"
     data-v-hant="3afdab47"
     data-v-snapshots="0848f66a"
     data-v-quiz-poster="1f34533e"
@@ -420,12 +420,12 @@
     data-v-person="91e2f184"
     data-v-feedback="17f36ed6"
     data-v-pinyin="8b090db6"
-    data-v-quiz="61d88479"
+    data-v-quiz="50ea356f"
     data-v-api="06f4ba45"
-    data-v-study="448408b8"
-    data-v-study-engine="e64168aa"
+    data-v-study="c654d47f"
+    data-v-study-engine="dc52f88c"
     data-v-study-bank="187749df"
-    data-v-study-css="9c411726"
+    data-v-study-css="d571dd7a"
     data-v-dynasty-study="ad7f7dcf"
     data-v-study-geo="07c66ec0"
   ></script>
@@ -905,6 +905,13 @@
             <label class="layer-chip"><input type="checkbox" id="chk-prov-names" /><span id="lbl-prov-names">现代省名</span></label>
           </div>
         </div>
+        <div class="layers-pop-section study-entry">
+          <div class="layers-pop-heading">开放地理图层 · 一次显示一层</div>
+          <div id="study-geo-layer-list" class="layers-pop-grid" role="radiogroup" aria-label="开放地理图层">
+            <button id="act-study-geo-load" class="layer-chip" type="button">选择图层…</button>
+          </div>
+          <p id="study-geo-layer-note" class="layers-pop-note is-hidden" aria-live="polite"></p>
+        </div>
       </div>
 
       <div id="locale-popover" class="locale-popover is-hidden" role="menu" aria-label="切换语言 / Switch language">
@@ -971,6 +978,14 @@
       </div>
     </header>
 
+    <div id="mode-entry-status" class="is-hidden" role="status" aria-live="polite">
+      <span id="mode-entry-text"></span>
+      <button id="act-mode-entry-retry" class="action-btn accent sm is-hidden" type="button">重试</button>
+      <button id="act-mode-entry-cancel" class="icon-close" type="button" title="取消" aria-label="取消">
+        <svg class="ico-svg" viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+
     <main id="workspace-body">
       <div id="viewport-frame">
         <div id="svg-stage-wrap">
@@ -1023,6 +1038,7 @@
               <g id="grp-prov-names" class="is-hidden"></g>
               <g id="grp-region-labels"></g>
               <g id="grp-polity-labels"></g>
+              <g id="grp-study-geo"></g>
               <g id="grp-settlements"></g>
               <g id="grp-milestones"></g>
               <g id="grp-journey"></g>

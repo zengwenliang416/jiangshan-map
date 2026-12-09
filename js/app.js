@@ -896,45 +896,103 @@
       return this._quizPromise;
     }
 
+    // Mode entries (舆图小试, 考公模式, 朝代脉络) load lazily. Only the latest request may open its mode;
+    // a newer request, a cancel or Escape makes older loads stale.
+    _beginModeIntent(mode, retry) {
+      const cur = this._modeIntent;
+      if (cur && cur.mode === mode && !cur.failed) return null;
+      this._modeIntent = { mode, retry, failed: false };
+      return this._modeIntent;
+    }
+
+    _isModeIntent(intent) {
+      return Boolean(intent) && this._modeIntent === intent;
+    }
+
+    _settleModeIntent(intent, failed) {
+      if (!this._isModeIntent(intent)) return false;
+      intent.failed = failed;
+      if (!failed) this._modeIntent = null;
+      this._showModeStatus(failed ? 'error' : null);
+      return true;
+    }
+
+    _cancelModeIntent() {
+      if (!this._modeIntent) return false;
+      this._modeIntent = null;
+      this._showModeStatus(null);
+      return true;
+    }
+
+    _showModeStatus(state) {
+      const box = this._id('mode-entry-status');
+      const intent = this._modeIntent;
+      if (!box) return;
+      box.classList.toggle('is-hidden', !state || !intent);
+      if (!state || !intent) return;
+      const label = { quiz: '舆图小试', study: '考公模式', dynasty: '朝代脉络' }[intent.mode];
+      this._id('mode-entry-text').textContent = this._zh(
+        state === 'error' ? `${label}加载失败，可能是网络或服务器暂时不可用。` : `正在打开${label}…`
+      );
+      box.classList.toggle('is-error', state === 'error');
+      this._id('act-mode-entry-retry').classList.toggle('is-hidden', state !== 'error');
+    }
+
+    // Leaving a 舆图小试 round that has answers asks first, so its score is never dropped silently.
+    _confirmLeaveChallenge() {
+      const q = this.challenge;
+      if (!q || q.variant === 'study' || q.finished) return true;
+      const done = (q.history || []).filter(Boolean).length;
+      if (!done && !q.pendingGuess) return true;
+      return window.confirm(
+        this._zh(`舆图小试本局已答 ${done} 题${q.pendingGuess ? '，还有一个未确认的落点' : ''}，切换会放弃本局。确定切换吗？`)
+      );
+    }
+
     _openChallenge(opts = {}) {
       if (typeof this.closeAnnotateBar === 'function') this.closeAnnotateBar();
       if (this._isQuizLoaded() && this._isGenealogyLoaded()) {
+        this._cancelModeIntent();
         this.startChallenge(opts);
         return Promise.resolve(true);
       }
-      if (this._openingChallenge && this._challengeReadyPromise) return this._challengeReadyPromise;
-      this._openingChallenge = true;
-      this._challengeReadyPromise = Promise.all([this._ensureQuiz(), this._ensureGenealogy()]).then(
-        ([quizOk, genOk]) => {
-          const ok = Boolean(quizOk && genOk);
-          this._openingChallenge = false;
-          if (ok && !this.challenge && typeof this.startChallenge === 'function') {
-            this.startChallenge(opts);
-          }
-          return ok;
-        },
-        (err) => {
-          this._openingChallenge = false;
-          throw err;
-        }
-      );
-      return this._challengeReadyPromise;
+      const intent = this._beginModeIntent('quiz', () => this._openChallenge(opts));
+      if (!intent) return this._modeIntent.pending;
+      this._showModeStatus('loading');
+      intent.pending = Promise.all([this._ensureQuiz(), this._ensureGenealogy()]).then(([quizOk, genOk]) => {
+        const ok = Boolean(quizOk && genOk);
+        if (!this._settleModeIntent(intent, !ok)) return false;
+        if (ok && !this.challenge) this.startChallenge(opts);
+        return ok;
+      });
+      return intent.pending;
+    }
+
+    _ensureStudyMode() {
+      if (typeof this.openStudy === 'function') return Promise.resolve(true);
+      if (!this._studyModePromise) {
+        this._studyModePromise = this._loadScriptOnce(
+          this._lazyAssetUrl('js/study-mode/study_mode.js', 'vStudy')
+        ).then(() => {
+          if (typeof this.openStudy === 'function') return true;
+          this._studyModePromise = null;
+          return false;
+        });
+      }
+      return this._studyModePromise;
     }
 
     _openStudy(opts = {}) {
       if (typeof this.closeAnnotateBar === 'function') this.closeAnnotateBar();
-      if (!this._studyPromise) {
-        this._studyPromise = Promise.all([
-          this._ensureQuiz(),
-          typeof this.openStudy === 'function' ||
-            this._loadScriptOnce(this._lazyAssetUrl('js/study-mode/study_mode.js', 'vStudy')),
-        ]).then(([quizOk]) => {
-          if (quizOk && typeof this.openStudy === 'function') return true;
-          this._studyPromise = null;
-          return false;
-        });
-      }
-      return this._studyPromise.then((ok) => ok && this.openStudy(opts));
+      const intent = this._beginModeIntent(opts.panel === 'dynasty' ? 'dynasty' : 'study', () => this._openStudy(opts));
+      if (!intent) return this._modeIntent.pending;
+      this._showModeStatus('loading');
+      intent.pending = Promise.all([this._ensureQuiz(), this._ensureStudyMode()]).then(([quizOk, studyOk]) => {
+        if (!this._isModeIntent(intent)) return false;
+        if (!quizOk || !studyOk) return !this._settleModeIntent(intent, true);
+        return this.openStudy(opts, intent);
+      });
+      return intent.pending;
     }
 
     _syncChallengeTriggerUi() {
@@ -8129,6 +8187,7 @@
         }
         if (this._hydroMask(y) !== this.activeHydroMask) {
           this._buildTerrainRivers();
+          if (this._geoLayerChoice) this._drawStudyGeoLayer();
         }
         this._renderCorridors();
         if (
@@ -9345,7 +9404,7 @@
       // Scale static markers (milestones, journey waypoints, directional chevrons, challenge pins, genealogy overlays)
       this.svg
         .querySelectorAll(
-          '.milestone-pin, #grp-journey g[data-x], #grp-challenge g[data-x], #grp-study g[data-x], #grp-genealogy g[data-x], #grp-annotations g[data-x]'
+          '.milestone-pin, #grp-journey g[data-x], #grp-challenge g[data-x], #grp-study g[data-x], #grp-study-geo g[data-x], #grp-genealogy g[data-x], #grp-annotations g[data-x]'
         )
         .forEach((node) => {
           if (this.activePerson && node.classList && node.classList.contains('journey-node')) {
@@ -10972,6 +11031,7 @@
     // Dismiss the topmost active popover, sheet, or mode one layer at a time.
     _dismissTopOverlay() {
       if (this._closeFeedbackModal && this._closeFeedbackModal()) return true;
+      if (this._cancelModeIntent()) return true;
       if (this._dynastyHost && this.closeDynastyStudy()) return true;
       if (this._closeMobileYearEditor && this._closeMobileYearEditor()) return true;
       if (this._closeLocalePopover && this._closeLocalePopover()) return true;
@@ -11601,7 +11661,17 @@
           this._closeMorePopover();
         });
         const studyBtn = this._id('act-more-study');
-        if (studyBtn) studyBtn.addEventListener('click', () => this._openStudy());
+        if (studyBtn) {
+          studyBtn.addEventListener('click', () => {
+            if (this._confirmLeaveChallenge()) this._openStudy();
+          });
+        }
+        const geoBtn = this._id('act-study-geo-load');
+        if (geoBtn) {
+          geoBtn.addEventListener('click', () => {
+            this._ensureStudyMode().then((ok) => ok && this.renderStudyGeoMenu());
+          });
+        }
         const copyLinkBtn = this._id('act-more-copy-link');
         if (copyLinkBtn) {
           copyLinkBtn.addEventListener('click', (e) => {
@@ -11786,14 +11856,27 @@
 
       this._id('act-close-challenge').addEventListener('click', () => this.stopChallenge());
       const chalStudyBtn = this._id('act-challenge-study');
-      if (chalStudyBtn) chalStudyBtn.addEventListener('click', () => this._openStudy());
+      if (chalStudyBtn) {
+        chalStudyBtn.addEventListener('click', () => {
+          if (this._confirmLeaveChallenge()) this._openStudy();
+        });
+      }
       const dynastyBtn = this._id('act-dynasty-study');
       if (dynastyBtn) {
         dynastyBtn.addEventListener('click', () => {
           if (this._dynastyHost) this.closeDynastyStudy();
-          else this._openStudy({ panel: 'dynasty' });
+          else if (this._confirmLeaveChallenge()) this._openStudy({ panel: 'dynasty' });
         });
       }
+      const retryBtn = this._id('act-mode-entry-retry');
+      if (retryBtn) {
+        retryBtn.addEventListener('click', () => {
+          const intent = this._modeIntent;
+          if (intent && intent.failed) intent.retry();
+        });
+      }
+      const cancelBtn = this._id('act-mode-entry-cancel');
+      if (cancelBtn) cancelBtn.addEventListener('click', () => this._cancelModeIntent());
       this._id('act-next-round').addEventListener('click', () => {
         if (!this.challenge || this._id('act-next-round').onclick) return;
         if (this.challenge.pendingGuess && !this.challenge.answered) {

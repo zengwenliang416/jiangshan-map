@@ -222,6 +222,7 @@
     }
 
     startChallenge(opts = {}) {
+      if (typeof this.closeDynastyStudy === 'function') this.closeDynastyStudy();
       this._recordGestureClick();
       this.stopAutoplay();
       if (typeof this._closeMobileYearEditor === 'function') this._closeMobileYearEditor();
@@ -251,6 +252,7 @@
         answered: false,
       };
       this._syncImmersivePaneState();
+      if (typeof this._syncStudyGeoOverlay === 'function') this._syncStudyGeoOverlay();
       this._id('challenge-card').classList.remove('is-hidden');
       if (typeof this._syncChallengeTriggerUi === 'function') {
         this._syncChallengeTriggerUi();
@@ -318,6 +320,7 @@
       }
       this._syncDocumentSeoMeta();
       if (studySession) this._studyTeardown(studySession);
+      if (typeof this._syncStudyGeoOverlay === 'function') this._syncStudyGeoOverlay();
     }
 
     _renderChallengeQuestionText() {

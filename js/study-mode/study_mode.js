@@ -176,16 +176,20 @@
 
     // opts.dynastyId starts a history round of the cards tied to that dynasty;
     // opts.panel === 'dynasty' opens the 朝代脉络 panel instead of the board.
-    openStudy(opts = {}) {
-      if (opts.panel === 'dynasty') return this.openDynastyStudy(opts);
+    // `intent` comes from _openStudy (js/app.js); a stale intent never changes the screen.
+    openStudy(opts = {}, intent = null) {
+      if (opts.panel === 'dynasty') return this.openDynastyStudy(opts, intent);
       return this._studyEnsureAssets().then((ok) => {
-        if (!ok) {
-          this._studyShowLoadFailure();
-          return false;
-        }
+        if (intent && !this._isModeIntent(intent)) return false;
+        if (intent) this._settleModeIntent(intent, !ok);
+        if (!ok) return false;
         this.closeDynastyStudy();
-        if (this.challenge && this.challenge.variant !== 'study') this.stopChallenge(true);
-        if (!this.challenge) this._studyBegin();
+        let back = null;
+        if (this.challenge && this.challenge.variant !== 'study') {
+          back = this._preChallengeView;
+          this.stopChallenge(true);
+        }
+        if (!this.challenge) this._studyBegin(back);
         if (opts.dynastyId) {
           this._studyStartRun({ choice: 'history', count: 40, dynastyId: opts.dynastyId });
         } else {
@@ -195,23 +199,8 @@
       });
     }
 
-    _studyShowLoadFailure() {
-      const board = this._id('study-board');
-      if (!board) return;
-      board.classList.remove('is-hidden');
-      board.innerHTML =
-        '<div class="sb-load-error" role="alert">考公模式资源加载失败，请检查网络后重试。' +
-        '<button type="button" class="action-btn subtle sm" data-act="close">关闭</button></div>';
-      board.onclick = (e) => {
-        if (e.target.closest('[data-act="close"]')) {
-          board.classList.add('is-hidden');
-          board.innerHTML = '';
-          board.onclick = null;
-        }
-      };
-    }
-
-    _studyBegin() {
+    // `back` is the map to return to on exit: the one saved before 舆图小试 when switching from it.
+    _studyBegin(back = null) {
       this._recordGestureClick();
       this.stopAutoplay();
       if (typeof this._closeMobileYearEditor === 'function') this._closeMobileYearEditor();
@@ -226,7 +215,7 @@
         vf.classList.add('has-active-challenge', 'is-study-active');
         vf.classList.remove('is-challenge-answered', 'is-challenge-finished');
       }
-      this._preChallengeView = { year: this.year, camera: { ...this.camera } };
+      this._preChallengeView = back || { year: this.year, camera: { ...this.camera } };
       this.challenge = {
         variant: 'study',
         screen: 'start',
@@ -259,12 +248,17 @@
       board.onfocusout = (e) => this._studyOnHover(e, false);
       this._studyClockTimer = setInterval(() => this._studyTickClock(), 1000);
       this._studyMapOverlay(true);
+      this._syncStudyGeoOverlay();
     }
 
     // Called by stopChallenge (js/atlas_quiz.js) after it has unlocked the map.
     _studyTeardown(session) {
-      if (session && session.run && session.screen === 'question') this._studyPauseClock(session.run);
-      if (session && session.run && !session.run.done) this._studyStore.saveSession(this._studySessionRecord(session.run));
+      const run = session && session.screen === 'question' ? session.run : null;
+      const saved = this._studyStore.session;
+      if (run && !run.done && saved && saved.sid === run.sid) {
+        this._studyPauseClock(run);
+        this._studyStore.saveSession(this._studySessionRecord(run));
+      }
       clearInterval(this._studyClockTimer);
       this._studyClockTimer = null;
       const board = this._id('study-board');
@@ -282,6 +276,7 @@
       this._studyGroup().innerHTML = '';
       this._studyMapOverlay(false);
       this._studyRestoreLayers();
+      this._syncStudyGeoOverlay();
       const nextBtn = this._id('act-next-round');
       if (nextBtn) nextBtn.onclick = null;
     }
@@ -368,6 +363,7 @@
     _studyStorageNote() {
       const st = this._studyStore;
       if (st.loadError === 'invalid') return '<p class="sb-warn" role="status">本机记录无法读取，已另存一份备份（jiangshan.kaogong.v1.unreadable）并从空白开始。</p>';
+      if (st.loadError === 'partial') return `<p class="sb-warn" role="status">本机有 ${st.droppedRecords} 条记录无法识别，已跳过，其余记录照常使用；原始记录另存为 jiangshan.kaogong.v1.unreadable。</p>`;
       if (st.loadError === 'unavailable' || st.saveError) return '<p class="sb-warn" role="status">浏览器禁止了本机存储，本次作答不会保存。</p>';
       return '';
     }
@@ -1163,15 +1159,18 @@
         .filter((e) => this._studyBank.byId.has(e.id) && (f === 'all' || e.module === f));
     }
 
-    _studyRespSummary(card, resp, rating) {
-      if (card.type === 'locate') return `你点：偏差 <b>${resp.km} km</b>　正确：<b class="is-right">${escHtml(card.answer.label)}</b>`;
+    // `type` is the card type when the answer was recorded; a card that has since changed type
+    // cannot be read with the old response.
+    _studyRespSummary(card, resp, type = card.type) {
+      if (type !== card.type) return '这道题已改版，旧作答不再显示';
+      if (card.type === 'locate') return `你点：偏差 <b>${Math.round(Number(resp.km))} km</b>　正确：<b class="is-right">${escHtml(card.answer.label)}</b>`;
       if (card.type === 'choice') return `你选：<b>${escHtml(resp.key)}</b>　正确：<b class="is-right">${escHtml(card.answer)}　${escHtml(optionText(card, card.answer))}</b>`;
-      if (card.type === 'order') return `你排：<b>${resp.order.join('→')}</b>　正确：<b class="is-right">${card.answer.join('→')}</b>`;
+      if (card.type === 'order') return `你排：<b>${escHtml(resp.order.join('→'))}</b>　正确：<b class="is-right">${escHtml(card.answer.join('→'))}</b>`;
       if (card.type === 'match') {
         const hits = card.options.left.filter((l) => resp.pairs[l.key] === card.answer[l.key]).length;
         return `配对：<b>对 ${hits}/${card.options.left.length}</b>`;
       }
-      return `自评：<b>${RATING_LABELS[rating] || ''}</b>`;
+      return `自评：<b>${RATING_LABELS[resp.rating] || ''}</b>`;
     }
 
     _studyRenderReview() {
@@ -1223,7 +1222,7 @@
             `<button type="button" class="sb-mini" data-act="detail" data-id="${escHtml(e.id)}" data-focus="detail-${escHtml(e.id)}">看解析</button>` +
             `<button type="button" class="sb-mini is-muted" data-act="remove" data-id="${escHtml(e.id)}" data-focus="rm-${escHtml(e.id)}">移出</button></span></div>` +
             `<p class="sb-wrong-stem">${escHtml(c.stem)}</p>` +
-            `<p class="sb-wrong-resp">${this._studyRespSummary(c, e.lastResp, e.lastRating)}</p>` +
+            `<p class="sb-wrong-resp">${this._studyRespSummary(c, e.lastResp, e.type)}</p>` +
             `<p class="sb-wrong-trap"><span class="sb-tag">易错</span>${escHtml(c.trap)}</p></li>`
           );
         })
@@ -1266,7 +1265,7 @@
         `<div class="sb-title-row"><h2 class="sb-title" tabindex="-1">${escHtml(mod.title)}</h2><span class="sb-type">${engine.TYPE_LABELS[card.type]}</span></div>` +
         (card.poem ? `<figure class="sb-poem"><blockquote>${escHtml(card.poem.text)}</blockquote><figcaption>${escHtml(card.poem.dynasty)} · ${escHtml(card.poem.author)}《${escHtml(card.poem.title)}》</figcaption></figure>` : '') +
         `<p class="sb-stem">${escHtml(card.stem)}</p>` +
-        (entry ? `<p class="sb-wrong-resp">${this._studyRespSummary(card, entry.lastResp, entry.lastRating)}</p>` : '') +
+        (entry ? `<p class="sb-wrong-resp">${this._studyRespSummary(card, entry.lastResp, entry.type)}</p>` : '') +
         (answer ? `<div class="sb-verdict is-card"><p>${answer}</p></div>` : '') +
         `<h3 class="sb-sub">${card.type === 'card' ? '背面' : '解析'}</h3><p class="sb-text">${escHtml(card.explanation)}</p>` +
         `<div class="sb-trap"><span class="sb-tag">易错</span><p>${escHtml(card.trap)}</p></div>` +
@@ -1913,7 +1912,7 @@
 
     _studyGeoModule() {
       if (!this._studyGeoPromise) {
-        this._studyGeoPromise = import(absoluteUrl(this._lazyAssetUrl(...GEO_ENTRY))).then(
+        this._studyGeoPromise = this._studyImport(GEO_ENTRY).then(
           (m) => m.layers,
           (err) => {
             this._studyGeoPromise = null;
@@ -2037,8 +2036,7 @@
       this._studyDrawHighlights(ui.card, ui.revealed || ui.flipped ? 'after' : 'before');
     }
 
-    _studyDrawResolved(r, h, role, ui) {
-      const g = this._studyGroup();
+    _studyDrawResolved(r, h, role, ui, g = this._studyGroup()) {
       if (r.geo) {
         ui.geoLayers = ui.geoLayers || new Map();
         ui.geoLayers.set(r.geo.layer, r.geo);
@@ -2189,6 +2187,93 @@
       this._studySetMapChip(pts.length ? '复盘：圆圈为答错题目的正确位置' : '');
     }
 
+    // ---------------------------------------------------------------- 开放地理图层 (layers menu)
+
+    renderStudyGeoMenu() {
+      const list = this._id('study-geo-layer-list');
+      const note = this._id('study-geo-layer-note');
+      return Promise.all([this._studyLoadCss(), this._studyGeoModule()]).then(
+        ([, layers]) => {
+          const current = this._geoLayerChoice || '';
+          const chip = (value, label) =>
+            `<label class="layer-chip"><input type="radio" name="study-geo-layer" value="${escHtml(value)}"${value === current ? ' checked' : ''} /><span>${escHtml(label)}</span></label>`;
+          list.innerHTML = chip('', '不显示') + Object.values(layers).map((l) => chip(l.id, l.label)).join('');
+          list.onchange = (e) => {
+            if (e.target.name === 'study-geo-layer') this.setStudyGeoLayer(e.target.value || null);
+          };
+          this._renderStudyGeoNote(layers);
+          if (this.locale === 'zh-tw') this._applyZhHantDom(list.parentElement);
+          const checked = list.querySelector('input:checked');
+          if (checked) checked.focus();
+          return true;
+        },
+        () => {
+          note.textContent = this._zh('开放地理图层加载失败，请检查网络后重试。');
+          note.classList.remove('is-hidden');
+          return false;
+        }
+      );
+    }
+
+    _renderStudyGeoNote(layers) {
+      const note = this._id('study-geo-layer-note');
+      const layer = this._geoLayerChoice && layers[this._geoLayerChoice];
+      if (!layer) {
+        note.classList.add('is-hidden');
+        note.innerHTML = '';
+        return;
+      }
+      const ungraded = layer.schematic || !layer.grading || layer.grading.mode === 'none';
+      const sources = layer.sources
+        .map((s) =>
+          s.homepage && /^https?:/.test(s.homepage)
+            ? `<a href="${escHtml(s.homepage)}" target="_blank" rel="noopener noreferrer">${escHtml(s.attribution || s.title)}</a>`
+            : escHtml(s.attribution || s.title)
+        )
+        .join(' ');
+      note.innerHTML =
+        `<b>${escHtml(layer.label)}</b>：${escHtml(layer.description)}` +
+        `<br>${ungraded ? '示意图层，不作精确判分。' : `仅供看图，不在此处判分；精度约 ${escHtml(String(layer.precisionKm))} km。`}` +
+        `<br>来源：${sources}`;
+      note.classList.remove('is-hidden');
+      if (this.locale === 'zh-tw') this._applyZhHantDom(note);
+    }
+
+    setStudyGeoLayer(id) {
+      this._geoLayerChoice = id;
+      this._studyGeoModule().then((layers) => this._renderStudyGeoNote(layers));
+      return this._drawStudyGeoLayer();
+    }
+
+    // Answering hides the chosen layer so it cannot hint at the answer; it comes back afterwards.
+    _syncStudyGeoOverlay() {
+      const g = this._id('grp-study-geo');
+      if (g) g.classList.toggle('is-hidden', Boolean(this.challenge));
+    }
+
+    _drawStudyGeoLayer() {
+      const g = this._id('grp-study-geo');
+      const id = this._geoLayerChoice;
+      const token = (this._geoDrawToken = (this._geoDrawToken || 0) + 1);
+      g.innerHTML = '';
+      this._syncStudyGeoOverlay();
+      if (!id) return Promise.resolve(0);
+      const year = this.year;
+      return this._studyGeoLayer(id).then(({ fc }) =>
+        Promise.all((fc.features || []).map((f) => this._studyResolve({ kind: 'study-geo', ref: `${id}:${f.id}` }, year))).then(
+          (resolved) => {
+            if (token !== this._geoDrawToken) return 0;
+            const sink = { drawnPoints: [], drawnCount: 0, year };
+            let drawn = 0;
+            for (const r of resolved) if (r && this._studyDrawResolved(r, {}, 'context', sink, g)) drawn++;
+            this._rescaleSvgTypography();
+            if (this.locale === 'zh-tw') this._applyZhHantDom(g);
+            return drawn;
+          }
+        )
+      );
+    }
+
     // ---------------------------------------------------------------- 朝代脉络 host
 
     _studyBuildDynastyIndex() {
@@ -2223,20 +2308,38 @@
       return index;
     }
 
-    openDynastyStudy(opts = {}) {
-      if (this._dynastyHost) return Promise.resolve(true);
-      return Promise.all([
-        this._studyEnsureAssets(),
-        import(absoluteUrl(this._lazyAssetUrl(...DYNASTY_ENTRY))),
-      ]).then(
+    openDynastyStudy(opts = {}, intent = null) {
+      const stale = () => intent && !this._isModeIntent(intent);
+      const fail = () => {
+        if (intent) this._settleModeIntent(intent, true);
+        return false;
+      };
+      if (this._dynastyHost) {
+        if (intent) this._settleModeIntent(intent, false);
+        return Promise.resolve(true);
+      }
+      return Promise.all([this._studyEnsureAssets(), this._studyImport(DYNASTY_ENTRY)]).then(
         ([ok, mod]) => {
-          if (!ok || typeof mod.mountDynastyStudy !== 'function') return false;
-          if (this.challenge) this.stopChallenge(true);
+          if (stale()) return false;
+          if (!ok || typeof mod.mountDynastyStudy !== 'function') return fail();
+          if (intent) this._settleModeIntent(intent, false);
+          if (this.challenge) this.stopChallenge();
           this._mountDynastyHost(mod, opts);
           return true;
         },
-        () => false
+        () => (stale() ? false : fail())
       );
+    }
+
+    // A failed dynamic import stays failed for that URL, so a retry asks for a fresh one.
+    _studyImport([rel, key]) {
+      this._studyImportFailures = this._studyImportFailures || {};
+      const failures = this._studyImportFailures[rel] || 0;
+      const url = absoluteUrl(this._lazyAssetUrl(rel, key));
+      return import(failures ? `${url}${url.includes('?') ? '&' : '?'}retry=${failures}` : url).catch((err) => {
+        this._studyImportFailures[rel] = failures + 1;
+        throw err;
+      });
     }
 
     _mountDynastyHost(mod, opts) {
@@ -2259,8 +2362,7 @@
           onMapFocus: (target) => this._dynastyMapFocus(target),
           onPractice: ({ dynastyId }) => {
             if (!this.canPracticeDynasty(dynastyId)) return;
-            this.closeDynastyStudy();
-            this.openStudy({ dynastyId });
+            this._openStudy({ dynastyId });
           },
           canPractice: (dynastyId) => this.canPracticeDynasty(dynastyId),
         });

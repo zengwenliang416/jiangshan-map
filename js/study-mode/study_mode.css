@@ -1519,3 +1519,25 @@
   background: #7a5410;
   color: #fff;
 }
+
+#grp-study-geo .study-area {
+  fill: rgba(31, 78, 102, 0.08);
+  stroke: rgba(31, 78, 102, 0.6);
+}
+
+#grp-study-geo .study-line {
+  stroke: rgba(31, 78, 102, 0.75);
+  stroke-width: 2.2;
+}
+
+#grp-study-geo .study-pin-ring {
+  stroke: #1f4e66;
+}
+
+#grp-study-geo .study-pin-dot {
+  fill: #1f4e66;
+}
+
+#grp-study-geo .study-pin-label {
+  fill: #1f4e66;
+}
