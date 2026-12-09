@@ -1930,7 +1930,11 @@
       if (!this._studyGeoLayers.has(layerId)) {
         const p = this._studyGeoModule().then((layers) => {
           const layer = layers[layerId];
-          if (!layer) throw new Error(`Unknown study-geo layer ${layerId}`);
+          if (!layer) {
+            const err = new Error(`Unknown study-geo layer ${layerId}`);
+            err.code = 'STUDY_GEO_UNKNOWN_LAYER';
+            throw err;
+          }
           return layer.load().then((fc) => ({ layer, fc }));
         });
         p.catch(() => this._studyGeoLayers.delete(layerId));
@@ -1978,7 +1982,17 @@
           if (p) out.areas.push(...p.rings.flat());
           else out.missing++;
         }
-        const nested = depth < 2 ? (props.refs || []).map((r) => this._studyResolve({ kind: 'study-geo', ref: r }, year, depth + 1)) : [];
+        // A dependency that fails to load rejects, so the caller can offer a retry; a reference that
+        // loads but names nothing stays a counted gap.
+        const nested =
+          depth < 2
+            ? (props.refs || []).map((r) =>
+                this._studyResolveGeo({ kind: 'study-geo', ref: r }, year, depth + 1).catch((err) => {
+                  if (err && err.code === 'STUDY_GEO_UNKNOWN_LAYER') return null;
+                  throw err;
+                })
+              )
+            : [];
         return Promise.all(nested).then((parts) => {
           for (const p of parts) {
             if (!p) {
@@ -2283,7 +2297,7 @@
           if (current()) this._setStudyGeoNote(`正在加载「${escHtml(layer.label)}」…`);
           return this._studyGeoLayer(id).then(({ fc }) => {
             const features = fc.features || [];
-            return Promise.all(features.map((f) => this._studyResolve({ kind: 'study-geo', ref: `${id}:${f.id}` }, year))).then(
+            return Promise.all(features.map((f) => this._studyResolveGeo({ kind: 'study-geo', ref: `${id}:${f.id}` }, year, 0))).then(
               (resolved) => {
                 if (!current()) return 0;
                 const sink = { drawnPoints: [], drawnCount: 0, year };
@@ -2359,6 +2373,7 @@
           if (!this._isModeIntent(intent)) return false;
           if (!ok || typeof mod.mountDynastyStudy !== 'function') return fail();
           const view = this._prepareDynastyView(mod, opts);
+          intent.release = () => this._discardDynastyView(view);
           return view.ready.then(
             () => {
               if (this._commitModeIntent(intent, () => this._revealDynastyView(view))) return true;
@@ -2418,6 +2433,8 @@
     }
 
     _discardDynastyView(view) {
+      if (view.discarded) return;
+      view.discarded = true;
       if (view.dispose) view.dispose();
       view.box.remove();
       const host = this._id('dynasty-study-host');

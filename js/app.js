@@ -897,12 +897,20 @@
     }
 
     // Mode entries (舆图小试, 考公模式, 朝代脉络) load lazily. Only the latest request may open its mode;
-    // a newer request, a cancel or Escape makes older loads stale.
+    // a newer request, a cancel or Escape makes older loads stale and runs their `release`, which
+    // tears down anything they prepared before it could be shown.
     _beginModeIntent(mode, retry) {
       const cur = this._modeIntent;
       if (cur && cur.mode === mode && !cur.failed) return null;
-      this._modeIntent = { mode, retry, failed: false };
+      if (cur) this._releaseModeIntent(cur);
+      this._modeIntent = { mode, retry, failed: false, release: null };
       return this._modeIntent;
+    }
+
+    _releaseModeIntent(intent) {
+      const release = intent.release;
+      intent.release = null;
+      if (release) release();
     }
 
     _isModeIntent(intent) {
@@ -918,8 +926,10 @@
     }
 
     _cancelModeIntent() {
-      if (!this._modeIntent) return false;
+      const intent = this._modeIntent;
+      if (!intent) return false;
       this._modeIntent = null;
+      this._releaseModeIntent(intent);
       this._showModeStatus(null);
       return true;
     }
@@ -946,6 +956,7 @@
         this._cancelModeIntent();
         return false;
       }
+      intent.release = null;
       this._settleModeIntent(intent, false);
       enter();
       return true;
