@@ -292,12 +292,19 @@ class Browser {
         this.abandon(new Error(`Chrome exited (${signal || code})`));
         resolve({ code, signal });
       });
+      this.proc.on('error', (error) => {
+        this.abandon(error);
+        if (this.proc.pid === undefined) resolve({ code: null, signal: null });
+      });
     });
-    this.proc.once('error', (error) => this.abandon(error));
+    const replies = this.proc.stdio[4];
     this.out.on('error', (error) => this.abandon(error));
-    this.proc.stdio[4].on('error', (error) => this.abandon(error));
+    this.out.on('close', () => this.abandon(new Error('CDP command pipe closed')));
+    replies.on('error', (error) => this.abandon(error));
+    replies.on('end', () => this.abandon(new Error('CDP reply pipe ended')));
+    replies.on('close', () => this.abandon(new Error('CDP reply pipe closed')));
     let buf = Buffer.alloc(0);
-    this.proc.stdio[4].on('data', (chunk) => {
+    replies.on('data', (chunk) => {
       buf = Buffer.concat([buf, chunk]);
       let i;
       while ((i = buf.indexOf(0)) >= 0) {
@@ -312,9 +319,9 @@ class Browser {
       }
     });
   }
-  abandon(error) {
-    if (!this.gone) this.gone = error;
-    for (const { method, reject } of this.pending.values()) reject(new Error(`${method}: ${error.message}`));
+  abandon(cause) {
+    if (!this.gone) this.gone = cause;
+    for (const { method, reject } of this.pending.values()) reject(new Error(`${method}: ${this.gone.message}`));
     this.pending.clear();
   }
   send(method, params = {}, sessionId) {
@@ -322,8 +329,11 @@ class Browser {
     const id = ++this.seq;
     const msg = { id, method, params };
     if (sessionId) msg.sessionId = sessionId;
-    this.out.write(`${JSON.stringify(msg)}\0`);
-    return new Promise((resolve, reject) => this.pending.set(id, { method, resolve, reject }));
+    const reply = new Promise((resolve, reject) => this.pending.set(id, { method, resolve, reject }));
+    this.out.write(`${JSON.stringify(msg)}\0`, (error) => {
+      if (error) this.abandon(error);
+    });
+    return reply;
   }
   async page(width, height) {
     const { targetId } = await this.send('Target.createTarget', { url: 'about:blank' });
