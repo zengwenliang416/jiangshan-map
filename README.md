@@ -111,6 +111,7 @@ Open **「考公模式」** from the **⋯** menu, or switch to it on the Map Pi
 - On phones the board is a bottom drawer with collapsed, answering and explanation heights.
 - The question bank is in Chinese only, so the entry is hidden in the English interface.
 - **「朝代脉络」** in the toolbar opens the succession timeline and each period's institutions, culture, exam points and common confusions. Entries marked 「在地图上看」 fold the panel and move the map to that year and place, with 「返回朝代脉络」 to come back; periods with explicitly linked history questions offer 「练习本期题目」.
+- **「开放地理图层」** in the Layers menu shows one open study layer at a time (terrain regions, ranges, peaks, seas, rivers and mouths, climate isolines, moisture zones, textbook boundary lines, crop-producing provinces) from Natural Earth, CHELSA, Wikidata and National Bureau of Statistics notices, reusing the basemap's rivers and provinces. The menu names each layer's sources and marks schematic, ungraded layers. The layer hides while answering and comes back afterwards.
 
 Cards are written in `data/study/`, which the site never reads. `node scripts/build_study_bundle.js` generates the lazily loaded `js/study-mode/study_bank.js` from them and CI checks it with `--check`; `node --test scripts/tests/study_mode.test.js` covers grading, local storage, map reference resolution, answer leaks before answering, and that no place marked as a distractor on a pin-drop card is scored correct.
 
