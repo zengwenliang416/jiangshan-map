@@ -79,7 +79,7 @@
    "precision": "exact"
   },
   "calendar": "前841年（共和元年）以前的王年取夏商周断代工程拟定年，非确年；共和元年起为确切纪年。",
-  "inclusion": "complete",
+  "inclusion": "continuous",
   "inclusionNote": "收武王至幽王十二王及共和行政；共和元年以前的即位年是拟定年。",
   "line": "main",
   "cite": [
@@ -109,7 +109,7 @@
    "precision": "exact"
   },
   "calendar": "前770年平王东迁起算，前256年秦灭西周君、周赧王卒。春秋、战国分界有前476/前475与前403两说。",
-  "inclusion": "complete",
+  "inclusion": "continuous",
   "inclusionNote": "收平王至赧王全部周王（含在位不足一年的悼王、哀王、思王）。",
   "line": "main",
   "cite": [
@@ -434,7 +434,7 @@
    "label": "前207（子婴降在前206年初）"
   },
   "calendar": "前221年秦王政称始皇帝；子婴降刘邦在汉元年十月，折合公历为前207年末至前206年初，教材多作前207。",
-  "inclusion": "complete",
+  "inclusion": "continuous",
   "inclusionNote": "收始皇帝、二世与秦王子婴。",
   "line": "main",
   "cite": [
@@ -485,7 +485,7 @@
    "label": "9 王莽代汉"
   },
   "calendar": "以前202年刘邦称帝为起点；也有从前206年汉王元年起算的口径。终于公元9年王莽建新（一说8年末）。",
-  "inclusion": "complete",
+  "inclusion": "continuous",
   "inclusionNote": "收全部皇帝及前少帝、后少帝、昌邑王刘贺、孺子婴；吕后临朝称制单列为摄政。",
   "line": "main",
   "cite": [
@@ -516,7 +516,7 @@
    "precision": "exact"
   },
   "calendar": "王莽始建国元年（9）至地皇四年（23）。",
-  "inclusion": "complete",
+  "inclusion": "continuous",
   "inclusionNote": "只有王莽一帝。",
   "line": "main",
   "cite": [
@@ -542,7 +542,7 @@
    "precision": "exact"
   },
   "calendar": "刘玄23年称帝，25年降赤眉。",
-  "inclusion": "complete",
+  "inclusion": "continuous",
   "inclusionNote": "只有更始帝；赤眉所立刘盆子、公孙述成家等割据政权不收。",
   "line": "main",
   "cite": [
@@ -568,7 +568,7 @@
    "precision": "exact"
   },
   "calendar": "25年刘秀称帝，220年献帝禅位曹丕。",
-  "inclusion": "complete",
+  "inclusion": "continuous",
   "inclusionNote": "收全部十四帝，含少帝刘懿与少帝刘辩。",
   "line": "main",
   "cite": [
@@ -596,7 +596,7 @@
    "label": "266（咸熙二年十二月禅晋）"
   },
   "calendar": "220年曹丕代汉；咸熙二年十二月禅位司马炎，折合公历已入266年，通行年表多作265。",
-  "inclusion": "complete",
+  "inclusion": "continuous",
   "inclusionNote": "收五帝。",
   "line": "main",
   "cite": [
@@ -622,7 +622,7 @@
    "precision": "exact"
   },
   "calendar": "221年刘备称帝，263年刘禅降魏。",
-  "inclusion": "complete",
+  "inclusion": "continuous",
   "inclusionNote": "收二帝。",
   "cite": [
    {
@@ -648,7 +648,7 @@
    "precision": "exact"
   },
   "calendar": "222年孙权称吴王改元黄武，229年称帝；280年孙皓降晋。",
-  "inclusion": "complete",
+  "inclusion": "continuous",
   "inclusionNote": "收四帝。",
   "cite": [
    {
@@ -673,7 +673,7 @@
    "precision": "exact"
   },
   "calendar": "司马炎受禅在泰始元年十二月，折合公历为266年2月，通行年表多作265；316年愍帝出降。",
-  "inclusion": "complete",
+  "inclusion": "continuous",
   "inclusionNote": "收四帝，赵王司马伦篡位与惠帝复位单列。",
   "line": "main",
   "cite": [
@@ -699,7 +699,7 @@
    "precision": "exact"
   },
   "calendar": "317年司马睿称晋王，318年称帝；420年恭帝禅位刘裕。",
-  "inclusion": "complete",
+  "inclusion": "continuous",
   "inclusionNote": "收十一帝；桓玄篡位与安帝复位单列。",
   "line": "main",
   "cite": [
@@ -1098,7 +1098,7 @@
    "precision": "exact"
   },
   "calendar": "420年刘裕代晋，479年顺帝禅位萧道成。",
-  "inclusion": "complete",
+  "inclusion": "continuous",
   "inclusionNote": "收八帝；元凶刘劭弑父自立单列。",
   "line": "main",
   "cite": [
@@ -1129,7 +1129,7 @@
    "precision": "exact"
   },
   "calendar": "479年萧道成代宋，502年和帝禅位萧衍。",
-  "inclusion": "complete",
+  "inclusion": "continuous",
   "inclusionNote": "收七帝（含郁林王、海陵王、东昏侯）。",
   "line": "main",
   "cite": [
@@ -1156,7 +1156,7 @@
    "precision": "exact"
   },
   "calendar": "502年萧衍代齐，557年敬帝禅位陈霸先。",
-  "inclusion": "complete",
+  "inclusion": "continuous",
   "inclusionNote": "收武帝至敬帝，侯景所立萧栋、北齐所立萧渊明、益州称帝的萧纪单列。",
   "line": "main",
   "cite": [
@@ -1170,6 +1170,36 @@
    }
   ],
   "after": "nanqi"
+ },
+ {
+  "id": "houjing-han",
+  "name": "汉（侯景）",
+  "aliases": [
+   "侯景之汉"
+  ],
+  "start": {
+   "year": 551,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 552,
+   "precision": "exact"
+  },
+  "calendar": "大宝二年（551）十一月侯景废萧栋自立，国号汉，改元太始；承圣元年（552）兵败被杀。",
+  "inclusion": "continuous",
+  "inclusionNote": "只有侯景一人。",
+  "cite": [
+   {
+    "w": "zztj",
+    "loc": "卷164 梁纪二十 大宝二年十一月",
+    "url": "https://zh.wikisource.org/wiki/資治通鑑/卷164"
+   },
+   {
+    "w": "liangshu",
+    "loc": "卷56 侯景传",
+    "url": "https://zh.wikisource.org/wiki/梁書/卷56"
+   }
+  ]
  },
  {
   "id": "chen",
@@ -1186,7 +1216,7 @@
    "precision": "exact"
   },
   "calendar": "557年陈霸先代梁，589年隋灭陈。",
-  "inclusion": "complete",
+  "inclusion": "continuous",
   "inclusionNote": "收五帝。",
   "line": "main",
   "cite": [
@@ -1236,7 +1266,7 @@
    "precision": "exact"
   },
   "calendar": "386年拓跋珪即代王位、改称魏王，398年称帝；534年孝武帝西奔，北魏分裂。",
-  "inclusion": "complete",
+  "inclusion": "continuous",
   "inclusionNote": "收道武帝至孝武帝，含尔朱氏、高欢先后拥立的长广王、节闵帝、安定王；南安王拓跋余、元姑娘单列。",
   "cite": [
    {
@@ -1262,7 +1292,7 @@
    "precision": "exact"
   },
   "calendar": "534年高欢立元善见，都邺；550年禅位高洋。",
-  "inclusion": "complete",
+  "inclusion": "continuous",
   "inclusionNote": "只有孝静帝一帝。",
   "cite": [
    {
@@ -1286,7 +1316,7 @@
    "label": "557（恭帝三年十二月禅周）"
   },
   "calendar": "535年宇文泰立元宝炬，都长安；恭帝三年十二月禅位宇文觉，折合公历为557年初。",
-  "inclusion": "complete",
+  "inclusion": "continuous",
   "inclusionNote": "收三帝。",
   "cite": [
    {
@@ -1311,7 +1341,7 @@
    "precision": "exact"
   },
   "calendar": "550年高洋代东魏，577年为北周所灭。",
-  "inclusion": "complete",
+  "inclusion": "continuous",
   "inclusionNote": "收六帝（含幼主高恒）。",
   "cite": [
    {
@@ -1336,7 +1366,7 @@
    "precision": "exact"
   },
   "calendar": "557年宇文觉称天王，581年静帝禅位杨坚。",
-  "inclusion": "complete",
+  "inclusion": "continuous",
   "inclusionNote": "收五帝。",
   "cite": [
    {
@@ -1360,7 +1390,7 @@
    "label": "618（洛阳皇泰政权至619）"
   },
   "calendar": "581年杨坚代周；618年炀帝遇弑、杨侑禅唐；洛阳杨侗政权延至619年。",
-  "inclusion": "complete",
+  "inclusion": "continuous",
   "inclusionNote": "收文帝、炀帝、恭帝杨侑、皇泰主杨侗；宇文化及所立杨浩单列。",
   "line": "main",
   "cite": [
@@ -1391,8 +1421,8 @@
    "precision": "exact"
   },
   "calendar": "618年李渊称帝，907年哀帝禅位朱温；690—705年为武周，单列为政权。年份为即位或复位年，不是年号起年；同年交接按先后排列。唐中宗初即位在唐历弘道元年十二月，《资治通鉴》编在683年条下，折合公历已到684年。",
-  "inclusion": "complete",
-  "inclusionNote": "26个交接节点，不等于皇帝人数：21位李唐皇帝（含李重茂）、武周武则天、被宦官短暂拥立的德王李裕，以及中宗、睿宗、昭宗的三次复位。763年吐蕃攻陷长安时所立的广武王李承宏不列为节点。",
+  "inclusion": "continuous",
+  "inclusionNote": "26个交接节点，不等于皇帝人数：21位李唐皇帝（含李重茂）、武周武则天、被宦官短暂拥立的德王李裕，以及中宗、睿宗、昭宗的三次复位。这是常规帝系加上所收的例外，不是所有见于史料的废立：763年吐蕃攻陷长安所立的广武王李承宏、宝历二年（826）宦官以绛王李悟权勾当军国事（未即位）都未列为节点；太上皇、摄政和宫廷实际控制也不在此表中。",
   "line": "main",
   "cite": [
    {
@@ -1424,7 +1454,7 @@
    "precision": "exact"
   },
   "calendar": "690年武则天改国号周，705年神龙政变后中宗复位、复国号唐。",
-  "inclusion": "complete",
+  "inclusion": "continuous",
   "inclusionNote": "只有武则天一帝。",
   "within": "tang",
   "cite": [
@@ -1453,7 +1483,7 @@
    "precision": "exact"
   },
   "calendar": "907年朱温代唐，923年为后唐所灭。",
-  "inclusion": "complete",
+  "inclusion": "continuous",
   "inclusionNote": "收太祖、末帝；郢王朱友珪单列。",
   "line": "main",
   "cite": [
@@ -1481,7 +1511,7 @@
    "precision": "exact"
   },
   "calendar": "923年李存勖称帝，936年为后晋所灭。",
-  "inclusion": "complete",
+  "inclusion": "continuous",
   "inclusionNote": "收四帝。",
   "line": "main",
   "cite": [
@@ -1512,7 +1542,7 @@
    "label": "947（开运三年十二月契丹入汴）"
   },
   "calendar": "936年石敬瑭借契丹兵称帝；开运三年十二月契丹入汴，折合公历为947年初。",
-  "inclusion": "complete",
+  "inclusion": "continuous",
   "inclusionNote": "收二帝。",
   "line": "main",
   "cite": [
@@ -1536,7 +1566,7 @@
    "precision": "exact"
   },
   "calendar": "947年刘知远在太原称帝，951年郭威代汉。",
-  "inclusion": "complete",
+  "inclusion": "continuous",
   "inclusionNote": "收二帝；北汉另列于十国。",
   "line": "main",
   "cite": [
@@ -1562,7 +1592,7 @@
    "precision": "exact"
   },
   "calendar": "951年郭威称帝，960年陈桥兵变。",
-  "inclusion": "complete",
+  "inclusion": "continuous",
   "inclusionNote": "收三帝。",
   "line": "main",
   "cite": [
@@ -1610,7 +1640,7 @@
    "precision": "exact"
   },
   "calendar": "起止取《中国历史纪年表》通行口径；建国年各家不一。",
-  "inclusion": "complete",
+  "inclusion": "continuous",
   "inclusionNote": "收烈祖、元宗、后主三主。",
   "group": "十国",
   "cite": [
@@ -1817,21 +1847,44 @@
    "大辽"
   ],
   "start": {
-   "year": 916,
+   "year": 907,
    "precision": "exact",
-   "label": "916 称帝（907 即可汗位）"
+   "label": "907（《辽史》即皇帝位）／916（建元神册）"
   },
   "end": {
    "year": 1125,
    "precision": "exact"
   },
-  "calendar": "907年阿保机即可汗位，916年称帝建元；国号契丹、辽数次互改；1125年天祚帝被金俘获。",
-  "inclusion": "complete",
-  "inclusionNote": "收九帝；北辽耶律淳单列，西辽另列为政权。",
+  "calendar": "《辽史·太祖本纪》系元年（907）正月即皇帝位；916年上尊号、建元神册，通行年表多以916年为辽建国。国号契丹、辽数次互改；1125年天祚帝被金俘获。",
+  "inclusion": "continuous",
+  "inclusionNote": "收太祖至天祚帝九帝及述律后称制；南京所立的耶律淳与萧德妃称制另列为北辽，西辽另列为政权。",
   "cite": [
    {
     "w": "liaoshi",
     "loc": "本纪"
+   }
+  ]
+ },
+ {
+  "id": "beiliao",
+  "name": "北辽",
+  "aliases": [],
+  "start": {
+   "year": 1122,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1123,
+   "precision": "exact"
+  },
+  "calendar": "保大二年（1122）三月天祚帝出奔后，耶律淳在南京（今北京）被拥立，改元建福；六月病死，萧德妃以皇太后称制，改元德兴；同年末金军入燕，德妃出奔，北辽亡（公历已入1123年）。",
+  "inclusion": "continuous",
+  "inclusionNote": "收耶律淳与萧德妃称制。北辽为耶律淳所上的庙号、谥号出自北辽百官，辽廷未承认。",
+  "cite": [
+   {
+    "w": "liaoshi",
+    "loc": "卷30 本纪第三十 天祚皇帝四",
+    "url": "https://zh.wikisource.org/wiki/遼史/卷30"
    }
   ]
  },
@@ -1876,7 +1929,7 @@
    "precision": "exact"
   },
   "calendar": "960年陈桥兵变，1127年靖康之变。",
-  "inclusion": "complete",
+  "inclusion": "continuous",
   "inclusionNote": "收九帝。",
   "line": "main",
   "cite": [
@@ -1904,7 +1957,7 @@
    "precision": "exact"
   },
   "calendar": "1038年李元昊称帝，1227年降蒙古。",
-  "inclusion": "complete",
+  "inclusion": "continuous",
   "inclusionNote": "收十帝。",
   "cite": [
    {
@@ -1932,7 +1985,7 @@
    "precision": "exact"
   },
   "calendar": "1115年完颜阿骨打称帝，1234年蔡州城破。",
-  "inclusion": "complete",
+  "inclusion": "continuous",
   "inclusionNote": "收十帝（含海陵王、卫绍王、末帝完颜承麟）。",
   "cite": [
    {
@@ -1956,7 +2009,7 @@
    "precision": "exact"
   },
   "calendar": "1127年高宗在应天府即位，1279年崖山之战。",
-  "inclusion": "complete",
+  "inclusion": "continuous",
   "inclusionNote": "收九帝；明受之变中被拥立的赵旉与高宗复位单列。",
   "line": "main",
   "cite": [
@@ -1983,7 +2036,7 @@
    "precision": "exact"
   },
   "calendar": "1206年铁木真称成吉思汗；1271年忽必烈建国号大元。",
-  "inclusion": "complete",
+  "inclusion": "continuous",
   "inclusionNote": "收成吉思汗至忽必烈五位大汗及阿里不哥；拖雷监国与两位皇后称制单列为摄政。",
   "cite": [
    {
@@ -2008,7 +2061,7 @@
    "precision": "exact"
   },
   "calendar": "1271年建国号大元，1279年灭南宋，1368年顺帝北走（北元延续）。",
-  "inclusion": "complete",
+  "inclusion": "continuous",
   "inclusionNote": "收世祖至顺帝；上都所立天顺帝单列，文宗两次即位分列。",
   "line": "main",
   "cite": [
@@ -2033,7 +2086,7 @@
    "precision": "exact"
   },
   "calendar": "1368年朱元璋称帝，1644年崇祯帝自缢。南明另列。",
-  "inclusion": "complete",
+  "inclusion": "continuous",
   "inclusionNote": "收十六帝十七个节点（英宗两次即位）。",
   "line": "main",
   "cite": [
@@ -2080,7 +2133,7 @@
    "precision": "exact"
   },
   "calendar": "1644年弘光帝在南京即位，1662年永历帝被杀；明郑沿用永历年号至1683年，不另收。",
-  "inclusion": "complete",
+  "inclusion": "continuous",
   "inclusionNote": "收弘光、隆武、绍武、永历四帝及鲁王监国。",
   "cite": [
    {
@@ -2110,7 +2163,7 @@
    "precision": "exact"
   },
   "calendar": "1616年努尔哈赤建元天命，1636年皇太极改国号清。",
-  "inclusion": "complete",
+  "inclusion": "continuous",
   "inclusionNote": "收努尔哈赤、皇太极二汗。",
   "cite": [
    {
@@ -2134,7 +2187,7 @@
    "precision": "exact"
   },
   "calendar": "以1636年改国号清为起点；1644年入关、迁都北京；1912年2月12日宣统帝退位。1917年张勋复辟不计入交接。",
-  "inclusion": "complete",
+  "inclusion": "continuous",
   "inclusionNote": "收皇太极（称帝）至宣统帝十一帝。",
   "line": "main",
   "cite": [

@@ -20,7 +20,7 @@
   "sources": [
    {
     "title": "《史记·夏本纪》",
-    "url": "https://zh.wikisource.org/wiki/史記/卷002"
+    "url": "https://zh.wikisource.org/wiki/史記_(維基文庫點校本)/卷002"
    },
    {
     "title": "《尚书》（含《禹贡》《甘誓》）",
@@ -63,7 +63,7 @@
   "span": {
    "start": -1600,
    "end": -1046,
-   "label": "约前1600—前1046（通行断代）"
+   "label": "约前1600—约前1046（夏商周断代工程拟定）"
   },
   "aliases": [
    "殷",
@@ -74,11 +74,11 @@
   "sources": [
    {
     "title": "《史记·殷本纪》",
-    "url": "https://zh.wikisource.org/wiki/史記/卷003"
+    "url": "https://zh.wikisource.org/wiki/史記_(維基文庫點校本)/卷003"
    },
    {
     "title": "《史记·周本纪》",
-    "url": "https://zh.wikisource.org/wiki/史記/卷004"
+    "url": "https://zh.wikisource.org/wiki/史記_(維基文庫點校本)/卷004"
    },
    {
     "title": "《尚书》",
@@ -113,7 +113,7 @@
   "span": {
    "start": -1046,
    "end": -771,
-   "label": "前1046—前771（通行断代）"
+   "label": "约前1046（夏商周断代工程拟定）—前771"
   },
   "aliases": [
    "西周王朝"
@@ -123,15 +123,15 @@
   "sources": [
    {
     "title": "《史记·周本纪》",
-    "url": "https://zh.wikisource.org/wiki/史記/卷004"
+    "url": "https://zh.wikisource.org/wiki/史記_(維基文庫點校本)/卷004"
    },
    {
     "title": "《史记·鲁周公世家》",
-    "url": "https://zh.wikisource.org/wiki/史記/卷033"
+    "url": "https://zh.wikisource.org/wiki/史記_(維基文庫點校本)/卷033"
    },
    {
     "title": "《国语·周语上》",
-    "url": "https://zh.wikisource.org/wiki/國語/周語上"
+    "url": "https://zh.wikisource.org/wiki/國語/卷01"
    },
    {
     "title": "《尚书》",
@@ -180,7 +180,7 @@
   "sources": [
    {
     "title": "《史记·十二诸侯年表》",
-    "url": "https://zh.wikisource.org/wiki/史記/卷014"
+    "url": "https://zh.wikisource.org/wiki/史記_(維基文庫點校本)/卷014"
    },
    {
     "title": "《左传》",
@@ -196,11 +196,11 @@
    },
    {
     "title": "《史记·越王勾践世家》",
-    "url": "https://zh.wikisource.org/wiki/史記/卷041"
+    "url": "https://zh.wikisource.org/wiki/史記_(維基文庫點校本)/卷041"
    },
    {
     "title": "《史记·管晏列传》",
-    "url": "https://zh.wikisource.org/wiki/史記/卷062"
+    "url": "https://zh.wikisource.org/wiki/史記_(維基文庫點校本)/卷062"
    },
    {
     "title": "《韩非子·说林上》",
@@ -243,19 +243,19 @@
   "sources": [
    {
     "title": "《史记·六国年表》",
-    "url": "https://zh.wikisource.org/wiki/史記/卷015"
+    "url": "https://zh.wikisource.org/wiki/史記_(維基文庫點校本)/卷015"
    },
    {
     "title": "《史记·商君列传》",
-    "url": "https://zh.wikisource.org/wiki/史記/卷068"
+    "url": "https://zh.wikisource.org/wiki/史記_(維基文庫點校本)/卷068"
    },
    {
     "title": "《史记·孙子吴起列传》",
-    "url": "https://zh.wikisource.org/wiki/史記/卷065"
+    "url": "https://zh.wikisource.org/wiki/史記_(維基文庫點校本)/卷065"
    },
    {
     "title": "《史记·廉颇蔺相如列传》",
-    "url": "https://zh.wikisource.org/wiki/史記/卷081"
+    "url": "https://zh.wikisource.org/wiki/史記_(維基文庫點校本)/卷081"
    },
    {
     "title": "《资治通鉴·周纪一》",
@@ -267,7 +267,7 @@
    },
    {
     "title": "《史记·秦始皇本纪》",
-    "url": "https://zh.wikisource.org/wiki/史記/卷006"
+    "url": "https://zh.wikisource.org/wiki/史記_(維基文庫點校本)/卷006"
    }
   ],
   "verify": [
@@ -298,19 +298,19 @@
   "sources": [
    {
     "title": "《史记·秦始皇本纪》",
-    "url": "https://zh.wikisource.org/wiki/史記/卷006"
+    "url": "https://zh.wikisource.org/wiki/史記_(維基文庫點校本)/卷006"
    },
    {
     "title": "《史记·项羽本纪》",
-    "url": "https://zh.wikisource.org/wiki/史記/卷007"
+    "url": "https://zh.wikisource.org/wiki/史記_(維基文庫點校本)/卷007"
    },
    {
     "title": "《史记·高祖本纪》",
-    "url": "https://zh.wikisource.org/wiki/史記/卷008"
+    "url": "https://zh.wikisource.org/wiki/史記_(維基文庫點校本)/卷008"
    },
    {
     "title": "《史记·陈涉世家》",
-    "url": "https://zh.wikisource.org/wiki/史記/卷048"
+    "url": "https://zh.wikisource.org/wiki/史記_(維基文庫點校本)/卷048"
    },
    {
     "title": "国家税务总局：睡虎地秦简资料",
@@ -363,7 +363,8 @@
    },
    {
     "title": "《汉书·高帝纪下》",
-    "url": "https://zh.wikisource.org/wiki/漢書/卷001下"
+    "url": "https://zh.wikisource.org/wiki/漢書/卷001",
+    "chapter": "高帝纪"
    },
    {
     "title": "《汉书·武帝纪》",
@@ -375,7 +376,8 @@
    },
    {
     "title": "《汉书·王莽传上》",
-    "url": "https://zh.wikisource.org/wiki/漢書/卷099上"
+    "url": "https://zh.wikisource.org/wiki/漢書/卷099上",
+    "chapter": "王莽传第六十九上"
    },
    {
     "title": "《后汉书·祭祀志下》（四库本卷十九）",
@@ -430,19 +432,23 @@
    },
    {
     "title": "《后汉书·孝和孝殇帝纪》",
-    "url": "https://zh.wikisource.org/wiki/後漢書/卷4"
+    "url": "https://zh.wikisource.org/wiki/後漢書/卷4",
+    "chapter": "孝和孝殇皇帝"
    },
    {
     "title": "《后汉书·孝灵帝纪》",
-    "url": "https://zh.wikisource.org/wiki/後漢書/卷8"
+    "url": "https://zh.wikisource.org/wiki/後漢書/卷8",
+    "chapter": "孝灵皇帝"
    },
    {
     "title": "《后汉书·孝献帝纪》",
-    "url": "https://zh.wikisource.org/wiki/後漢書/卷9"
+    "url": "https://zh.wikisource.org/wiki/後漢書/卷9",
+    "chapter": "孝献帝"
    },
    {
     "title": "《后汉书·皇后纪下》",
-    "url": "https://zh.wikisource.org/wiki/後漢書/卷10下"
+    "url": "https://zh.wikisource.org/wiki/後漢書/卷10下",
+    "chapter": "皇后纪第十下"
    },
    {
     "title": "《后汉书·宦者列传》（蔡伦传）",
@@ -607,7 +613,8 @@
    },
    {
     "title": "《宋书·隐逸传》（维基文库）",
-    "url": "https://zh.wikisource.org/wiki/宋書/卷93"
+    "url": "https://zh.wikisource.org/wiki/宋書/卷93",
+    "chapter": "隐逸"
    },
    {
     "title": "故宫博物院：冯承素摹《兰亭序》等藏品",
@@ -642,6 +649,7 @@
    "liusong",
    "nanqi",
    "liang",
+   "houjing-han",
    "chen",
    "beiwei",
    "dongwei",
@@ -737,7 +745,8 @@
    },
    {
     "title": "《隋书》卷五十九：越王杨侗与杨广庙谥（维基文库）",
-    "url": "https://zh.wikisource.org/wiki/隋書/卷59"
+    "url": "https://zh.wikisource.org/wiki/隋書/卷59",
+    "chapter": "炀帝三男"
    },
    {
     "title": "《南史·陈本纪下》（维基文库）",
@@ -749,7 +758,8 @@
    },
    {
     "title": "《旧唐书·李密传》（维基文库）",
-    "url": "https://zh.wikisource.org/wiki/舊唐書/卷53"
+    "url": "https://zh.wikisource.org/wiki/舊唐書/卷53",
+    "chapter": "李密"
    },
    {
     "title": "《新唐书》（维基文库；李密传、选举志）",
@@ -808,7 +818,8 @@
    },
    {
     "title": "《旧五代史》卷四十·明宗纪（维基文库，唐哀帝庙谥议）",
-    "url": "https://zh.wikisource.org/wiki/舊五代史/卷40"
+    "url": "https://zh.wikisource.org/wiki/舊五代史/卷40",
+    "chapter": "天成四年"
    },
    {
     "title": "《资治通鉴》（维基文库）",
@@ -895,7 +906,8 @@
    },
    {
     "title": "《宋史》卷一·太祖纪上（维基文库）",
-    "url": "https://zh.wikisource.org/wiki/宋史/卷001"
+    "url": "https://zh.wikisource.org/wiki/宋史/卷001",
+    "chapter": "太祖一"
    },
    {
     "title": "山西大学云冈学：五代十国历史纪年",
@@ -924,12 +936,13 @@
   "primary": "liao",
   "regimes": [
    "liao",
+   "beiliao",
    "xiliao"
   ],
   "span": {
-   "start": 916,
+   "start": 907,
    "end": 1125,
-   "label": "916—1125"
+   "label": "907／916—1125（《辽史》太祖元年即皇帝位，神册元年建元）"
   },
   "aliases": [
    "契丹",
@@ -952,7 +965,8 @@
    },
    {
     "title": "《资治通鉴》卷280·后晋借兵与割地",
-    "url": "https://zh.wikisource.org/zh-hans/資治通鑑_(四庫全書本)/卷280"
+    "url": "https://zh.wikisource.org/zh-hans/資治通鑑_(四庫全書本)/卷280",
+    "chapter": "后晋纪一"
    },
    {
     "title": "辽朝君主列表（固定版本）",
@@ -968,11 +982,13 @@
    },
    {
     "title": "《辽史》卷89·耶律和尚传（四库本译名华善）",
-    "url": "https://zh.wikisource.org/zh-hans/遼史_(四庫全書本)/卷089"
+    "url": "https://zh.wikisource.org/zh-hans/遼史_(四庫全書本)/卷089",
+    "chapter": "耶律华善"
    },
    {
     "title": "《辽史》卷27·天祚皇帝纪",
-    "url": "https://zh.wikisource.org/zh-hans/遼史_(四庫全書本)/卷027"
+    "url": "https://zh.wikisource.org/zh-hans/遼史_(四庫全書本)/卷027",
+    "chapter": "天祚皇帝一"
    }
   ],
   "verify": [
@@ -1029,7 +1045,8 @@
    },
    {
     "title": "《续资治通鉴长编》卷2·释兵权",
-    "url": "https://zh.wikisource.org/zh-hans/續資治通鑑長編/卷002"
+    "url": "https://zh.wikisource.org/zh-hans/續資治通鑑長編/卷002",
+    "chapter": "石守信"
    },
    {
     "title": "上海博物馆：赵佶《楷书千字文》卷",
@@ -1078,7 +1095,8 @@
    },
    {
     "title": "《西夏纪》卷7·宋夏边事",
-    "url": "https://zh.wikisource.org/zh-hans/西夏紀/07"
+    "url": "https://zh.wikisource.org/zh-hans/西夏紀/07",
+    "chapter": "宝元二年"
    },
    {
     "title": "西夏君主列表：庙号、谥号、年号",
@@ -1142,11 +1160,13 @@
    },
    {
     "title": "《金史》卷6·世宗纪上",
-    "url": "https://zh.wikisource.org/zh-hans/金史_(四庫全書本)/卷006"
+    "url": "https://zh.wikisource.org/zh-hans/金史_(四庫全書本)/卷006",
+    "chapter": "世宗上"
    },
    {
     "title": "《金史》卷75·左企弓传",
-    "url": "https://zh.wikisource.org/zh-hans/金史_(四庫全書本)/卷075"
+    "url": "https://zh.wikisource.org/zh-hans/金史_(四庫全書本)/卷075",
+    "chapter": "左企弓"
    },
    {
     "title": "商务印书馆《元好问词评析》",
@@ -1182,7 +1202,8 @@
    },
    {
     "title": "《宋史》卷29·高宗本纪",
-    "url": "https://zh.wikisource.org/zh-hans/宋史_(四庫全書本)/卷029"
+    "url": "https://zh.wikisource.org/zh-hans/宋史_(四庫全書本)/卷029",
+    "chapter": "高宗六"
    },
    {
     "title": "宋朝君主列表：赵㬎、赵昰、赵昺及宋帝名号",
@@ -1198,7 +1219,8 @@
    },
    {
     "title": "《宋史》卷383·虞允文传",
-    "url": "https://zh.wikisource.org/zh-hans/宋史/卷383"
+    "url": "https://zh.wikisource.org/zh-hans/宋史/卷383",
+    "chapter": "虞允文"
    },
    {
     "title": "熊燕军《战略错位与宋蒙（元）襄樊之战》（2013）",
@@ -1274,11 +1296,13 @@
    },
    {
     "title": "《元史》卷87·百官志：宣政院",
-    "url": "https://zh.wikisource.org/zh-hans/元史/卷087"
+    "url": "https://zh.wikisource.org/zh-hans/元史/卷087",
+    "chapter": "宣政院"
    },
    {
     "title": "《元史》卷127·伯颜传：临安出降",
-    "url": "https://zh.wikisource.org/zh-hans/元史/卷127"
+    "url": "https://zh.wikisource.org/zh-hans/元史/卷127",
+    "chapter": "伯颜"
    },
    {
     "title": "古文岛：《西厢记》第五本第四折",
@@ -1429,7 +1453,8 @@
    },
    {
     "title": "《清皇室四谱》卷一：清帝全谥、累谥（维基文库）",
-    "url": "https://zh.wikisource.org/wiki/清皇室四譜/卷一"
+    "url": "https://zh.wikisource.org/wiki/清皇室四譜/卷一",
+    "chapter": "肇祖原皇帝"
    },
    {
     "title": "沈阳故宫博物院《清朝皇帝简表》：正式年号与简谥",

@@ -69,7 +69,7 @@ async function dataChecks() {
     assert.deepStrictEqual(sameYear, ['李显', '李旦']);
   });
 
-  await check('the completeness guard rejects a Tang line with a missing ruler', () => {
+  await check('the year-coverage guard rejects a Tang line with a missing reign', () => {
     const broken = clone();
     const drop = broken.successions.findIndex((e) => e.id === 'tang:12');
     broken.successions.splice(drop, 1);
@@ -78,7 +78,70 @@ async function dataChecks() {
       e.id = `tang:${String(i + 1).padStart(2, '0')}`;
     });
     const { errors } = validate(broken, map);
-    assert(errors.some((e) => /line tang: gap 762–779/.test(e)), errors.join('\n'));
+    assert(errors.some((e) => /line tang: years 762–779 are covered by no reign/.test(e)), errors.join('\n'));
+  });
+
+  await check('the independent Tang expectation rejects a swapped same-year order', () => {
+    const broken = clone();
+    const [a, b] = [broken.successions.find((e) => e.id === 'tang:04'), broken.successions.find((e) => e.id === 'tang:05')];
+    [a.person, b.person] = [b.person, a.person];
+    const { errors } = validate(broken, map);
+    assert(errors.some((e) => e.startsWith('reviewed.tang: node 4 should be 684 李显')), errors.join('\n'));
+  });
+
+  await check('the calendar guard rejects 683/684 without the year-end dates', () => {
+    const broken = clone();
+    delete broken.successions.find((e) => e.id === 'tang:03').end.calendar;
+    const { errors } = validate(broken, map);
+    assert(errors.some((e) => e.startsWith('successions.tang:03: ends in 683 but tang:04 starts in 684')), errors.join('\n'));
+  });
+
+  await check('chapter URLs follow the shared naming and need a verified page record', () => {
+    const broken = clone();
+    broken.successions.find((e) => e.id === 'tang:03').cite[0].url = 'https://zh.wikisource.org/wiki/新唐書/卷3';
+    const { errors } = validate(broken, map);
+    assert(errors.some((e) => e.includes('新唐書 chapter pages are named 卷003-style')), errors.join('\n'));
+    assert(errors.some((e) => e.includes('新唐書/卷3 has no verified record')), errors.join('\n'));
+    const urls = new Set(src.successions.flatMap((e) => e.cite.map((c) => c.url)).filter(Boolean));
+    for (const n of ['001', '002', '003', '004', '005', '006', '007', '008', '009', '010']) assert(urls.has(`https://zh.wikisource.org/wiki/新唐書/卷${n}`), n);
+    for (const url of urls) assert.strictEqual(src.pages[url].status, 200, url);
+  });
+
+  await check('deleting any one of the reported short reigns fails the build', () => {
+    const reported = [['tang', '李重茂'], ['tang', '李诵'], ['tang', '李裕'], ['nansong', '赵旉'], ['jin', '完颜承麟'], ['beiwei', '元姑娘'], ['ming', '朱常洛']];
+    for (const [line, name] of reported) {
+      const broken = clone();
+      const names = new Map(broken.persons.map((p) => [p.id, p.name]));
+      const victim = broken.successions.find((e) => e.line === line && names.get(e.person) === name);
+      assert(victim, `${line} ${name} missing from the data`);
+      broken.successions.splice(broken.successions.indexOf(victim), 1);
+      if (!broken.successions.some((e) => e.person === victim.person)) broken.persons = broken.persons.filter((p) => p.id !== victim.person);
+      broken.successions.filter((e) => e.line === line).forEach((e, i) => {
+        e.order = i + 1;
+        e.id = `${line}:${String(i + 1).padStart(2, '0')}`;
+      });
+      const { errors } = validate(broken, map);
+      assert(errors.some((e) => e.startsWith(`reviewed.shortReigns ${name}:`)), `${name}: ${errors.join(' | ')}`);
+    }
+  });
+
+  await check('reviewed findings are fixed in the data', () => {
+    const ev = (person) => src.successions.filter((e) => e.person === person);
+    const person = (id) => src.persons.find((p) => p.id === id);
+    assert.strictEqual(ev('liang.houjing')[0].regime, 'houjing-han');
+    assert.strictEqual(ev('liao.yelvchun')[0].regime, 'beiliao');
+    assert(person('liao.yelvchun').temple.startsWith('宣宗') && person('liao.yelvchun').posthumous.startsWith('孝章皇帝'));
+    assert.deepStrictEqual(ev('beiliao.xiaodefei').map((e) => e.kind), ['regency']);
+    const xz = ev('beiwei.xiaozhuang')[0];
+    assert.strictEqual(xz.end.year, 531);
+    assert(!/同年被/.test(xz.note), xz.note);
+    assert(!/并立约四十日/.test(ev('nanming.shaowu')[0].note));
+    assert.strictEqual(ev('nanming.luwang')[0].kind, 'regency');
+    const liao = src.regimes.find((r) => r.id === 'liao');
+    assert(liao.start.year === 907 && liao.start.label.includes('916'));
+    assert.deepStrictEqual(ev('qing.hongtaiji').map((e) => e.eras), [['天聪'], ['崇德']]);
+    assert.deepStrictEqual(ev('tang.zhongzong').map((e) => e.eras), [['嗣圣'], ['神龙', '景龙']]);
+    assert(ev('liang.xiaozhengde').length === 1 && ev('beiwei.yuanhao').length === 1);
   });
 
   await check('the map-ref guard rejects a settlement that is not on the map', () => {
@@ -112,7 +175,7 @@ async function dataChecks() {
       const evs = src.successions.filter((e) => e.line === line);
       assert(evs.length > 0);
       assert(evs.every((e) => e.start.year === null && e.start.precision === 'traditional'), line);
-      assert.notStrictEqual(src.regimes.find((r) => r.id === line).inclusion, 'complete');
+      assert.notStrictEqual(src.regimes.find((r) => r.id === line).inclusion, 'continuous');
     }
   });
 }
@@ -248,8 +311,9 @@ class Page {
   send(method, params) {
     return this.browser.send(method, params, this.sessionId);
   }
-  viewport(width, height) {
-    return this.send('Emulation.setDeviceMetricsOverride', { width, height, deviceScaleFactor: 1, mobile: width < 700 });
+  async viewport(width, height) {
+    await this.send('Emulation.setDeviceMetricsOverride', { width, height, deviceScaleFactor: 1, mobile: width < 700 });
+    await this.send('Emulation.setTouchEmulationEnabled', width < 700 ? { enabled: true, maxTouchPoints: 1 } : { enabled: false });
   }
   async eval(expression) {
     const r = await this.send('Runtime.evaluate', { expression, awaitPromise: true, returnByValue: true });
@@ -269,9 +333,38 @@ class Page {
     await this.send('Page.navigate', { url });
     await this.waitFor('document.readyState === "complete"');
   }
-  async click(selector) {
-    const ok = await this.eval(`(() => { const el = document.querySelector(${JSON.stringify(selector)}); if (!el) return false; el.scrollIntoView({block:'center', inline:'center'}); el.click(); return true; })()`);
-    assert(ok, `no element for ${selector}`);
+  async target(selector, part) {
+    const t = await this.eval(`(() => {
+      const el = document.querySelector(${JSON.stringify(selector)});
+      if (!el) return { missing: true };
+      const aim = ${JSON.stringify(part || null)} ? el.querySelector(${JSON.stringify(part || '')}) || el : el;
+      aim.scrollIntoView({ block: 'center', inline: 'center' });
+      const r = aim.getBoundingClientRect();
+      const x = r.left + r.width / 2;
+      const y = r.top + r.height / 2;
+      const hit = document.elementFromPoint(x, y);
+      const describe = (n) => n ? n.tagName.toLowerCase() + (n.className ? '.' + String(n.className).split(' ').join('.') : '') + (n.dataset && n.dataset.regime ? '[' + n.dataset.regime + ']' : '') : 'nothing';
+      return { x, y, ok: Boolean(hit && (hit === el || el.contains(hit))), hit: describe(hit) };
+    })()`);
+    assert(!t.missing, `no element for ${selector}`);
+    assert(t.ok, `${selector} is covered by ${t.hit} at its centre`);
+    return t;
+  }
+  async click(selector, part) {
+    const { x, y } = await this.target(selector, part);
+    await this.send('Input.dispatchMouseEvent', { type: 'mouseMoved', x, y });
+    await this.send('Input.dispatchMouseEvent', { type: 'mousePressed', x, y, button: 'left', buttons: 1, clickCount: 1 });
+    await this.send('Input.dispatchMouseEvent', { type: 'mouseReleased', x, y, button: 'left', buttons: 0, clickCount: 1 });
+  }
+  async tap(selector, part) {
+    const { x, y } = await this.target(selector, part);
+    await this.send('Input.synthesizeTapGesture', { x, y, gestureSourceType: 'touch' });
+  }
+  async key(key, modifiers = 0) {
+    const map = { Enter: { code: 'Enter', windowsVirtualKeyCode: 13, text: '\r' }, Tab: { code: 'Tab', windowsVirtualKeyCode: 9 }, Escape: { code: 'Escape', windowsVirtualKeyCode: 27 } };
+    const k = map[key];
+    await this.send('Input.dispatchKeyEvent', { type: k.text ? 'keyDown' : 'rawKeyDown', key, modifiers, ...k });
+    await this.send('Input.dispatchKeyEvent', { type: 'keyUp', key, modifiers, ...k, text: undefined });
   }
   async shot(name) {
     if (!SHOTS_DIR) return;
@@ -309,6 +402,14 @@ async function moduleChecks(page, base) {
     await page.shot('desktop-tang');
   });
 
+  await check('every 唐 name label is the top hit at its centre and a real mouse click opens it', async () => {
+    for (let i = 1; i <= 26; i++) await page.target(`.ds-node[data-event="tang:${String(i).padStart(2, '0')}"]`, '.ds-node-label');
+    await page.click('.ds-node[data-event="tang:06"]', '.ds-node-label');
+    await page.waitFor(`document.querySelector('.ds-detail[data-kind="event"][data-id="tang:06"]')`);
+    await page.click('[data-action="back"]');
+    await page.waitFor(`document.querySelector('.ds-detail[data-kind="period"][data-id="tang"]')`);
+  });
+
   await check('axis positions are linear in real years (nodes and regime bars)', async () => {
     const nodes = await page.eval(axisNodes('tang'));
     const [a, b] = [nodes[0], nodes[nodes.length - 1]];
@@ -339,7 +440,7 @@ async function moduleChecks(page, base) {
   await check('clicking a node opens its detail with temple name, eras and readable sources', async () => {
     await page.click('.ds-node[data-event="tang:24"]');
     await page.waitFor(`document.querySelector('.ds-detail[data-kind="event"][data-id="tang:24"]')`);
-    const detail = await page.eval(`(() => { const d = document.querySelector('.ds-detail'); return { text: d.textContent, links: [...d.querySelectorAll('.ds-source-link')].map(a => ({ href: a.href, text: a.textContent })), locs: [...d.querySelectorAll('.ds-source-loc')].map(s => s.textContent) }; })()`);
+    const detail = await page.eval(`(() => { const d = document.querySelector('.ds-detail'); return { text: d.textContent, links: [...d.querySelectorAll('.ds-source-link')].map(a => ({ href: a.href, text: a.textContent })), locs: [...d.querySelectorAll('.ds-sources .ds-source')].map(s => s.textContent) }; })()`);
     assert(detail.text.includes('李裕') && detail.text.includes('短暂拥立'));
     assert(detail.locs.some((l) => l.includes('卷262')));
     assert(detail.links.some((l) => l.href.startsWith('https://zh.wikisource.org/') && l.text.includes('资治通鉴')));
@@ -400,10 +501,76 @@ async function moduleChecks(page, base) {
     await page.waitFor(`document.querySelector('.ds-detail[data-id="beisong"]')`);
     await page.click('.ds-bar[data-regime="liao"]');
     await page.waitFor(`document.querySelector('.ds-detail[data-kind="regime"][data-id="liao"]')`);
+  });
+
+  await check('唐 overview lists the 26 nodes once and no empty succession list', async () => {
+    await page.click('[data-action="period"][data-period="tang"]');
+    await page.waitFor(`document.querySelector('.ds-detail[data-kind="period"][data-id="tang"]')`);
+    const lists = await page.eval(`[...document.querySelectorAll('.ds-detail .ds-succession')].map(s => ({ regime: s.dataset.regime, n: s.querySelectorAll('.ds-succ-item').length, head: s.querySelector('h4').textContent }))`);
+    assert.deepStrictEqual(lists.map((l) => [l.regime, l.n]), [['tang', 26]], JSON.stringify(lists));
+    assert(lists[0].head.includes('已逐一核对 26 个节点'), lists[0].head);
+    for (const p of await page.eval(`[...document.querySelectorAll('.ds-chip')].map(c => c.dataset.period)`)) {
+      await page.click(`[data-action="period"][data-period="${p}"]`);
+      await page.waitFor(`document.querySelector('.ds-detail[data-kind="period"][data-id="${p}"]')`);
+      const empty = await page.eval(`[...document.querySelectorAll('.ds-detail .ds-succession')].filter(s => s.dataset.inclusion !== 'span' && !s.querySelector('.ds-succ-item')).map(s => s.dataset.regime)`);
+      assert.deepStrictEqual(empty, [], `${p} shows an empty succession list`);
+    }
+  });
+
+  await check('clicking 武周 lists only 武则天, in Tang-line order, and 高频 keeps it', async () => {
     await page.click('[data-action="period"][data-period="tang"]');
     await page.click('.ds-bar[data-regime="wuzhou"]');
     await page.waitFor(`document.querySelector('.ds-detail[data-kind="regime"][data-id="wuzhou"]')`);
-    assert.strictEqual(await page.eval(`document.querySelectorAll('.ds-detail .ds-succ-item').length`), 26);
+    const read = `({ title: document.querySelector('.ds-detail-title').textContent, items: [...document.querySelectorAll('.ds-detail .ds-succ-item')].map(b => ({ event: b.dataset.event, order: b.dataset.order, text: b.textContent, hf: b.classList.contains('is-hf') })) })`;
+    const got = await page.eval(read);
+    assert.strictEqual(got.title, '武周');
+    assert.deepStrictEqual(got.items.map((i) => [i.event, i.order]), [['tang:06', '6']]);
+    assert(got.items[0].text.includes('武则天'));
+    await page.click('[data-action="toggle-hf"]');
+    const hf = await page.eval(read);
+    assert.strictEqual(hf.items.length, 1);
+    assert(hf.items[0].hf);
+    assert.strictEqual(await page.eval(axisNodes('tang') + '.length'), 26);
+    await page.click('[data-action="toggle-hf"]');
+  });
+
+  await check('the 武周 interval is printed on the axis and in the list, not only in a tooltip', async () => {
+    await page.click('[data-action="period"][data-period="tang"]');
+    await page.waitFor(`document.querySelector('.ds-detail[data-kind="period"][data-id="tang"]')`);
+    const axis = await page.eval(`(() => { const l = document.querySelector('.ds-within-label[data-regime="wuzhou"]'); if (!l) return null; const r = l.getBoundingClientRect(); return { text: l.textContent, w: r.width, full: l.scrollWidth <= Math.ceil(r.width) + 1, shown: getComputedStyle(l).visibility !== 'hidden' && r.height > 0 }; })()`);
+    assert(axis && axis.text === '武周 690—705' && axis.full && axis.shown, JSON.stringify(axis));
+    const divider = await page.eval(`(() => { const d = document.querySelector('.ds-succession[data-regime="tang"] .ds-succ-divider'); return d && d.textContent; })()`);
+    assert.strictEqual(divider, '武周 690—705');
+    await page.shot('desktop-tang-wuzhou');
+  });
+
+  await check('高宗 683 and 中宗 684 read in one calendar with the dates shown', async () => {
+    await page.click('.ds-node[data-event="tang:03"]');
+    await page.waitFor(`document.querySelector('.ds-detail[data-id="tang:03"]')`);
+    const gaozong = await page.eval(`document.querySelector('.ds-facts').textContent`);
+    assert(gaozong.includes('终了历日弘道元年十二月丁巳（儒略历683年12月27日）'), gaozong);
+    const link = await page.eval(`[...document.querySelectorAll('.ds-detail .ds-source-link')].map(a => decodeURI(a.href))`);
+    assert.deepStrictEqual(link, ['https://zh.wikisource.org/wiki/新唐書/卷003']);
+    await page.click('.ds-node[data-event="tang:04"]');
+    await page.waitFor(`document.querySelector('.ds-detail[data-id="tang:04"]')`);
+    const zhongzong = await page.eval(`document.querySelector('.ds-facts').textContent`);
+    assert(zhongzong.includes('起始历日弘道元年十二月甲子（儒略历684年1月3日）；农历岁末，公历已入684年'), zhongzong);
+  });
+
+  await check('乌台诗案 links its verified chapter; an unverified chapter is marked and the book link is labelled', async () => {
+    await page.click('[data-action="period"][data-period="beisong"]');
+    await page.eval(`document.querySelector('.ds-branch[data-branch="battle"]').open = true`);
+    const id = await page.eval(`[...document.querySelectorAll('.ds-item')].find(b => b.textContent.includes('乌台诗案')).dataset.item`);
+    await page.click(`[data-action="item"][data-item="${id}"]`);
+    await page.waitFor(`document.querySelector('.ds-detail[data-kind="item"]')`);
+    assert.deepStrictEqual(await page.eval(`[...document.querySelectorAll('.ds-detail .ds-source-link')].map(a => decodeURI(a.href))`), ['https://zh.wikisource.org/wiki/宋史/卷338']);
+    await page.click('[data-action="period"][data-period="nanbei"]');
+    await page.click('.ds-bar[data-regime="xiwei"]');
+    await page.waitFor(`document.querySelector('.ds-detail[data-kind="regime"][data-id="xiwei"]')`);
+    const src = await page.eval(`(() => { const li = document.querySelector('.ds-detail .ds-sources .ds-source'); return { text: li.textContent, chapterLinks: li.querySelectorAll('.ds-source-link').length, book: [...li.querySelectorAll('.ds-source-book')].map(a => ({ text: a.textContent, href: decodeURI(a.href) })) }; })()`);
+    assert(src.text.includes('卷5') && src.text.includes('卷页未核'), src.text);
+    assert.strictEqual(src.chapterLinks, 0);
+    assert.deepStrictEqual(src.book, [{ text: '全书目录', href: 'https://zh.wikisource.org/wiki/北史' }]);
   });
 
   await check('map button calls onMapFocus once with validated refs and keeps the panel open', async () => {
@@ -500,11 +667,53 @@ async function moduleChecks(page, base) {
     assert(m.font >= 13);
     assert(m.panelWidth >= 360);
     assert.strictEqual((await page.eval(axisNodes('tang'))).length, 26);
+    for (let i = 1; i <= 26; i++) await page.target(`.ds-node[data-event="tang:${String(i).padStart(2, '0')}"]`, '.ds-node-label');
     await page.shot('narrow-tang');
-    await page.click('.ds-node[data-event="tang:24"]');
+    await page.tap('.ds-node[data-event="tang:06"]', '.ds-node-label');
+    await page.waitFor(`document.querySelector('.ds-detail[data-id="tang:06"]')`);
+    await page.tap('[data-action="back"]');
+    await page.waitFor(`document.querySelector('.ds-detail[data-kind="period"][data-id="tang"]')`);
+    await page.tap('.ds-node[data-event="tang:24"]', '.ds-node-label');
     await page.waitFor(`document.querySelector('.ds-detail[data-id="tang:24"]')`);
     await page.shot('narrow-detail');
     await page.viewport(1280, 820);
+  });
+
+  await check('keyboard: Enter keeps focus on the period, opens a node, and 返回 restores focus', async () => {
+    await mount(page, { initial: 'tang' });
+    await page.eval(`document.querySelector('.ds-chip[data-period="beisong"]').focus()`);
+    await page.key('Enter');
+    await page.waitFor(`document.querySelector('.ds-detail[data-kind="period"][data-id="beisong"]')`);
+    assert(await page.eval(`document.activeElement.matches('.ds-chip[data-period="beisong"]')`), await page.eval('document.activeElement.outerHTML.slice(0, 80)'));
+    await page.key('Tab');
+    assert(await page.eval(`document.activeElement.matches('.ds-chip[data-period="xixia"]')`));
+    await page.eval(`document.querySelector('.ds-node[data-event="beisong:01"]').focus()`);
+    await page.key('Enter');
+    await page.waitFor(`document.activeElement && document.activeElement.matches('.ds-detail[data-id="beisong:01"] .ds-detail-title')`);
+    await page.key('Tab', 8);
+    assert(await page.eval(`document.activeElement.matches('.ds-back')`));
+    await page.key('Enter');
+    await page.waitFor(`document.activeElement && document.activeElement.matches('.ds-axis .ds-node[data-event="beisong:01"]')`);
+  });
+
+  await check('侯景, 北辽 and 皇太极 show their own regime, titles and per-reign eras', async () => {
+    await mount(page, { initial: 'nanbei' });
+    await page.click('.ds-bar[data-regime="houjing-han"]');
+    await page.waitFor(`document.querySelector('.ds-detail[data-kind="regime"][data-id="houjing-han"]')`);
+    assert.deepStrictEqual(await page.eval(`[...document.querySelectorAll('.ds-detail .ds-succ-item')].map(b => b.dataset.event)`), ['houjing-han:01']);
+    await page.click('.ds-detail .ds-succ-item');
+    await page.waitFor(`document.querySelector('.ds-detail[data-kind="event"][data-id="houjing-han:01"]')`);
+    assert((await page.eval(`document.querySelector('.ds-facts').textContent`)).includes('政权汉（侯景）'));
+    await mount(page, { initial: 'liao' });
+    await page.click('.ds-node[data-event="beiliao:01"]', '.ds-node-label');
+    await page.waitFor(`document.querySelector('.ds-detail[data-id="beiliao:01"]')`);
+    const chun = await page.eval(`document.querySelector('.ds-facts').textContent`);
+    assert(chun.includes('政权北辽') && chun.includes('庙号宣宗（北辽所上，辽廷未承认）') && chun.includes('谥号孝章皇帝（北辽所上，辽廷未承认）'), chun);
+    await mount(page, { initial: 'qing' });
+    await page.click('.ds-node[data-event="houjin-qing:02"]', '.ds-node-label');
+    await page.waitFor(`document.querySelector('.ds-detail[data-id="houjin-qing:02"]')`);
+    const hong = await page.eval(`document.querySelector('.ds-facts').textContent`);
+    assert(hong.includes('本次年号天聪此人历用年号天聪、崇德'), hong);
   });
 
   await check('dispose removes the view, stylesheet and listeners', async () => {

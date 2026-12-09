@@ -345,6 +345,12 @@
   position: absolute;
   left: 0;
   right: 0;
+  pointer-events: none;
+}
+
+.ds-bar,
+.ds-node {
+  pointer-events: auto;
 }
 
 .ds-bar {
@@ -393,6 +399,21 @@
   background: #e7c2b4;
 }
 
+.ds-within-label {
+  position: absolute;
+  z-index: 2;
+  top: 1px;
+  padding: 0 5px;
+  border-radius: 3px;
+  font-family: var(--ds-serif);
+  font-size: 12px;
+  line-height: 16px;
+  white-space: nowrap;
+  color: #fff;
+  background: var(--ds-red);
+  pointer-events: none;
+}
+
 .ds-bar-label {
   display: block;
   padding: 0 6px;
@@ -404,6 +425,7 @@
 
 .ds-lane-note {
   position: absolute;
+  pointer-events: none;
   top: 22px;
   font-size: 12px;
   color: var(--ds-ink-3);
@@ -725,13 +747,29 @@
   background: rgba(181, 69, 47, 0.07);
 }
 
+.ds-succ-divider {
+  margin: 6px 0 2px;
+  padding: 2px 6px;
+  border-top: 1px dashed rgba(181, 69, 47, 0.45);
+  font-family: var(--ds-serif);
+  font-size: 13px;
+  color: var(--ds-red);
+}
+
+.ds-source-book {
+  margin-left: 6px;
+  font-size: 12px;
+  color: var(--ds-ink-2);
+}
+
 .ds-succ-item.is-selected {
   background: rgba(181, 69, 47, 0.12);
 }
 
 .ds-succ-year,
 .ds-item-year {
-  flex: 0 0 52px;
+  flex: 0 0 auto;
+  min-width: 52px;
   font-size: 12px;
   color: var(--ds-red);
   font-variant-numeric: tabular-nums;

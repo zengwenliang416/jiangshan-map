@@ -23,10 +23,11 @@ const vm = require('vm');
 const ROOT = path.resolve(__dirname, '..');
 const SRC = path.join(ROOT, 'data', 'dynasty-study');
 const OUT = path.join(ROOT, 'js', 'dynasty-study');
-const SOURCES = ['regimes', 'persons', 'successions', 'periods', 'items', 'works'];
+const SOURCES = ['regimes', 'persons', 'successions', 'periods', 'items', 'works', 'reviewed', 'pages'];
 
 const PRECISIONS = new Set(['exact', 'approx', 'proposed', 'traditional']);
-const INCLUSIONS = new Set(['complete', 'selected', 'span']);
+const INCLUSIONS = new Set(['continuous', 'selected', 'span']);
+const NAMES_CHAPTER = /卷[\d一二三四五六七八九十百〇]/;
 const EVENT_KINDS = new Set(['accession', 'restoration', 'proclaim', 'irregular', 'regency']);
 const BRANCHES = new Set(['capital', 'reform', 'person', 'battle', 'system', 'culture', 'book', 'idiom', 'point', 'trap']);
 const SUBS = {
@@ -39,6 +40,58 @@ const VERSION_LINE_RE = /^const ASSET_VERSIONS = .*;$/m;
 
 function readJson(file) {
   return JSON.parse(fs.readFileSync(file, 'utf8'));
+}
+
+const WIKISOURCE_CHAPTER = /^https:\/\/zh\.wikisource\.org\/(?:wiki|zh-hans|zh-hant)\/([^/#?]+)\/([^#?]+)$/;
+
+function citeKeyword(loc) {
+  const word = loc.split(/\s+/).find((w) => !/^卷/.test(w) && !/^(本纪|列传|志|表|载记)第/.test(w) && /^[\u4e00-\u9fa5]+$/.test(w));
+  return word ? word.replace(/传$/, '') : null;
+}
+
+function titleKeyword(source) {
+  if (source.chapter) return source.chapter;
+  const m = /《[^》·]+·([^》]+)》/.exec(source.title);
+  if (m) return m[1];
+  const after = /卷[^·：:（(\s]*[·：:]\s*([^（(，,·]+)/.exec(source.title);
+  return after ? after[1].split(/[、与：:]/)[0].trim() || null : null;
+}
+
+function sourceClaims(src) {
+  const claims = [];
+  const fromCite = (where, cite) => {
+    for (const c of cite || []) if (c.url) claims.push({ where, url: c.url, keyword: citeKeyword(c.loc), loc: c.loc });
+  };
+  for (const r of src.regimes) fromCite(`regimes.${r.id}`, r.cite);
+  for (const e of src.successions) fromCite(`successions.${e.id}`, e.cite);
+  for (const it of src.items) fromCite(`items.${it.id}`, it.cite);
+  for (const p of src.periods) for (const s of p.sources || []) claims.push({ where: `periods.${p.id}`, url: s.url, keyword: titleKeyword(s), title: s.title });
+  return claims;
+}
+
+function chapterClaims(src = loadSources()) {
+  return sourceClaims(src).filter((c) => WIKISOURCE_CHAPTER.test(c.url));
+}
+
+function chapterUrls(src = loadSources()) {
+  return [...new Set(chapterClaims(src).map((c) => c.url))].sort();
+}
+
+function chapterNamingFromSharedSources() {
+  const seen = new Map();
+  const dir = path.join(ROOT, 'data', 'sources');
+  for (const f of fs.readdirSync(dir).filter((x) => x.endsWith('.json'))) {
+    for (const url of fs.readFileSync(path.join(dir, f), 'utf8').match(/https:\/\/zh\.wikisource\.org\/[^"\s]+/g) || []) {
+      const m = WIKISOURCE_CHAPTER.exec(url);
+      const v = m && /^卷(\d+)[上中下]?$/.exec(m[2]);
+      if (!v || Number(v[1]) >= 100) continue;
+      if (!seen.has(m[1])) seen.set(m[1], new Set());
+      seen.get(m[1]).add(v[1].length === 3 ? 'padded' : 'plain');
+    }
+  }
+  const styles = new Map();
+  for (const [work, set] of seen) if (set.size === 1) styles.set(work, [...set][0]);
+  return styles;
 }
 
 function hash8(text) {
@@ -190,18 +243,25 @@ function validate(src, map) {
     const dated = evs.filter((e) => e.start.year !== null);
     if (dated.length && dated.length !== evs.length) err(at, 'either every event on a line has a year or none has');
     for (let i = 1; i < dated.length; i++) {
-      if (dated[i].start.year < dated[i - 1].start.year) err(at, `${dated[i].id} starts before ${dated[i - 1].id}; order must follow time`);
+      const [prev, next] = [dated[i - 1], dated[i]];
+      if (next.start.year < prev.start.year) err(at, `${next.id} starts before ${prev.id}; order must follow time`);
+      if (prev.end.year !== null && next.start.year === prev.end.year + 1 && next.start.shifted && !prev.end.calendar) {
+        err(`successions.${prev.id}`, `ends in ${prev.end.year} but ${next.id} starts in ${next.start.year} by a year-end conversion; give end.calendar so both dates read in one calendar`);
+      }
+      if (prev.end.year !== null && next.start.year === prev.end.year - 1 && prev.end.shifted && !next.start.calendar) {
+        err(`successions.${next.id}`, `starts in ${next.start.year} but ${prev.id} ends in ${prev.end.year} by a year-end conversion; give start.calendar`);
+      }
     }
     const r = regimes.get(line);
-    if (r && r.inclusion === 'complete' && dated.length) {
+    if (r && r.inclusion === 'continuous' && dated.length) {
       const spans = dated.map((e) => [e.start.year, e.end.year === null ? e.start.year : e.end.year]).sort((a, b) => a[0] - b[0]);
-      if (spans[0][0] > r.start.year + 1) err(at, `complete line starts in ${spans[0][0]}, regime starts ${r.start.year}`);
+      if (spans[0][0] > r.start.year + 1) err(at, `continuous line starts in ${spans[0][0]}, regime starts ${r.start.year}`);
       let reach = spans[0][1];
       for (const [s, t] of spans.slice(1)) {
-        if (s > reach + 1) err(at, `gap ${reach}–${s}: a ruler is missing from a line marked complete`);
+        if (s > reach + 1) err(at, `years ${reach}–${s} are covered by no reign on a line marked continuous`);
         reach = Math.max(reach, t);
       }
-      if (reach < r.end.year - 1) err(at, `complete line ends in ${reach}, regime ends ${r.end.year}`);
+      if (reach < r.end.year - 1) err(at, `continuous line ends in ${reach}, regime ends ${r.end.year}`);
     }
   }
   for (const r of src.regimes) {
@@ -209,6 +269,34 @@ function validate(src, map) {
     if (r.inclusion === 'span' && lines.has(r.id)) err(`regimes.${r.id}`, 'a span-only regime must not carry a succession line');
   }
   for (const id of persons.keys()) if (!usedPersons.has(id)) err(`persons.${id}`, 'not referenced by any succession event');
+  for (const sr of src.reviewed.shortReigns) {
+    const hits = (lines.get(sr.line) || []).filter((e) => e.start.year === sr.year && persons.get(e.person) && persons.get(e.person).name === sr.name);
+    if (!isStr(sr.source)) err(`reviewed.shortReigns ${sr.name}`, 'source names where the short reign is recorded');
+    if (hits.length !== 1) err(`reviewed.shortReigns ${sr.name}`, `${sr.year} ${sr.name} must appear once on line ${sr.line}, found ${hits.length}`);
+  }
+  for (const p of persons.values()) {
+    const reigns = src.successions.filter((e) => e.person === p.id);
+    for (const e of reigns) {
+      if (e.eras === undefined) continue;
+      if (!Array.isArray(e.eras) || !Array.isArray(p.eras) || e.eras.some((x) => !p.eras.includes(x))) err(`successions.${e.id}`, `eras of this reign must be among ${p.title}'s eras`);
+    }
+    if (reigns.length > 1 && Array.isArray(p.eras) && p.eras.length && reigns.some((e) => e.eras === undefined)) {
+      err(`persons.${p.id}`, `${p.title} reigned ${reigns.length} times; give each reign its own eras`);
+    }
+  }
+  for (const rv of src.reviewed.lines) {
+    const at = `reviewed.${rv.line}`;
+    const evs = lines.get(rv.line) || [];
+    if (!isStr(rv.source)) err(at, 'source names what the line was checked against');
+    if (evs.length !== rv.nodes.length) err(at, `${rv.nodes.length} reviewed nodes, but the line has ${evs.length}`);
+    rv.nodes.forEach((n, i) => {
+      const e = evs[i];
+      const got = e && { year: e.start.year, name: persons.get(e.person) && persons.get(e.person).name, restoration: e.kind === 'restoration' };
+      if (!got || got.year !== n.year || got.name !== n.name || got.restoration !== n.restoration) {
+        err(at, `node ${i + 1} should be ${n.year} ${n.name}${n.restoration ? ' (restoration)' : ''}, found ${got ? `${got.year} ${got.name}${got.restoration ? ' (restoration)' : ''}` : 'nothing'}`);
+      }
+    });
+  }
 
   // periods
   const periods = new Map();
@@ -264,7 +352,31 @@ function validate(src, map) {
     if (it.map !== undefined) checkMapTarget(at, it.map, map, err);
   }
   for (const id of Object.keys(src.works)) if (!citedWorks.has(id)) err(`works.${id}`, 'registered here but never cited');
+  checkChapterPages(src, err);
   return { errors, works, citedWorks };
+}
+
+function checkChapterPages(src, err) {
+  const naming = chapterNamingFromSharedSources();
+  const claims = chapterClaims(src);
+  const cited = new Set(claims.map((c) => c.url));
+  for (const c of claims) {
+    const m = WIKISOURCE_CHAPTER.exec(c.url);
+    const v = /^卷(\d+)[上中下]?$/.exec(m[2]);
+    const style = naming.get(m[1]);
+    if (v && Number(v[1]) < 100 && style && style !== (v[1].length === 3 ? 'padded' : 'plain')) {
+      err(c.where, `${c.url}: ${m[1]} chapter pages are named ${style === 'padded' ? '卷003' : '卷3'}-style in data/sources`);
+    }
+    const locNum = c.loc && /卷(\d+)/.exec(c.loc);
+    if (v && locNum && Number(locNum[1]) !== Number(v[1])) err(c.where, `loc ${c.loc} names 卷${locNum[1]} but the URL is ${m[2]}`);
+    const page = src.pages[c.url];
+    if (!page || page.status !== 200 || page.canonical !== c.url) {
+      err(c.where, `${c.url} has no verified record; run NODE_USE_ENV_PROXY=1 node scripts/verify_dynasty_study_pages.js`);
+    } else if (c.keyword && !(page.found || []).includes(c.keyword)) {
+      err(c.where, `${c.url} was not found to contain “${c.keyword}”`);
+    }
+  }
+  for (const url of Object.keys(src.pages)) if (!cited.has(url)) err('pages.json', `${url} is no longer cited`);
 }
 
 function checkMapTarget(at, target, map, err) {
@@ -314,8 +426,12 @@ function buildBundle(src, works, citedWorks) {
     regimes: src.regimes,
     persons: src.persons,
     successions: src.successions,
-    periods: src.periods,
+    periods: src.periods.map((p) => ({
+      ...p,
+      sources: p.sources.map((s) => (NAMES_CHAPTER.test(s.title) && !WIKISOURCE_CHAPTER.test(s.url) ? { ...s, chapterUnverified: true } : s)),
+    })),
     items: src.items,
+    reviewed: src.reviewed.lines,
   };
 }
 
@@ -337,12 +453,13 @@ function buildReview(src) {
   out.push('');
   out.push('| 分期 | 政权（收录口径） | 交接节点 | 条目 | 可跳图 |');
   out.push('| --- | --- | --- | --- | --- |');
-  const labels = { complete: '完整', selected: '择要', span: '仅起止' };
+  const labels = { continuous: '连续收录', selected: '择要', span: '仅起止' };
+  const reviewedLines = new Set(src.reviewed.lines.map((r) => r.line));
   const totals = { items: 0, map: 0 };
   for (const p of src.periods) {
     const items = src.items.filter((i) => i.period === p.id);
     const mapped = items.filter((i) => i.map).length;
-    const regs = p.regimes.map((id) => `${regimes.get(id).name}（${labels[regimes.get(id).inclusion]}）`);
+    const regs = p.regimes.map((id) => `${regimes.get(id).name}（${reviewedLines.has(id) ? '已逐一核对' : labels[regimes.get(id).inclusion]}）`);
     const evCount = p.regimes.reduce((s, id) => s + (lines.get(id) || []).length, 0);
     totals.items += items.length;
     totals.map += mapped;
@@ -352,9 +469,14 @@ function buildReview(src) {
   out.push('');
   out.push(`人物 ${src.persons.length} 人；交接事件 ${src.successions.length} 条。条目正文来自整理稿，出处按分期列在 \`periods.json\` 的 \`sources\`，单条出处只在 \`cite\` 字段里有。`);
   out.push('');
-  out.push('## 收录口径（非完整帝系）');
+  out.push('## 收录口径');
   out.push('');
-  for (const r of src.regimes.filter((x) => x.inclusion !== 'complete')) {
+  out.push('- 已逐一核对：节点名单与同年先后对照 `reviewed.json` 所列的独立校对结果，构建时逐项比对。');
+  for (const rv of src.reviewed.lines) out.push(`  - ${regimes.get(rv.line).name}：${rv.nodes.length} 个节点；依据：${rv.source}`);
+  out.push('- 短任名单：下列短暂在位者各有固定出处，删去任何一位构建都会失败。');
+  for (const sr of src.reviewed.shortReigns) out.push(`  - ${regimes.get(sr.line).name} ${sr.year} ${sr.name}：${sr.source}`);
+  out.push('- 连续收录：按通行年表收录，构建只检查各次在位的年份首尾相接、覆盖政权起止，不能证明名单没有漏掉同年内的短暂在位者，也没有逐一核对。');
+  for (const r of src.regimes.filter((x) => x.inclusion !== 'continuous')) {
     out.push(`- ${r.name}（${labels[r.inclusion]}）：${r.inclusionNote}`);
   }
   out.push('');
@@ -367,6 +489,23 @@ function buildReview(src) {
   }
   for (const p of src.persons.filter((x) => x.verify)) out.push(`- 人物 ${p.title}：${p.verify}`);
   for (const p of src.periods) for (const v of p.verify) out.push(`- ${p.name}：${v}`);
+  const noChapterPage = [];
+  for (const [where, cite] of [
+    ...src.regimes.map((r) => [`政权 ${r.name}`, r.cite]),
+    ...src.successions.map((e) => [`交接 ${e.id}`, e.cite]),
+    ...src.items.map((i) => [`条目 ${i.id} ${i.title}`, i.cite || []]),
+  ]) {
+    for (const c of cite) if (!c.url && NAMES_CHAPTER.test(c.loc)) noChapterPage.push(`- ${where}：${c.w} ${c.loc}`);
+  }
+  for (const p of src.periods) for (const s of p.sources) if (NAMES_CHAPTER.test(s.title) && !WIKISOURCE_CHAPTER.test(s.url)) noChapterPage.push(`- 分期 ${p.name}：${s.title}（链接只到全书或外站，未核到该卷页）`);
+  if (noChapterPage.length) {
+    out.push('');
+    out.push('## 卷页未核');
+    out.push('');
+    out.push('下列出处写明了卷次，但没有经 `scripts/verify_dynasty_study_pages.js` 核实过的卷页链接；界面上标“卷页未核”，不拿书名链接代替。');
+    out.push('');
+    out.push(...noChapterPage);
+  }
   const undated = src.items.filter((i) => ['reform', 'battle'].includes(i.branch) && (!i.time || i.time.year === null));
   if (undated.length) {
     out.push('');
@@ -423,4 +562,4 @@ function main() {
 
 if (require.main === module) main();
 
-module.exports = { loadSources, loadMap, validate };
+module.exports = { loadSources, loadMap, validate, chapterUrls, chapterClaims };
