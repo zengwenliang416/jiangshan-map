@@ -107,7 +107,16 @@ test('ES module entry exposes every curated layer and loads it lazily', async ()
     assert.strictEqual(layer.crs, 'EPSG:4326');
     assert(layer.sources.every((s) => s.license && s.license.spdx && s.attribution), `${id} sources lack license or attribution`);
     assert.match(layer.url, /^\.\/layers\/[a-z0-9-]+\.json\?v=[0-9a-f]{8}$/);
+    assert.strictEqual(layer.schematic, layer.schematicFeatureIds.length === layer.featureCount, id);
   }
+  const zones = mod.layers['moisture-zones'];
+  assert.match(zones.label, /年降水近似分区/);
+  assert.deepStrictEqual(zones.grading, { mode: 'none' });
+  assert.strictEqual(zones.schematic, true);
+  const ranges = mod.layers['mountain-ranges'];
+  assert.match(ranges.description, /代表点（非范围）/);
+  assert.strictEqual(ranges.schematic, false);
+  assert(ranges.schematicFeatureIds.includes('hengduanshan') && !ranges.schematicFeatureIds.includes('qinling'));
 });
 
 test('a missing layer file surfaces a typed load error', async () => {
@@ -151,6 +160,25 @@ test('real samples land where the geography is', async () => {
   assert(contains(at('moisture-zones:banshirun').geometry, [116.4, 39.9]), 'Beijing is semi-humid');
   assert(contains(at('moisture-zones:ganhan').geometry, [79.92, 37.11]), 'Hotan is arid');
 
+  const proxies = collections['mountain-ranges'].features.filter((f) => f.geometry.type === 'Point');
+  assert.strictEqual(proxies.length, 16);
+  assert(proxies.some((f) => f.id === 'hengduanshan'));
+  for (const f of proxies) {
+    assert.strictEqual(f.properties.representation, 'point-proxy', f.id);
+    assert.strictEqual(f.properties.schematic, true, f.id);
+    assert.deepStrictEqual(f.properties.grading, { mode: 'none' }, f.id);
+    assert(f.properties.note.startsWith('代表点（非范围）'), f.id);
+  }
+  const qinling = at('mountain-ranges:qinling').properties;
+  assert.strictEqual(qinling.schematic, false);
+  assert.deepStrictEqual(qinling.grading, { mode: 'region', toleranceKm: 50 });
+  for (const f of collections['moisture-zones'].features) {
+    assert.strictEqual(f.properties.schematic, true, f.id);
+    assert.deepStrictEqual(f.properties.grading, { mode: 'none' }, f.id);
+    assert(f.properties.note.startsWith('年降水近似分区'), f.id);
+  }
+  for (const f of collections.peaks.features) assert.strictEqual(f.properties.grading.mode, 'proximity', f.id);
+
   const crosses = (ref, lonMin, lonMax, latMin, latMax) =>
     at(ref).geometry.coordinates.some((line) => line.some(([x, y]) => x >= lonMin && x <= lonMax && y >= latMin && y <= latMax));
   assert(crosses('climate-isolines:isohyet-800', 112.5, 115, 30.6, 34.75), '800 mm isohyet passes between Wuhan and Zhengzhou');
@@ -171,28 +199,33 @@ test('real samples land where the geography is', async () => {
 
 test('validator rejects each class of bad data', () => {
   const base = loadSources();
-  const cases = {
-    'coord-out-of-range': (s) => mutateLayer(s, 'peaks', (fc) => { fc.features[0].geometry.coordinates = [170, 10]; }),
-    'coord-precision': (s) => mutateLayer(s, 'seas', (fc) => { fc.features[0].geometry.coordinates[0][0][0] += 0.0001; }),
-    'self-intersection': (s) => mutateLayer(s, 'terrain-regions', (fc) => {
+  const cases = [
+    ['coord-out-of-range', (s) => mutateLayer(s, 'peaks', (fc) => { fc.features[0].geometry.coordinates = [170, 10]; })],
+    ['coord-precision', (s) => mutateLayer(s, 'seas', (fc) => { fc.features[0].geometry.coordinates[0][0][0] += 0.0001; })],
+    ['self-intersection', (s) => mutateLayer(s, 'terrain-regions', (fc) => {
       fc.features[0].geometry = { type: 'Polygon', coordinates: [[[100, 30], [103, 30], [103, 33], [101, 29], [100, 32], [100, 30]]] };
-    }),
-    'ring-orientation': (s) => mutateLayer(s, 'terrain-regions', (fc) => {
+    })],
+    ['ring-orientation', (s) => mutateLayer(s, 'terrain-regions', (fc) => {
       fc.features[0].geometry = { type: 'Polygon', coordinates: [[[100, 30], [100, 32], [102, 32], [102, 30], [100, 30]]] };
-    }),
-    'feature-id': (s) => mutateLayer(s, 'peaks', (fc) => { fc.features[1].id = fc.features[0].id; }),
-    'dangling-ref': (s) => mutateLayer(s, 'boundary-lines', (fc) => { fc.features.find((f) => f.id === 'qinling-huaihe').properties.refs.push('mountain-ranges:nowhere'); }),
-    'ref-cycle': (s) => mutateLayer(s, 'boundary-lines', (fc) => { fc.features.find((f) => f.id === 'qinling-huaihe').properties.refs.push('boundary-lines:qinling-huaihe'); }),
-    grading: (s) => mutateLayer(s, 'crop-facts', (fc) => { fc.features[0].properties.grading = { mode: 'region', toleranceKm: 10 }; }),
-    'nbs-content': (s) => mutateLayer(s, 'crop-facts', (fc) => { fc.features[0].properties.statement += '产量 8001.7 万吨'; }),
-    'hydro-ref': (s) => mutateLayer(s, 'rivers', (fc) => { fc.features[0].properties.hydroRefs[0].fp = '0000000000000000'; }),
-    'province-ref': (s) => mutateLayer(s, 'crop-facts', (fc) => { fc.features[0].properties.provinceCodes.push(999999); }),
-    'source-incomplete': (s) => { delete s.curation.sources.naturalearth.license; return s; },
-    'source-missing': (s) => mutateLayer(s, 'peaks', (fc) => { fc.features[0].properties.source.id = 'nbs'; }),
-    'geometry-type': (s) => mutateLayer(s, 'peaks', (fc) => { fc.features[0].geometry = null; }),
-  };
+    })],
+    ['feature-id', (s) => mutateLayer(s, 'peaks', (fc) => { fc.features[1].id = fc.features[0].id; })],
+    ['dangling-ref', (s) => mutateLayer(s, 'boundary-lines', (fc) => { fc.features.find((f) => f.id === 'qinling-huaihe').properties.refs.push('mountain-ranges:nowhere'); })],
+    ['ref-cycle', (s) => mutateLayer(s, 'boundary-lines', (fc) => { fc.features.find((f) => f.id === 'qinling-huaihe').properties.refs.push('boundary-lines:qinling-huaihe'); })],
+    ['grading', (s) => mutateLayer(s, 'crop-facts', (fc) => { fc.features[0].properties.grading = { mode: 'region', toleranceKm: 10 }; })],
+    ['nbs-content', (s) => mutateLayer(s, 'crop-facts', (fc) => { fc.features[0].properties.statement += '产量 8001.7 万吨'; })],
+    ['hydro-ref', (s) => mutateLayer(s, 'rivers', (fc) => { fc.features[0].properties.hydroRefs[0].fp = '0000000000000000'; })],
+    ['province-ref', (s) => mutateLayer(s, 'crop-facts', (fc) => { fc.features[0].properties.provinceCodes.push(999999); })],
+    ['source-incomplete', (s) => { delete s.curation.sources.naturalearth.license; return s; }],
+    ['source-missing', (s) => mutateLayer(s, 'peaks', (fc) => { fc.features[0].properties.source.id = 'nbs'; })],
+    ['geometry-type', (s) => mutateLayer(s, 'peaks', (fc) => { fc.features[0].geometry = null; })],
+    ['proxy-graded', (s) => mutateLayer(s, 'mountain-ranges', (fc) => { Object.assign(fc.features.find((f) => f.id === 'hengduanshan').properties, { schematic: false, grading: { mode: 'proximity', toleranceKm: 80 }, precisionKm: 50 }); })],
+    ['proxy-graded', (s) => mutateLayer(s, 'mountain-ranges', (fc) => { delete fc.features.find((f) => f.id === 'hengduanshan').properties.representation; })],
+    ['approximation-graded', (s) => mutateLayer(s, 'moisture-zones', (fc) => { Object.assign(fc.features.find((f) => f.id === 'ganhan').properties, { schematic: false, grading: { mode: 'region', toleranceKm: 100 }, precisionKm: 50 }); })],
+    ['approximation-graded', (s) => mutateLayer(s, 'moisture-zones', (fc) => { delete fc.features.find((f) => f.id === 'ganhan').properties.approximates; })],
+    ['ungradable-layer', (s) => { s.curation.layers.find((l) => l.id === 'moisture-zones').grading = { mode: 'region', toleranceKm: 100 }; return s; }],
+  ];
   assert.deepStrictEqual(validate(clone(base), basemap).report.errors, []);
-  for (const [code, mutate] of Object.entries(cases)) {
+  for (const [code, mutate] of cases) {
     assert(codes(mutate(clone(base))).has(code), `expected ${code}`);
   }
 });

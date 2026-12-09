@@ -24,6 +24,8 @@ const OUT_DIR = path.join(ROOT, 'js', 'study-geo');
 const ID_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const GRADING_MODES = new Set(['region', 'proximity', 'none']);
 const DERIVATIONS = new Set(['source', 'derived', 'schematic', 'reference']);
+const EXTENTS = new Set(['area', 'line', 'point', 'none']);
+const GEOMETRY_EXTENT = { Point: 'point', LineString: 'line', MultiLineString: 'line', Polygon: 'area', MultiPolygon: 'area' };
 const REQUIRED_SOURCE_FIELDS = ['title', 'publisher', 'version', 'homepage', 'files', 'license', 'attribution', 'verifiedAt'];
 
 function sha256(text) {
@@ -280,6 +282,10 @@ function validateCuration(curation, report) {
     if (!DERIVATIONS.has(layer.derivation)) report.add('layer-incomplete', where, `unknown derivation ${layer.derivation}`);
     if (!Array.isArray(layer.geometry) || layer.geometry.length === 0) report.add('layer-incomplete', where, 'geometry must list allowed types');
     if (!layer.grading || !GRADING_MODES.has(layer.grading.mode)) report.add('grading', where, 'unknown grading mode');
+    if (!EXTENTS.has(layer.extent)) report.add('layer-incomplete', where, `extent must be one of ${[...EXTENTS].join(', ')}`);
+    if ((layer.derivation === 'schematic' || layer.approximates) && layer.grading && layer.grading.mode !== 'none') {
+      report.add('ungradable-layer', where, 'a schematic or approximating layer must use grading mode none');
+    }
     if (!Number.isInteger(layer.coordDecimals)) report.add('layer-incomplete', where, 'missing coordDecimals');
     for (const s of layer.sources || []) {
       if (!curation.sources[s]) report.add('source-missing', where, `unknown source ${s}`);
@@ -307,6 +313,15 @@ function validateFeature(f, layer, ctx, report) {
     if (p.schematic) report.add('grading', where, 'a schematic feature must use grading mode none');
     if (!(p.grading.toleranceKm > 0)) report.add('grading', where, 'graded features need toleranceKm > 0');
     if (!(p.precisionKm >= 0)) report.add('grading', where, 'graded features need precisionKm');
+  }
+  const extent = f.geometry ? GEOMETRY_EXTENT[f.geometry.type] : 'none';
+  if (f.geometry && extent !== layer.extent) {
+    const ok = p.schematic === true && p.grading && p.grading.mode === 'none' && p.representation === `${extent}-proxy`;
+    if (!ok) report.add('proxy-graded', where, `${extent} geometry in a layer of extent ${layer.extent} must be representation ${extent}-proxy, schematic, grading none`);
+  }
+  if (layer.approximates) {
+    const ok = p.schematic === true && p.grading && p.grading.mode === 'none' && p.approximates === layer.approximates;
+    if (!ok) report.add('approximation-graded', where, `features approximating ${layer.approximates} must be schematic, grading none and carry approximates`);
   }
   if (f.geometry) validateGeometry(f.geometry, where, layer, ctx.curation, report);
   const src = p.source || {};
@@ -436,7 +451,10 @@ function renderPackage(curation, parsed) {
       geometry: layer.geometry,
       visual: layer.visual,
       derivation: layer.derivation,
-      schematic: features.some((f) => f.properties.schematic),
+      extent: layer.extent,
+      approximates: layer.approximates,
+      schematic: features.every((f) => f.properties.schematic),
+      schematicFeatureIds: features.filter((f) => f.properties.schematic).map((f) => f.id),
       grading: layer.grading,
       precisionKm: layer.precisionKm,
       sources: layer.sources,

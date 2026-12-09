@@ -22,6 +22,7 @@
     {
       "id": "terrain-regions",
       "label": "地形区",
+      "extent": "area",
       "geometry": [
         "Polygon",
         "MultiPolygon"
@@ -42,6 +43,7 @@
     {
       "id": "mountain-ranges",
       "label": "山脉",
+      "extent": "area",
       "geometry": [
         "Polygon",
         "MultiPolygon",
@@ -59,11 +61,12 @@
         "mode": "region",
         "toleranceKm": 50
       },
-      "description": "山脉。有 Natural Earth 标注区多边形的给多边形（按区域判分），其余给 Wikidata 代表点（按邻近判分），逐要素 source 标明。"
+      "description": "山脉。有 Natural Earth 标注区多边形的给多边形（山脉范围，按区域判分）；其余只有 Wikidata 代表点（非范围），只示意大致位置，不判分。逐要素 source 与 representation 标明。"
     },
     {
       "id": "peaks",
       "label": "山峰与名山",
+      "extent": "point",
       "geometry": [
         "Point"
       ],
@@ -83,6 +86,7 @@
     {
       "id": "seas",
       "label": "海域",
+      "extent": "area",
       "geometry": [
         "Polygon",
         "MultiPolygon"
@@ -103,6 +107,7 @@
     {
       "id": "rivers",
       "label": "水系与河口",
+      "extent": "point",
       "geometry": [
         "Point",
         null
@@ -125,6 +130,7 @@
     {
       "id": "climate-isolines",
       "label": "等降水量线与等温线",
+      "extent": "line",
       "geometry": [
         "MultiLineString"
       ],
@@ -142,27 +148,28 @@
     },
     {
       "id": "moisture-zones",
-      "label": "干湿地区",
+      "label": "干湿地区（年降水近似分区）",
+      "extent": "area",
       "geometry": [
         "Polygon",
         "MultiPolygon"
       ],
       "visual": "fill",
       "derivation": "derived",
+      "approximates": "教材干湿地区（按降水量与蒸发量的对比划分）",
       "sources": [
         "chelsa"
       ],
       "coordDecimals": 2,
-      "precisionKm": 50,
       "grading": {
-        "mode": "region",
-        "toleranceKm": 100
+        "mode": "none"
       },
-      "description": "按年降水量 800/400/200 毫米划分的干湿地区（教材以降水与蒸发对比定义，此处用降水阈值近似）；分界附近 100 千米内不判分。"
+      "description": "年降水近似分区：只按 CHELSA 1981–2010 年降水 800/400/200 毫米阈值划分，不是教材按降水量与蒸发量对比确定的干湿分类；只作示意，不判分。"
     },
     {
       "id": "boundary-lines",
       "label": "地理界线",
+      "extent": "line",
       "geometry": [
         "LineString",
         null
@@ -182,6 +189,7 @@
     {
       "id": "crop-facts",
       "label": "农作物分省事实",
+      "extent": "none",
       "geometry": [
         null
       ],

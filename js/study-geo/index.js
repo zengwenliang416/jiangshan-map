@@ -97,7 +97,9 @@ const meta = {
     ],
     "visual": "fill",
     "derivation": "source",
+    "extent": "area",
     "schematic": false,
+    "schematicFeatureIds": [],
     "grading": {
       "mode": "region",
       "toleranceKm": 50
@@ -136,7 +138,7 @@ const meta = {
   "mountain-ranges": {
     "id": "mountain-ranges",
     "label": "山脉",
-    "description": "山脉。有 Natural Earth 标注区多边形的给多边形（按区域判分），其余给 Wikidata 代表点（按邻近判分），逐要素 source 标明。",
+    "description": "山脉。有 Natural Earth 标注区多边形的给多边形（山脉范围，按区域判分）；其余只有 Wikidata 代表点（非范围），只示意大致位置，不判分。逐要素 source 与 representation 标明。",
     "crs": "EPSG:4326",
     "geometry": [
       "Polygon",
@@ -145,7 +147,26 @@ const meta = {
     ],
     "visual": "fill",
     "derivation": "source",
+    "extent": "area",
     "schematic": false,
+    "schematicFeatureIds": [
+      "changbaishan",
+      "yanshan",
+      "dabashan",
+      "hengduanshan",
+      "minshan",
+      "qionglaishan",
+      "tanggulashan",
+      "gangdisi-nianqingtanggula",
+      "bayankalashan",
+      "luoxiaoshan",
+      "helanshan",
+      "wushan",
+      "xuefengshan",
+      "liupanshan",
+      "wulingshan",
+      "taiwan-shanmai"
+    ],
     "grading": {
       "mode": "region",
       "toleranceKm": 50
@@ -191,9 +212,9 @@ const meta = {
       "wulingshan",
       "taiwan-shanmai"
     ],
-    "bytes": 22132,
-    "gzipBytes": 5514,
-    "url": "./layers/mountain-ranges.json?v=7b21940b"
+    "bytes": 24357,
+    "gzipBytes": 5643,
+    "url": "./layers/mountain-ranges.json?v=efa6d396"
   },
   "peaks": {
     "id": "peaks",
@@ -205,7 +226,9 @@ const meta = {
     ],
     "visual": "point",
     "derivation": "source",
+    "extent": "point",
     "schematic": false,
+    "schematicFeatureIds": [],
     "grading": {
       "mode": "proximity",
       "toleranceKm": 15
@@ -257,7 +280,9 @@ const meta = {
     ],
     "visual": "label-area",
     "derivation": "source",
+    "extent": "area",
     "schematic": false,
+    "schematicFeatureIds": [],
     "grading": {
       "mode": "region",
       "toleranceKm": 50
@@ -292,7 +317,9 @@ const meta = {
     ],
     "visual": "reference",
     "derivation": "reference",
+    "extent": "point",
     "schematic": false,
+    "schematicFeatureIds": [],
     "grading": {
       "mode": "proximity",
       "toleranceKm": 30
@@ -335,7 +362,9 @@ const meta = {
     ],
     "visual": "line",
     "derivation": "derived",
+    "extent": "line",
     "schematic": false,
+    "schematicFeatureIds": [],
     "grading": {
       "mode": "none"
     },
@@ -356,8 +385,8 @@ const meta = {
   },
   "moisture-zones": {
     "id": "moisture-zones",
-    "label": "干湿地区",
-    "description": "按年降水量 800/400/200 毫米划分的干湿地区（教材以降水与蒸发对比定义，此处用降水阈值近似）；分界附近 100 千米内不判分。",
+    "label": "干湿地区（年降水近似分区）",
+    "description": "年降水近似分区：只按 CHELSA 1981–2010 年降水 800/400/200 毫米阈值划分，不是教材按降水量与蒸发量对比确定的干湿分类；只作示意，不判分。",
     "crs": "EPSG:4326",
     "geometry": [
       "Polygon",
@@ -365,12 +394,18 @@ const meta = {
     ],
     "visual": "fill",
     "derivation": "derived",
-    "schematic": false,
+    "extent": "area",
+    "approximates": "教材干湿地区（按降水量与蒸发量的对比划分）",
+    "schematic": true,
+    "schematicFeatureIds": [
+      "shirun",
+      "banshirun",
+      "bangan",
+      "ganhan"
+    ],
     "grading": {
-      "mode": "region",
-      "toleranceKm": 100
+      "mode": "none"
     },
-    "precisionKm": 50,
     "sources": [
       "chelsa"
     ],
@@ -381,9 +416,9 @@ const meta = {
       "bangan",
       "ganhan"
     ],
-    "bytes": 54743,
-    "gzipBytes": 15382,
-    "url": "./layers/moisture-zones.json?v=60ee7e1b"
+    "bytes": 55543,
+    "gzipBytes": 15623,
+    "url": "./layers/moisture-zones.json?v=66676fe1"
   },
   "boundary-lines": {
     "id": "boundary-lines",
@@ -396,7 +431,15 @@ const meta = {
     ],
     "visual": "line",
     "derivation": "schematic",
+    "extent": "line",
     "schematic": true,
+    "schematicFeatureIds": [
+      "qinling-huaihe",
+      "jieti-1-2",
+      "jieti-2-3",
+      "jifengqu",
+      "hu-huanyong"
+    ],
     "grading": {
       "mode": "none"
     },
@@ -426,7 +469,14 @@ const meta = {
     ],
     "visual": "province-highlight",
     "derivation": "reference",
+    "extent": "none",
     "schematic": true,
+    "schematicFeatureIds": [
+      "grain-2025",
+      "summer-grain-2025",
+      "early-rice-2025",
+      "cotton-2025"
+    ],
     "grading": {
       "mode": "none"
     },

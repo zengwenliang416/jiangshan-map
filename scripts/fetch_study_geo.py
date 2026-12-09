@@ -503,10 +503,10 @@ class Builder:
 
   def props(self, layer_id, kind, source, **extra):
     m = self.meta[layer_id]
-    p = {'kind': kind, 'schematic': m['derivation'] == 'schematic', 'derivation': m['derivation'],
-         'grading': m['grading'], 'precisionKm': m['precisionKm'], 'source': source}
-    p.update({k: v for k, v in extra.items() if v is not None})
-    return p
+    p = {'kind': kind, 'schematic': m['derivation'] == 'schematic' or 'approximates' in m, 'derivation': m['derivation'],
+         'grading': m['grading'], 'precisionKm': m.get('precisionKm'), 'approximates': m.get('approximates'), 'source': source}
+    p.update(extra)
+    return {k: v for k, v in p.items() if v is not None}
 
   def put(self, layer_id, fid, geom, props):
     decimals = self.meta[layer_id]['coordDecimals']
@@ -615,6 +615,7 @@ def derive_climate(b, cur, cache):
     b.put('moisture-zones', zone['id'], clean_polygonal(geom, 0, 0.01), b.props(
       'moisture-zones', 'moisture-zone', {'id': 'chelsa', 'upstreamId': 'bio12'},
       name=zone['zh'], minMm=zone['min'], maxMm=zone['max'], period='1981-2010',
+      note='年降水近似分区：只按年降水阈值划分，不是教材按降水量与蒸发量对比确定的干湿分类，只作示意，不判分。',
       method=f'Smoothed CHELSA annual precipitation thresholded at {zone["min"]}–{zone["max"]} mm (null = open); '
              f'islands and holes under {min_area} deg² removed before the zones were cut from one another, '
              f'each threshold area simplified ({grid["simplifyDeg"]}°) before the cuts, so neighbouring zones share borders.'))
@@ -659,11 +660,15 @@ def cmd_derive(args, cur):
       geom, grading, precision = clean_polygonal(g, 0.02, 0.02), {'mode': 'region', 'toleranceKm': 50}, 50
     else:
       src = {'id': 'wikidata', 'upstreamId': r['wikidata'], 'wikidata': r['wikidata'], 'revision': item['revision']}
-      geom, grading, precision = Point(wikidata_point(item, r['wikidata'])), {'mode': 'proximity', 'toleranceKm': 80}, 50
+      geom, grading, precision = Point(wikidata_point(item, r['wikidata'])), {'mode': 'none'}, None
     if src['wikidata'] != r['wikidata']:
       raise FetchError(f'{r["id"]}: upstream links {src["wikidata"]}, curation says {r["wikidata"]}')
-    props = b.props('mountain-ranges', 'range', src, name=r['zh'], nameEn=label(item, 'en'), note=r.get('note'))
-    props.update({'grading': grading, 'precisionKm': precision})
+    proxy = isinstance(geom, Point)
+    note = '代表点（非范围）：Wikidata 坐标只示意山脉的大致位置，不代表山脉范围，不判分。' if proxy else None
+    props = b.props('mountain-ranges', 'range', src, name=r['zh'], nameEn=label(item, 'en'),
+                    representation='point-proxy' if proxy else 'extent',
+                    note=' '.join(x for x in (note, r.get('note')) if x) or None,
+                    schematic=proxy, grading=grading, precisionKm=precision)
     b.put('mountain-ranges', r['id'], geom, props)
 
   for pk in cur['peaks']:
