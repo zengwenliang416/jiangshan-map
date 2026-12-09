@@ -110,6 +110,7 @@ Open **「考公模式」** from the **⋯** menu, or switch to it on the Map Pi
 - **Progress stays on your device**: scores, the wrong-answer book, per-module accuracy and an unfinished round live in `localStorage` (`jiangshan.kaogong.v1`) and survive a reload. A redone question leaves the wrong-answer book after two correct answers in a row; records can be exported as JSON or cleared. No account and no upload.
 - On phones the board is a bottom drawer with collapsed, answering and explanation heights.
 - The question bank is in Chinese only, so the entry is hidden in the English interface.
+- **「朝代脉络」** in the toolbar opens the succession timeline and each period's institutions, culture, exam points and common confusions. Entries marked 「在地图上看」 fold the panel and move the map to that year and place, with 「返回朝代脉络」 to come back; periods with explicitly linked history questions offer 「练习本期题目」.
 
 Cards are written in `data/study/`, which the site never reads. `node scripts/build_study_bundle.js` generates the lazily loaded `js/study-mode/study_bank.js` from them and CI checks it with `--check`; `node --test scripts/tests/study_mode.test.js` covers grading, local storage, map reference resolution, answer leaks before answering, and that no place marked as a distractor on a pin-drop card is scored correct.
 

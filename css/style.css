@@ -151,8 +151,16 @@ h2 {
   transform: rotate(180deg);
 }
 
-.challenge-trigger-btn .chal-short {
+.challenge-trigger-btn .chal-short,
+.dynasty-trigger-btn .dyn-short {
   display: none;
+}
+
+.dynasty-trigger-btn.is-active {
+  background: #fff !important;
+  color: var(--vermilion) !important;
+  border-color: var(--vermilion) !important;
+  font-weight: 600;
 }
 
 .challenge-trigger-btn.is-active,
@@ -4068,12 +4076,15 @@ html[lang="en"] .genealogy-list li {
   .layers-trigger-btn .caret-mark,
   #act-challenge .btn-svg,
   .challenge-trigger-btn .chal-full,
+  #act-dynasty-study .btn-svg,
+  .dynasty-trigger-btn .dyn-full,
   #act-layers-menu .btn-svg,
   #lbl-music,
   #act-github-star {
     display: none !important;
   }
-  .challenge-trigger-btn .chal-short {
+  .challenge-trigger-btn .chal-short,
+  .dynasty-trigger-btn .dyn-short {
     display: inline;
   }
   .action-btn {

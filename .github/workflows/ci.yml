@@ -48,6 +48,18 @@ jobs:
       - name: Test study-mode grading, storage and map references
         run: node --test scripts/tests/study_mode.test.js
 
+      - name: Verify study-geo layers are generated from data/study-geo
+        run: node scripts/build_study_geo.js --check
+
+      - name: Test study-geo layer package
+        run: node --test scripts/tests/study_geo.test.js
+
+      - name: Verify the dynasty study bundle is generated from data/dynasty-study
+        run: node scripts/build_dynasty_study.js --check
+
+      - name: Test the dynasty study view in headless Chrome
+        run: node scripts/test_dynasty_study.js
+
       - name: Test the click-stats Worker
         run: node workers/stats/test.js
 

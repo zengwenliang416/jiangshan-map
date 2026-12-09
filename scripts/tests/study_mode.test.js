@@ -459,6 +459,23 @@ test('practice is offered only for dynasties a verified card explicitly tests', 
   assert.deepStrictEqual(Array.from(ctrl._studyDynastyIndex.get('tang')), ['hist-901']);
 });
 
+test('a checked story-stop link offers 唐 practice only while card and stop still agree', () => {
+  const ctx = loadStudyController();
+  const linked = {
+    ...FIXTURE_CARDS[1],
+    id: 'hist-009',
+    map: { year: 755, highlight: [{ kind: 'story', ref: 'anshi', stops: [0], role: 'answer', label: '范阳' }] },
+  };
+  useBank(ctx, [linked]);
+  assert.strictEqual(ctx.ctrl.canPracticeDynasty('tang'), true);
+  useBank(ctx, [{ ...linked, map: { year: 755, highlight: [{ kind: 'story', ref: 'anshi', stops: [1], role: 'answer' }] } }]);
+  assert.strictEqual(ctx.ctrl.canPracticeDynasty('tang'), false, 'another stop is not the checked link');
+  useBank(ctx, [{ ...linked, map: { year: 755, highlight: [{ kind: 'story', ref: 'anshi', stops: [0], role: 'context' }] } }]);
+  assert.strictEqual(ctx.ctrl.canPracticeDynasty('tang'), false, 'a comparison mark is not the checked link');
+  useBank(ctx, [{ ...linked, verified: false }]);
+  assert.strictEqual(ctx.ctrl.canPracticeDynasty('tang'), false, 'unverified cards are not offered');
+});
+
 test('dynasty map focus rejects targets with nothing real to show', async () => {
   const ctx = loadStudyController();
   useBank(ctx, []);

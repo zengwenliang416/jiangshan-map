@@ -95,6 +95,10 @@
     return o ? o.text : key;
   }
 
+  // Verified story stops that tie one card to a dynasty. A link counts only while the card still
+  // answers with that stop and the stop still belongs to that dynasty in the atlas data.
+  const STORY_PRACTICE_LINKS = [{ cardId: 'hist-009', story: 'anshi', stop: 0, dynasty: 'tang' }];
+
   // References that carry the tested fact: answer highlights and the events being ordered.
   // Context and distractor highlights are comparisons, often from another period.
   function factRefs(card) {
@@ -756,7 +760,8 @@
       if (ui.revealed) return '';
       const touch = typeof this._isMobileViewport === 'function' && this._isMobileViewport();
       const hints = {
-        locate: () => `${touch ? '轻点' : '点击'}地图落针，可再点微调；${card.answer.radiusKm} km 内算对。已隐去地名与省界。`,
+        locate: () =>
+          `${touch ? '轻点' : '点击'}地图落针，只需标出粗略位置，可再点微调；落在答案 ${card.answer.radiusKm} km 判定圈内算对。已隐去地名与省界。`,
         choice: () => '单选，选中即判分；也可按 A–D 作答。',
         order: () => '拖动卡片调整顺序；键盘：Tab 选中卡片，空格拿起，↑ ↓ 移动，再按空格放下。',
         match: () => '先点左侧一项，再点右侧对应项；点已配对的项可取消。全部配好再提交。',
@@ -2202,6 +2207,18 @@
           if (!index.has(k)) index.set(k, []);
           index.get(k).push(card.id);
         }
+      }
+      for (const link of STORY_PRACTICE_LINKS) {
+        const card = this._studyBank.byId.get(link.cardId);
+        if (!card || card.module !== 'history' || card.verified !== true || !keys.has(link.dynasty)) continue;
+        const cites = ((card.map && card.map.highlight) || []).some(
+          (h) => h.kind === 'story' && h.ref === link.story && h.role === 'answer' && Array.isArray(h.stops) && h.stops.includes(link.stop)
+        );
+        const story = (Ctrl.PERSON_PROFILES || []).find((p) => p.key === link.story && p.isStory);
+        const stop = story && Array.isArray(story.stops) ? story.stops[link.stop] : null;
+        if (!cites || !stop || (stop.dynastyKey || story.dynastyKey) !== link.dynasty) continue;
+        if (!index.has(link.dynasty)) index.set(link.dynasty, []);
+        if (!index.get(link.dynasty).includes(card.id)) index.get(link.dynasty).push(card.id);
       }
       return index;
     }

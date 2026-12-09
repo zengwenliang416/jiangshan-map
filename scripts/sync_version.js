@@ -65,6 +65,8 @@ const LAZY_ATTR_ASSETS = [
   { attr: 'data-v-study-engine', datasetKey: 'vStudyEngine', relPath: 'js/study-mode/study_engine.js' },
   { attr: 'data-v-study-bank', datasetKey: 'vStudyBank', relPath: 'js/study-mode/study_bank.js' },
   { attr: 'data-v-study-css', datasetKey: 'vStudyCss', relPath: 'js/study-mode/study_mode.css' },
+  { attr: 'data-v-dynasty-study', datasetKey: 'vDynastyStudy', relPath: 'js/dynasty-study/index.js' },
+  { attr: 'data-v-study-geo', datasetKey: 'vStudyGeo', relPath: 'js/study-geo/index.js' },
 ];
 
 // Lazy bundles that index.html also preloads from an inline script (single-quoted URL).
