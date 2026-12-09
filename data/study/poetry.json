@@ -1,0 +1,2425 @@
+[
+  {
+    "id": "poe-001",
+    "module": "poetry",
+    "type": "choice",
+    "stem": "韦应物《观田家》：“微雨众卉新，一雷惊蛰始。”关于诗中写到的节气，下列说法正确的是（ ）",
+    "poem": { "title": "观田家（节选）", "author": "韦应物", "dynasty": "唐", "text": "微雨众卉新，一雷惊蛰始。田家几日闲，耕种从此起。" },
+    "term": { "name": "惊蛰", "index": 3, "longitudeDeg": 345 },
+    "options": [
+      { "key": "A", "text": "它是二十四节气中的第三个，这一天太阳到达黄经345°" },
+      { "key": "B", "text": "古称“启蛰”，为避汉武帝刘彻的名讳而改名" },
+      { "key": "C", "text": "它是春季的最后一个节气" },
+      { "key": "D", "text": "一般在公历4月5日前后" }
+    ],
+    "answer": "A",
+    "explanation": "中国气象局介绍，惊蛰是二十四节气中的第三个，这天太阳到达黄经345°，通常在公历3月5日至7日之间；它原名“启蛰”，西汉时为避汉景帝刘启的名讳才改称“惊蛰”。春季的最后一个节气是谷雨，清明一般在4月4日至6日，这两项说的都不是惊蛰。",
+    "trap": "避讳的是汉景帝刘启，不是汉武帝。惊蛰在3月初，清明在4月初，公历日期不要记混。",
+    "examPoint": "文化/二十四节气/惊蛰",
+    "difficulty": 1,
+    "sources": [
+      {
+        "kind": "official",
+        "title": "中国气象局《二十四节气·惊蛰》专题（2025）",
+        "loc": "检索“在二十四节气中排”“太阳到达黄经34”",
+        "url": "https://www.cma.gov.cn/ztbd/2025zt/24jq/jingzhe/index.html",
+        "note": "中国气象局：惊蛰排第三、黄经345°、公历3月5至7日，原称启蛰，避汉景帝讳改名",
+        "checked": "2026-12-10"
+      },
+      {
+        "w": "quantangshi",
+        "loc": "卷192 韦应物《观田家》；检索“微雨衆卉新”",
+        "url": "https://zh.wikisource.org/wiki/全唐詩/卷192",
+        "note": "韦应物《观田家》诗文",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "中国气象局《二十四节气·谷雨》专题（2025）",
+        "loc": "检索“是春季最后一个节”",
+        "url": "https://www.cma.gov.cn/ztbd/2025zt/24jq/guyu/index.html",
+        "note": "谷雨是春季最后一个节气",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "中国气象局《二十四节气·清明》专题（2025）",
+        "loc": "检索“通常在每年阳历4”",
+        "url": "https://www.cma.gov.cn/ztbd/2025zt/24jq/qingming/index.html",
+        "note": "清明通常在公历4月4日至6日",
+        "checked": "2026-12-10"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "poe-002",
+    "module": "poetry",
+    "type": "choice",
+    "stem": "白居易《大林寺桃花》：“人间四月芳菲尽，山寺桃花始盛开。”造成诗中这一现象的主要因素是（ ）",
+    "poem": { "title": "大林寺桃花", "author": "白居易", "dynasty": "唐", "text": "人间四月芳菲尽，山寺桃花始盛开。长恨春归无觅处，不知转入此中来。" },
+    "options": [
+      { "key": "A", "text": "纬度位置" },
+      { "key": "B", "text": "海拔高度（地势）" },
+      { "key": "C", "text": "海陆位置" },
+      { "key": "D", "text": "洋流" }
+    ],
+    "answer": "B",
+    "explanation": "白居易在《游大林寺序》里自己解释：大林寺山高地深，节令特别晚，当时已是孟夏（农历四月），山上却像正月、二月，山桃才开始开花，与平地村落的物候不同。可见山寺桃花晚开是因为地势高，不是因为纬度、海陆或洋流。序文落款为元和十二年（817）四月九日。",
+    "trap": "诗里的“四月”是农历孟夏四月，不是公历四月。这是同一地方山上与山下的差别，和纬度无关。",
+    "examPoint": "文化/诗词与自然地理/垂直差异",
+    "difficulty": 1,
+    "map": {
+      "year": 817,
+      "focus": { "center": [116.0, 29.6], "zoom": 5 },
+      "highlight": [
+        { "kind": "point", "coord": [115.993, 29.559], "label": "庐山（大林寺在山上）", "role": "answer" },
+        { "kind": "gazetteer", "ref": "琵琶亭", "role": "context", "label": "江州：白居易时任江州司马" },
+        { "kind": "lake", "ref": "Poyang Hu", "role": "context" }
+      ]
+    },
+    "sources": [
+      {
+        "w": "quantangwen",
+        "loc": "卷675 白居易《游大林寺序》《三游洞序》；检索“山髙地深”“時元和十二年四月”",
+        "url": "https://zh.wikisource.org/wiki/全唐文/卷0675",
+        "note": "白居易序文：山高地深、时节绝晚，孟夏时山桃初开；落款元和十二年四月九日；同卷《三游洞序》自述由江州司马改任",
+        "checked": "2026-12-10"
+      },
+      {
+        "w": "quantangshi",
+        "loc": "卷439 白居易《大林寺桃花》；检索“人間四月芳菲盡”",
+        "url": "https://zh.wikisource.org/wiki/全唐詩/卷439",
+        "note": "白居易《大林寺桃花》诗文",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "encyclopedia",
+        "title": "Wikipedia: Mount Lu",
+        "loc": "检索“29.5594°”",
+        "url": "https://en.wikipedia.org/wiki/Mount_Lu",
+        "note": "庐山坐标（示意点位）",
+        "checked": "2026-12-10"
+      }
+    ],
+    "verified": true,
+    "verifyNote": "地图点位是庐山山体的坐标，不是大林寺遗址。“江州司马”见同卷《三游洞序》“予自江州司马授忠州刺史”。"
+  },
+  {
+    "id": "poe-003",
+    "module": "poetry",
+    "type": "match",
+    "stem": "将下列诗句与它所写的传统节日一一对应。",
+    "options": {
+      "left": [
+        { "key": "L1", "text": "“春城无处不飞花，寒食东风御柳斜。”（韩翃）" },
+        { "key": "L2", "text": "“遥知兄弟登高处，遍插茱萸少一人。”（王维）" },
+        { "key": "L3", "text": "“火树银花合，星桥铁锁开。”（苏味道）" },
+        { "key": "L4", "text": "“节分端午自谁言，万古传闻为屈原。”（文秀）" }
+      ],
+      "right": [
+        { "key": "R1", "text": "端午" },
+        { "key": "R2", "text": "元宵" },
+        { "key": "R3", "text": "寒食" },
+        { "key": "R4", "text": "重阳" }
+      ]
+    },
+    "answer": { "L1": "R3", "L2": "R4", "L3": "R2", "L4": "R1" },
+    "explanation": "韩翃《寒食》写寒食节的东风与宫中传烛；王维《九月九日忆山东兄弟》写重阳登高、插茱萸；苏味道《正月十五夜》写元宵灯火；文秀《端午》点出端午与屈原的联系。",
+    "trap": "王维诗题中的“山东”指华山以东：《旧唐书》说王维家迁到蒲州，诗词注释称蒲州即今山西永济，并非今天的山东省。寒食原本与清明是两个节日，中国气象局介绍中唐以后寒食才逐渐融入清明。",
+    "examPoint": "文化/传统节日/诗句辨节日",
+    "difficulty": 1,
+    "map": {
+      "year": 742,
+      "focus": { "center": [110.2, 34.6], "zoom": 4 },
+      "highlight": [
+        { "kind": "gazetteer", "ref": "华山", "role": "context", "label": "华山：“山东”即华山以东" },
+        { "kind": "gazetteer", "ref": "鹳雀楼", "role": "context", "label": "蒲州（今永济）一带，王维故乡" }
+      ]
+    },
+    "sources": [
+      {
+        "w": "quantangshi",
+        "loc": "卷245 韩翃《寒食》；检索“寒食東風御柳斜”“日暮一作”",
+        "url": "https://zh.wikisource.org/wiki/全唐詩/卷245",
+        "note": "韩翃《寒食》诗文",
+        "checked": "2026-12-10"
+      },
+      {
+        "w": "quantangshi",
+        "loc": "卷128 王维《九月九日忆山东兄弟》；检索“遍插茱萸少一人”",
+        "url": "https://zh.wikisource.org/wiki/全唐詩/卷128",
+        "note": "王维《九月九日忆山东兄弟》诗文",
+        "checked": "2026-12-10"
+      },
+      {
+        "w": "quantangshi",
+        "loc": "卷65 苏味道《正月十五夜》；检索“火樹銀花合”",
+        "url": "https://zh.wikisource.org/wiki/全唐詩/卷065",
+        "note": "苏味道《正月十五夜》诗文",
+        "checked": "2026-12-10"
+      },
+      {
+        "w": "quantangshi",
+        "loc": "卷823 文秀《端午》；检索“萬古傳聞為屈原”",
+        "url": "https://zh.wikisource.org/wiki/全唐詩/卷823",
+        "note": "文秀《端午》诗文",
+        "checked": "2026-12-10"
+      },
+      {
+        "w": "jiutangshu",
+        "loc": "卷190下 列传第一百四十下 文苑下 王维；检索“徙家于蒲”",
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷190下",
+        "note": "王维父亲迁家于蒲州，遂为河东人",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "encyclopedia",
+        "title": "唐诗三百首网《九月九日忆山东兄弟》注释",
+        "loc": "检索“山东指华山以东的”",
+        "url": "https://tangshi.5000yan.com/wangwei/9yue9.html",
+        "note": "诗词注释：山东指华山以东的蒲州，今山西永济",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "中国气象局《二十四节气·清明》专题（2025）",
+        "loc": "检索“中唐以后”",
+        "url": "https://www.cma.gov.cn/ztbd/2025zt/24jq/qingming/index.html",
+        "note": "中国气象局：中唐以后寒食节开始融入清明节",
+        "checked": "2026-12-10"
+      }
+    ],
+    "verified": true,
+    "verifyNote": "“山东指华山以东”采用诗词网站的通行注释，并以《旧唐书》的籍贯记载为辅，没有核对部编版语文三年级下册课本的原文注释。"
+  },
+  {
+    "id": "poe-004",
+    "module": "poetry",
+    "type": "card",
+    "stem": "谷雨",
+    "term": { "name": "谷雨", "index": 6, "longitudeDeg": 30 },
+    "explanation": "谷雨是二十四节气中的第六个，也是春季的最后一个：太阳到达黄经30°时交节，一般在公历4月19日至21日。名称来自古人“雨生百谷”的说法，《群芳谱》解释为“谷得雨而生”。中国气象局列出的三候是萍始生、鸣鸠拂其羽、戴胜降于桑；牡丹在谷雨前后盛开，又称“谷雨花”。",
+    "trap": "春季六个节气依次是立春、雨水、惊蛰、春分、清明、谷雨，谷雨在清明之后。春季最后一个节气是谷雨，不是立夏，立夏已经是夏季的开始。",
+    "examPoint": "文化/二十四节气/谷雨",
+    "difficulty": 1,
+    "sources": [
+      {
+        "kind": "official",
+        "title": "中国气象局《二十四节气·谷雨》专题（2025）",
+        "loc": "检索“当太阳到达黄经3”“源自古人”",
+        "url": "https://www.cma.gov.cn/ztbd/2025zt/24jq/guyu/index.html",
+        "note": "中国气象局：谷雨在黄经30°，得名于“雨生百谷”，是春季最后一个节气，三候及牡丹又称谷雨花",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "中国气象局《春季的最后一个节气：谷雨》（2012-04-20）",
+        "loc": "检索“谷雨是农历二十四”“每年阳历4月19”",
+        "url": "https://www.cma.gov.cn/2011qxfw/2011qqxkp/2011qkpdt/201204/t20120420_170126.html",
+        "note": "中国气象局：谷雨是第六个节气，公历4月19日至21日",
+        "checked": "2026-12-10"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "poe-005",
+    "module": "poetry",
+    "type": "choice",
+    "stem": "关于端午节，下列说法错误的是（ ）",
+    "options": [
+      { "key": "A", "text": "2009年列入联合国教科文组织《人类非物质文化遗产代表作名录》，是我国首个入选的节日" },
+      { "key": "B", "text": "按现行《全国年节及纪念日放假办法》，端午节全体公民放假1天" },
+      { "key": "C", "text": "唐代诗僧文秀《端午》有“万古传闻为屈原”之句" },
+      { "key": "D", "text": "端午是二十四节气之一" }
+    ],
+    "answer": "D",
+    "explanation": "端午是传统节日，不在二十四节气之列。2009年9月30日，以汨罗江畔端午习俗为主要组成部分的“中国端午节”列入联合国教科文组织人类非遗代表作名录，是我国第一个入选的节日。按国务院令第795号修订、2025年1月1日起施行的放假办法，端午节放假1天。",
+    "trap": "清明既是节气又是节日，端午只是节日，不在中国气象局列出的二十四节气名单里。放假天数按2024年修订后的办法：春节4天，劳动节2天，端午仍为1天。",
+    "examPoint": "文化/传统节日/端午",
+    "difficulty": 1,
+    "map": {
+      "focus": { "center": [113.1, 28.8], "zoom": 5 },
+      "highlight": [
+        { "kind": "point", "coord": [113.061, 28.809], "label": "汨罗（汨罗江畔端午习俗）", "role": "context" },
+        { "kind": "gazetteer", "ref": "岳阳楼", "role": "context" }
+      ]
+    },
+    "sources": [
+      {
+        "kind": "official",
+        "title": "中国政府网《国务院关于修改〈全国年节及纪念日放假办法〉的决定》（国令第795号，2024-11-12）",
+        "loc": "检索“国令第795号”“放假1天”",
+        "url": "https://www.gov.cn/zhengce/zhengceku/202411/content_6986381.htm",
+        "note": "国务院令第795号：端午节放假1天，春节4天、劳动节2天，2025年1月1日起施行",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "汨罗市档案馆《档案里的汨罗㉞｜2009年9月，汨罗江畔端午习俗成功入选“人类非遗”》（2025-10-14）",
+        "loc": "检索“2009年9月3”“榜上有名”",
+        "url": "https://daj.yueyang.gov.cn/6630/6648/65514/content_2320868.html",
+        "note": "汨罗市档案馆：2009年9月30日中国端午节入选，以汨罗江畔端午习俗为主要组成部分，是中国首个入选的节日",
+        "checked": "2026-12-10"
+      },
+      {
+        "w": "quantangshi",
+        "loc": "卷823 文秀《端午》；检索“萬古傳聞為屈原”",
+        "url": "https://zh.wikisource.org/wiki/全唐詩/卷823",
+        "note": "文秀《端午》诗文",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "中国气象局《二十四节气·清明》专题（2025）",
+        "loc": "检索“既是农历二十四节”",
+        "url": "https://www.cma.gov.cn/ztbd/2025zt/24jq/qingming/index.html",
+        "note": "中国气象局：清明既是节气又是传统节日",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "encyclopedia",
+        "title": "维基百科「汨罗市」",
+        "loc": "检索“28.80944”",
+        "url": "https://zh.wikipedia.org/wiki/汨罗市",
+        "note": "汨罗坐标（示意点位）",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "中国气象局《二十四节气的来历和名称》（2015-02-02）",
+        "loc": "检索“二十四节气的名称”“五月芒种”",
+        "url": "https://www.cma.gov.cn/2011xzt/20150130/2015020302/202111/t20211104_4190582.html",
+        "note": "按月列出二十四节气的名称和顺序，其中没有端午",
+        "checked": "2026-12-10"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "poe-006",
+    "module": "poetry",
+    "type": "choice",
+    "stem": "韩愈《左迁至蓝关示侄孙湘》所写的这次贬谪，起因和贬所是（ ）",
+    "poem": {
+      "title": "左迁至蓝关示侄孙湘",
+      "author": "韩愈",
+      "dynasty": "唐",
+      "text": "一封朝奏九重天，夕贬潮州路八千。欲为圣朝除弊事，肯将衰朽惜残年！云横秦岭家何在？雪拥蓝关马不前。知汝远来应有意，好收吾骨瘴江边。"
+    },
+    "options": [
+      { "key": "A", "text": "贞元年间上疏极论宫市，被贬到连州" },
+      { "key": "B", "text": "元和十四年谏阻迎佛骨，被贬为袁州刺史" },
+      { "key": "C", "text": "贞元年间上疏极论宫市，被贬为潮州刺史" },
+      { "key": "D", "text": "元和十四年谏阻迎佛骨，被贬为潮州刺史" }
+    ],
+    "answer": "D",
+    "explanation": "据《旧唐书·韩愈传》，元和十四年（819）正月唐宪宗派人从凤翔法门寺迎佛骨入宫，韩愈上书劝阻，被贬为潮州刺史；他到任后的谢表说，自己所管的潮州“在广府极东”。诗中“一封朝奏九重天，夕贬潮州路八千”说的就是这次贬谪。同传还记载，韩愈早年因上疏极论宫市被贬到连州，后来又由潮州量移袁州刺史，这两次都不是诗中所写。",
+    "trap": "诗题里的“蓝关”是韩愈南下途中经过的关口，不是贬所。因论宫市被贬是贞元年间的事，贬到的是连州；袁州是他离开潮州后量移的地方。",
+    "examPoint": "文化/诗词地名/贬谪路线",
+    "difficulty": 1,
+    "map": {
+      "year": 819,
+      "highlight": [
+        { "kind": "settlement", "ref": "tang:潮州", "role": "answer", "label": "潮州（韩愈贬所）" },
+        { "kind": "gazetteer", "ref": "蓝田关", "role": "context" },
+        { "kind": "gazetteer", "ref": "惠州", "role": "distractor" },
+        { "kind": "topic", "ref": "hanyu-languan" }
+      ]
+    },
+    "sources": [
+      {
+        "w": "quantangshi",
+        "loc": "卷344 韩愈《左迁至蓝关示侄孙湘》；检索“一封朝奏九重天”“欲為聖朝除弊事”",
+        "url": "https://zh.wikisource.org/wiki/全唐詩/卷344",
+        "note": "韩愈《左迁至蓝关示侄孙湘》诗文",
+        "checked": "2026-12-10"
+      },
+      {
+        "w": "jiutangshu",
+        "loc": "卷160 列传第一百一十 韩愈传；检索“鳳翔法門寺有護國”“乃貶為潮州刺史”",
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷160",
+        "note": "元和十四年谏迎佛骨贬潮州刺史，谢表称潮州在广府极东；早年论宫市贬连州，后由潮州量移袁州",
+        "checked": "2026-12-10"
+      }
+    ],
+    "verified": true,
+    "verifyNote": "诗文据《全唐诗》卷344，作“欲为圣朝除弊事”；今通行本多作“圣明”。地图上的潮州点取 repo 唐代城邑 tang:潮州，只作揭晓示意，不作判分。"
+  },
+  {
+    "id": "poe-007",
+    "module": "poetry",
+    "type": "order",
+    "stem": "将下列春季节气按一年中出现的先后排序。",
+    "options": [
+      { "key": "A", "text": "谷雨", "sortLabel": "黄经30°" },
+      { "key": "B", "text": "惊蛰", "sortLabel": "黄经345°" },
+      { "key": "C", "text": "清明", "sortLabel": "黄经15°" },
+      { "key": "D", "text": "雨水", "sortLabel": "黄经330°" }
+    ],
+    "answer": ["D", "B", "C", "A"],
+    "explanation": "立春（黄经315°）→雨水（330°）→惊蛰（345°）→春分（0°）→清明（15°）→谷雨（30°），相邻节气相隔黄经15°，口诀是“春雨惊春清谷天”。",
+    "trap": "按黄经排序时，345°之后是0°（春分），不要以为数字越大越靠后。青海省气象局介绍，汉代因避讳把“启蛰”改为“惊蛰”，还一度调换过惊蛰与雨水、谷雨与清明的次序；现行顺序是“春雨惊春清谷天”。",
+    "examPoint": "文化/二十四节气/顺序",
+    "difficulty": 1,
+    "sources": [
+      {
+        "kind": "official",
+        "title": "中国气象局《二十四节气·立春》专题（2025）",
+        "loc": "检索“第一个节气”“当太阳到达黄经3”",
+        "url": "https://www.cma.gov.cn/ztbd/2025zt/24jq/lichun/index.html",
+        "note": "中国气象局：立春是第一个节气，黄经315°",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "中国气象局《二十四节气·雨水》专题（2025）",
+        "loc": "检索“二十四节气的第二”“太阳到达了黄经3”",
+        "url": "https://www.cma.gov.cn/ztbd/2025zt/24jq/yushui/index.html",
+        "note": "中国气象局：雨水是第二个节气，黄经330°",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "中国气象局《二十四节气·惊蛰》专题（2025）",
+        "loc": "检索“在二十四节气中排”“太阳到达黄经34”",
+        "url": "https://www.cma.gov.cn/ztbd/2025zt/24jq/jingzhe/index.html",
+        "note": "中国气象局：惊蛰排第三，黄经345°",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "中国气象局《二十四节气·春分》专题（2025）",
+        "loc": "检索“太阳到达黄经0度”",
+        "url": "https://www.cma.gov.cn/ztbd/2025zt/24jq/chunfen/index.html",
+        "note": "中国气象局：春分在黄经0°",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "中国气象局《二十四节气·清明》专题（2025）",
+        "loc": "检索“当太阳到达黄经1”",
+        "url": "https://www.cma.gov.cn/ztbd/2025zt/24jq/qingming/index.html",
+        "note": "中国气象局：清明在黄经15°",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "中国气象局《二十四节气·谷雨》专题（2025）",
+        "loc": "检索“当太阳到达黄经3”",
+        "url": "https://www.cma.gov.cn/ztbd/2025zt/24jq/guyu/index.html",
+        "note": "中国气象局：谷雨在黄经30°",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "青海省气象局《惊蛰除了吃梨还有这些习俗》（2024-03-05）",
+        "loc": "检索“再次采用了”",
+        "url": "https://qh.cma.gov.cn/qxfw/qxkp/202403/t20240305_6103160.html",
+        "note": "青海省气象局：汉代避讳改名并调换节气次序，唐《大衍历》恢复惊蛰之名",
+        "checked": "2026-12-10"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "poe-008",
+    "module": "poetry",
+    "type": "choice",
+    "stem": "李白《黄鹤楼送孟浩然之广陵》：“故人西辞黄鹤楼，烟花三月下扬州。”孟浩然此行的方向与水路是（ ）",
+    "poem": { "title": "黄鹤楼送孟浩然之广陵", "author": "李白", "dynasty": "唐", "text": "故人西辞黄鹤楼，烟花三月下扬州。孤帆远影碧空尽，唯见长江天际流。" },
+    "options": [
+      { "key": "A", "text": "自东向西，溯汉水而上" },
+      { "key": "B", "text": "自西向东，顺长江而下" },
+      { "key": "C", "text": "自北向南，沿大运河南下" },
+      { "key": "D", "text": "自南向北，经赣江北上" }
+    ],
+    "answer": "B",
+    "explanation": "武昌区政府介绍，黄鹤楼在今武汉武昌的长江南岸。《旧唐书·地理志》记扬州天宝元年改称广陵郡，乾元元年又改回扬州，所以诗题的“广陵”就是诗句里的“扬州”，在黄鹤楼以东的长江下游。“故人西辞黄鹤楼”是辞别西面的黄鹤楼东去，“孤帆远影碧空尽，唯见长江天际流”说明是顺长江东下。",
+    "trap": "“西辞”是辞别西边的黄鹤楼，不是向西走。广陵是扬州，不是广州。",
+    "examPoint": "文化/诗词地名/方位与水系",
+    "difficulty": 1,
+    "map": {
+      "year": 730,
+      "focus": { "center": [117.0, 31.2], "zoom": 2.8 },
+      "highlight": [
+        { "kind": "label", "ref": "长江", "when": "before" },
+        { "kind": "gazetteer", "ref": "黄鹤楼", "when": "before" },
+        { "kind": "settlement", "ref": "tang:扬州", "role": "answer", "label": "广陵（扬州）" }
+      ]
+    },
+    "sources": [
+      {
+        "w": "quantangshi",
+        "loc": "卷174 李白《黄鹤楼送孟浩然之广陵》；检索“故人西辭黃鶴樓”“唯見長江天際流”",
+        "url": "https://zh.wikisource.org/wiki/全唐詩/卷174",
+        "note": "李白《黄鹤楼送孟浩然之广陵》诗文",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "武汉市武昌区人民政府《黄鹤楼》（2022-01-14）",
+        "loc": "检索“位于湖北武汉武昌”",
+        "url": "https://www.wuchang.gov.cn/zjwc/wcly/you/zmjd/202005/t20200507_1241541.html",
+        "note": "黄鹤楼位于武汉武昌长江南岸的蛇山上",
+        "checked": "2026-12-10"
+      },
+      {
+        "w": "jiutangshu",
+        "loc": "卷40 志第二十 地理三 淮南道 扬州大都督府；检索“改為廣陵郡”",
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷40",
+        "note": "扬州天宝元年改广陵郡，乾元元年复为扬州",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "encyclopedia",
+        "title": "维基百科「扬州市」",
+        "loc": "检索“古称江都”",
+        "url": "https://zh.wikipedia.org/wiki/扬州市",
+        "note": "今江苏扬州古称广陵（辅证）",
+        "checked": "2026-12-10"
+      }
+    ],
+    "verified": true,
+    "verifyNote": "这首诗的写作年份不确定，map.year 取730年只是为了显示唐代图层。"
+  },
+  {
+    "id": "poe-009",
+    "module": "poetry",
+    "type": "choice",
+    "stem": "2016年，“二十四节气”列入联合国教科文组织的非物质文化遗产名录。下列相关说法正确的是（ ）",
+    "options": [
+      { "key": "A", "text": "列入的是《人类非物质文化遗产代表作名录》，申报名称点明它是通过观察太阳周年运动形成的时间知识体系" },
+      { "key": "B", "text": "它以月亮圆缺的周期为依据，把一年划分为24等份" },
+      { "key": "C", "text": "它形成于长江流域，后来逐步为全国各地所采用" },
+      { "key": "D", "text": "列入的是《急需保护的非物质文化遗产名录》" }
+    ],
+    "answer": "A",
+    "explanation": "2016年11月30日，联合国教科文组织保护非遗政府间委员会第十一届常会通过决议，将“二十四节气——中国人通过观察太阳周年运动而形成的时间知识体系及其实践”列入人类非遗代表作名录。古人把太阳周年运动轨迹分为24等份；它形成于黄河流域，2006年已列入第一批国家级非遗名录。",
+    "trap": "节气依据的是太阳周年运动，不是月亮圆缺，所以每个节气的公历日期大致固定，例如夏至通常在6月21日前后。2006年进入的是第一批国家级名录，2016年才进入联合国的代表作名录。",
+    "examPoint": "文化/二十四节气/申遗",
+    "difficulty": 2,
+    "sources": [
+      {
+        "kind": "official",
+        "title": "文化部外联局《“二十四节气”正式列入联合国教科文组织人类非物质文化遗产代表作名录》（文化和旅游部网站，2016-11-30）",
+        "loc": "检索“当地时间11月3”“第十一届常会”",
+        "url": "https://www.mct.gov.cn/whzx/bnsj/dwwhllj/201612/t20161214_773196.html",
+        "note": "文化部外联局：2016年11月30日第十一届常会决议、申报全称、太阳周年运动划分24等份、形成于黄河流域、2006年列入首批国家级名录",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "中国气象局《二十四节气·夏至》专题（2025）",
+        "loc": "检索“每年6月21日至”",
+        "url": "https://www.cma.gov.cn/ztbd/2025zt/24jq/xiazhi/index.html",
+        "note": "中国气象局：夏至在每年6月21日至22日",
+        "checked": "2026-12-10"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "poe-010",
+    "module": "poetry",
+    "type": "order",
+    "stem": "将下列夏季节气按交节的先后排序。",
+    "options": [
+      { "key": "A", "text": "小暑", "sortLabel": "黄经105°" },
+      { "key": "B", "text": "芒种", "sortLabel": "黄经75°" },
+      { "key": "C", "text": "夏至", "sortLabel": "黄经90°" },
+      { "key": "D", "text": "小满", "sortLabel": "黄经60°" }
+    ],
+    "answer": ["D", "B", "C", "A"],
+    "explanation": "夏季六个节气依次是立夏（黄经45°）、小满（60°）、芒种（75°）、夏至（90°）、小暑（105°）、大暑（120°），太阳沿黄道每走过15°就交一个节气。小满是第八个节气，芒种在小满与夏至之间，小暑是第十一个。",
+    "trap": "夏至名气大，却不是夏季的第一个节气（第一个是立夏），它排在小满、芒种之后。“小暑”在“大暑”之前，大暑才是夏季的最后一个节气。",
+    "examPoint": "文化/二十四节气/顺序",
+    "difficulty": 1,
+    "sources": [
+      {
+        "kind": "official",
+        "title": "中国气象局《二十四节气·立夏》专题（2025）",
+        "loc": "检索“也是夏季的第一个”“太阳黄经为45度”",
+        "url": "https://www.cma.gov.cn/ztbd/2025zt/24jq/lixia/index.html",
+        "note": "立夏是夏季第一个节气，黄经45°",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "中国气象局《二十四节气·小满》专题（2025）",
+        "loc": "检索“是二十四节气中的”“太阳到达黄经60”",
+        "url": "https://www.cma.gov.cn/ztbd/2025zt/24jq/xiaoman/index.html",
+        "note": "小满是第八个节气，黄经60°",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "中国气象局《二十四节气·芒种》专题（2025）",
+        "loc": "检索“太阳到达黄经75”“芒种在小满和夏至”",
+        "url": "https://www.cma.gov.cn/ztbd/2025zt/24jq/mangzhong/index.html",
+        "note": "芒种在黄经75°，位于小满和夏至之间",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "中国气象局《二十四节气·夏至》专题（2025）",
+        "loc": "检索“太阳运行至黄经9”",
+        "url": "https://www.cma.gov.cn/ztbd/2025zt/24jq/xiazhi/index.html",
+        "note": "夏至在黄经90°",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "中国气象局《二十四节气·小暑》专题（2025）",
+        "loc": "检索“是二十四节气的第”“太阳到达黄经10”",
+        "url": "https://www.cma.gov.cn/ztbd/2025zt/24jq/xiaoshu/index.html",
+        "note": "小暑是第十一个节气，黄经105°",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "中国气象局《二十四节气·大暑》专题（2025）",
+        "loc": "检索“太阳到达黄经12”“这也是夏季的最后”",
+        "url": "https://www.cma.gov.cn/ztbd/2025zt/24jq/dashu/index.html",
+        "note": "大暑是第十二个节气、夏季最后一个，黄经120°",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "media",
+        "title": "新华网《秋分说“分”》（2022-09-23）",
+        "loc": "检索“就迎来一个新节气”",
+        "url": "http://www.news.cn/politics/2022-09/23/c_1129025790.htm",
+        "note": "新华网：太阳沿黄道每走过15°交一个节气",
+        "checked": "2026-12-10"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "poe-011",
+    "module": "poetry",
+    "type": "card",
+    "stem": "芒种",
+    "term": { "name": "芒种", "index": 9, "longitudeDeg": 75 },
+    "explanation": "二十四节气中的第九个，太阳到达黄经75°时交节，通常在6月5日至7日。《月令七十二候集解》：“五月节，谓有芒之种谷可稼种矣。”有芒的麦子快收、有芒的稻子可种，又谐音“忙种”。它是夏收、夏种、夏管“三夏”农忙的高潮，农谚说“春争日，夏争时”。三候：螳螂生，鵙始鸣，反舌无声。",
+    "trap": "“芒”指麦、稻这类有芒的作物，“忙种”只是谐音。芒种在小满之后、夏至之前（小满60°→芒种75°→夏至90°），不要排到夏至后面。",
+    "examPoint": "文化/二十四节气/芒种",
+    "difficulty": 1,
+    "sources": [
+      {
+        "kind": "official",
+        "title": "中国气象局《二十四节气·芒种》专题（2025）",
+        "loc": "检索“作为二十四节气中”“每年6月5日至7”",
+        "url": "https://www.cma.gov.cn/ztbd/2025zt/24jq/mangzhong/index.html",
+        "note": "中国气象局：芒种是第九个节气，6月5至7日、黄经75°；《月令七十二候集解》释名；谐音忙种；三夏农忙与农谚；三候",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "中国气象局《二十四节气·小满》专题（2025）",
+        "loc": "检索“太阳到达黄经60”",
+        "url": "https://www.cma.gov.cn/ztbd/2025zt/24jq/xiaoman/index.html",
+        "note": "小满在黄经60°",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "中国气象局《二十四节气·夏至》专题（2025）",
+        "loc": "检索“太阳运行至黄经9”",
+        "url": "https://www.cma.gov.cn/ztbd/2025zt/24jq/xiazhi/index.html",
+        "note": "夏至在黄经90°",
+        "checked": "2026-12-10"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "poe-012",
+    "module": "poetry",
+    "type": "choice",
+    "stem": "韦应物《夏至避暑北池》：“昼晷已云极，宵漏自此长。”关于诗题中的这个节气，下列说法正确的是（ ）",
+    "poem": { "title": "夏至避暑北池（节选）", "author": "韦应物", "dynasty": "唐", "text": "昼晷已云极，宵漏自此长。未及施政教，所忧变炎凉。" },
+    "term": { "name": "夏至", "index": 10, "longitudeDeg": 90 },
+    "options": [
+      { "key": "A", "text": "这一天北半球白昼最长，此后白昼日渐缩短" },
+      { "key": "B", "text": "这一天太阳几乎直射南回归线" },
+      { "key": "C", "text": "这一天是一年中最热的时候，所以说“热在夏至”" },
+      { "key": "D", "text": "它的三候是“凉风至、白露生、寒蝉鸣”" }
+    ],
+    "answer": "A",
+    "explanation": "诗句说白昼之长已到极点，夜晚从此变长，正是夏至。太阳到达黄经90°时为夏至，通常在6月下旬，这时太阳几乎直射北回归线，北半球白昼最长；此后直射点南移，白昼一天天缩短，民间说“吃过夏至面，一天短一线”。夏至三候是鹿角解、蝉始鸣、半夏生。",
+    "trap": "直射南回归线、白昼最短的是冬至。俗话是“热在三伏”，头伏要从夏至后数起（“夏至三庚数头伏”），夏至本身不是最热的时候。“凉风至、白露生、寒蝉鸣”是立秋的三候。",
+    "examPoint": "文化/二十四节气/夏至",
+    "difficulty": 1,
+    "sources": [
+      {
+        "w": "quantangshi",
+        "loc": "卷192 韦应物《夏至避暑北池》；检索“夏至避暑北池”“晝晷已云極”",
+        "url": "https://zh.wikisource.org/wiki/全唐詩/卷192",
+        "note": "韦应物《夏至避暑北池》诗文",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "中国气象局《二十四节气·夏至》专题（2025）",
+        "loc": "检索“太阳运行至黄经9”“几乎直射北回归线”",
+        "url": "https://www.cma.gov.cn/ztbd/2025zt/24jq/xiazhi/index.html",
+        "note": "中国气象局：夏至在黄经90°，太阳直射北回归线附近，北半球白昼最长后渐短；农谚；三候（该页对诗句作者的归属有误，未采用）",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "中国气象局《二十四节气·冬至》专题（2025）",
+        "loc": "检索“几乎直射南回归线”“一年中白昼最短”",
+        "url": "https://www.cma.gov.cn/ztbd/2025zt/24jq/dongzhi/index.html",
+        "note": "冬至太阳直射南回归线附近，白昼最短",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "中国气象局《二十四节气·小暑》专题（2025）",
+        "loc": "检索“热在三伏”“夏至三庚数头伏”",
+        "url": "https://www.cma.gov.cn/ztbd/2025zt/24jq/xiaoshu/index.html",
+        "note": "“热在三伏”，“夏至三庚数头伏”",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "中国气象局《二十四节气·立秋》专题（2025）",
+        "loc": "检索“一候凉风至”“二候白露生”",
+        "url": "https://www.cma.gov.cn/ztbd/2025zt/24jq/liqiu/index.html",
+        "note": "立秋三候为凉风至、白露生、寒蝉鸣",
+        "checked": "2026-12-10"
+      }
+    ],
+    "verified": true,
+    "verifyNote": "诗的作者依《全唐诗》卷192定为韦应物；中国气象局夏至专题把这两句归于范成大《田园杂兴》，本题只用该专题说明天文与物候，不用它判断作者。"
+  },
+  {
+    "id": "poe-013",
+    "module": "poetry",
+    "type": "choice",
+    "stem": "杜甫《月夜忆舍弟》：“露从今夜白，月是故乡明。”诗句“露从今夜白”点明的节气是（ ）",
+    "poem": { "title": "月夜忆舍弟（节选）", "author": "杜甫", "dynasty": "唐", "text": "戍鼓断人行，秋边一雁声。露从今夜白，月是故乡明。" },
+    "term": { "name": "白露", "index": 15, "longitudeDeg": 165 },
+    "options": [
+      { "key": "A", "text": "处暑" },
+      { "key": "B", "text": "白露" },
+      { "key": "C", "text": "寒露" },
+      { "key": "D", "text": "霜降" }
+    ],
+    "answer": "B",
+    "explanation": "白露是第十五个节气，太阳到达黄经165°时交节，通常在9月7日或8日。《月令七十二候集解》：“水土湿气凝而为露，秋属金，金色白，白者露之色，而气始寒也。”三候为鸿雁来、玄鸟归、群鸟养羞。中国气象局白露专题就用杜甫“露从今夜白，月是故乡明”写白露之夜。",
+    "trap": "寒露在白露之后约一个月（黄经195°，通常在10月7日至9日），是第一个带“寒”字的节气，所谓“露水先白而后寒”。处暑在白露之前；霜降已是“露结为霜”。",
+    "examPoint": "文化/诗词与节气/白露",
+    "difficulty": 1,
+    "sources": [
+      {
+        "w": "quantangshi",
+        "loc": "卷225 杜甫《月夜忆舍弟》；检索“月夜憶舍弟”“戍鼓斷人行”",
+        "url": "https://zh.wikisource.org/wiki/全唐詩/卷225",
+        "note": "杜甫《月夜忆舍弟》诗文",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "中国气象局《二十四节气·白露》专题（2025）",
+        "loc": "检索“二十四节气”“水土湿气凝而为露”",
+        "url": "https://www.cma.gov.cn/ztbd/2025zt/24jq/bailu/index.html",
+        "note": "中国气象局：白露是第十五个节气，《月令七十二候集解》释名，三候，引杜甫此句写白露之夜",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "中国气象局《二十四节气：白露》（2013-01-16）",
+        "loc": "检索“每年9月7日或8”",
+        "url": "https://www.cma.gov.cn/kppd/kppdqxwq/kppdessjq/201212/t20121202_193837.html",
+        "note": "中国气象局：白露在9月7日或8日，太阳到达黄经165°",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "中国气象局《二十四节气·寒露》专题（2025）",
+        "loc": "检索“此时太阳到达黄经”“寒露是二十四节气”",
+        "url": "https://www.cma.gov.cn/ztbd/2025zt/24jq/hanlu/index.html",
+        "note": "寒露在黄经195°、10月7至9日，是第一个带“寒”字的节气，露水先白后寒",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "中国气象局《二十四节气·处暑》专题（2025）",
+        "loc": "检索“当太阳到达黄经1”",
+        "url": "https://www.cma.gov.cn/ztbd/2025zt/24jq/chushu/index.html",
+        "note": "处暑在黄经150°",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "中国气象局《二十四节气·霜降》专题（2025）",
+        "loc": "检索“气肃而凝”",
+        "url": "https://www.cma.gov.cn/ztbd/2025zt/24jq/shuangjiang/index.html",
+        "note": "霜降时露结为霜",
+        "checked": "2026-12-10"
+      }
+    ],
+    "verified": true,
+    "verifyNote": "诗文依《全唐诗》卷225的文本，第二句作“秋边一雁声”。"
+  },
+  {
+    "id": "poe-014",
+    "module": "poetry",
+    "type": "match",
+    "stem": "将下列节气与它的“三候”物候之一一一对应。",
+    "options": {
+      "left": [
+        { "key": "L1", "text": "立夏" },
+        { "key": "L2", "text": "立秋" },
+        { "key": "L3", "text": "寒露" },
+        { "key": "L4", "text": "冬至" }
+      ],
+      "right": [
+        { "key": "R1", "text": "蚯蚓结" },
+        { "key": "R2", "text": "菊有黄华" },
+        { "key": "R3", "text": "蚯蚓出" },
+        { "key": "R4", "text": "寒蝉鸣" }
+      ]
+    },
+    "answer": { "L1": "R3", "L2": "R4", "L3": "R2", "L4": "R1" },
+    "explanation": "古人把每个节气分为三候。立夏：蝼蝈鸣、蚯蚓出、王瓜生；立秋：凉风至、白露生、寒蝉鸣；寒露：鸿雁来宾、雀入大水为蛤、菊有黄华；冬至：蚯蚓结、麋角解、水泉动。冬至阴气至极，蚯蚓感阴而蜷缩，所以说“结”。",
+    "trap": "蚯蚓初夏“出”、冬至“结”（蜷缩），不要看到“蚯蚓”就配同一个节气。“寒蝉鸣”属立秋，夏至的是“蝉始鸣”；“鸿雁来”是白露，“鸿雁来宾”才是寒露。",
+    "examPoint": "文化/二十四节气/七十二候",
+    "difficulty": 3,
+    "sources": [
+      {
+        "kind": "official",
+        "title": "中国气象局《二十四节气·立夏》专题（2025）",
+        "loc": "检索“一候蝼蝈鸣”",
+        "url": "https://www.cma.gov.cn/ztbd/2025zt/24jq/lixia/index.html",
+        "note": "立夏三候",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "中国气象局《二十四节气·立秋》专题（2025）",
+        "loc": "检索“一候凉风至”“二候白露生”",
+        "url": "https://www.cma.gov.cn/ztbd/2025zt/24jq/liqiu/index.html",
+        "note": "立秋三候",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "中国气象局《二十四节气·寒露》专题（2025）",
+        "loc": "检索“一候鸿雁来宾”",
+        "url": "https://www.cma.gov.cn/ztbd/2025zt/24jq/hanlu/index.html",
+        "note": "寒露三候",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "中国气象局《二十四节气·冬至》专题（2025）",
+        "loc": "检索“一候蚯蚓结”“所以蚯蚓感阴而蜷”",
+        "url": "https://www.cma.gov.cn/ztbd/2025zt/24jq/dongzhi/index.html",
+        "note": "冬至三候及“蚯蚓结”的解释",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "中国气象局《二十四节气·夏至》专题（2025）",
+        "loc": "检索“一候鹿角解”",
+        "url": "https://www.cma.gov.cn/ztbd/2025zt/24jq/xiazhi/index.html",
+        "note": "夏至三候",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "中国气象局《二十四节气·白露》专题（2025）",
+        "loc": "检索“白露三候为”",
+        "url": "https://www.cma.gov.cn/ztbd/2025zt/24jq/bailu/index.html",
+        "note": "白露一候为鸿雁来",
+        "checked": "2026-12-10"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "poe-015",
+    "module": "poetry",
+    "type": "card",
+    "stem": "秋分",
+    "term": { "name": "秋分", "index": 16, "longitudeDeg": 180 },
+    "explanation": "二十四节气中的第十六个、秋季的第四个节气，通常在9月22日、23日或24日，太阳到达黄经180°，直射赤道。《春秋繁露》：“秋分者，阴阳相半也，故昼夜均而寒暑平。”此后白昼渐短、黑夜渐长。三候：雷始收声，蛰虫坯户，水始涸。自2018年起，每年秋分为“中国农民丰收节”。",
+    "trap": "天文上的秋分是太阳“走到”黄经180°的那一刻；秋分日昼夜也并非严格等长，只是与春分日并列为一年中最均分的两天。中国农民丰收节定在秋分，不在中秋。",
+    "examPoint": "文化/二十四节气/秋分",
+    "difficulty": 2,
+    "sources": [
+      {
+        "kind": "official",
+        "title": "中国气象局《二十四节气·秋分》专题（2025）",
+        "loc": "检索“是二十四节气中的”“阴阳相半也”",
+        "url": "https://www.cma.gov.cn/ztbd/2025zt/24jq/qiufen/index.html",
+        "note": "中国气象局：秋分是第十六个节气，9月22至24日；《春秋繁露》释义；此后昼短夜长；三候；2018年起为中国农民丰收节",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "media",
+        "title": "新华网《秋分说“分”》（2022-09-23）",
+        "loc": "检索“秋分是指太阳沿着”“太阳直射赤道”",
+        "url": "http://www.news.cn/politics/2022-09/23/c_1129025790.htm",
+        "note": "新华网：秋分是太阳到达黄经180°的时刻，直射赤道；昼夜并非严格等长；秋季第四个节气",
+        "checked": "2026-12-10"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "poe-016",
+    "module": "poetry",
+    "type": "order",
+    "stem": "将下列秋冬节气按交节的先后排序。",
+    "options": [
+      { "key": "A", "text": "立冬", "sortLabel": "黄经225°" },
+      { "key": "B", "text": "寒露", "sortLabel": "黄经195°" },
+      { "key": "C", "text": "小雪", "sortLabel": "黄经240°" },
+      { "key": "D", "text": "霜降", "sortLabel": "黄经210°" }
+    ],
+    "answer": ["B", "D", "A", "C"],
+    "explanation": "寒露（黄经195°，通常在10月7日至9日，秋季第五个节气）→霜降（210°，10月23日或24日，秋季最后一个节气）→立冬（225°，11月7日至8日，第十九个节气、冬季起始）→小雪（240°，11月22或23日，冬季第二个节气）。",
+    "trap": "霜降仍属秋季，是秋天的最后一个节气，立冬才进入冬季。寒露在霜降之前：“露水先白而后寒”，露凝结为霜要更晚。",
+    "examPoint": "文化/二十四节气/顺序",
+    "difficulty": 2,
+    "sources": [
+      {
+        "kind": "official",
+        "title": "中国气象局《二十四节气·寒露》专题（2025）",
+        "loc": "检索“寒露是秋季的第五”“此时太阳到达黄经”",
+        "url": "https://www.cma.gov.cn/ztbd/2025zt/24jq/hanlu/index.html",
+        "note": "寒露是秋季第五个节气，黄经195°，10月7至9日；露水先白后寒",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "中国气象局《二十四节气·霜降》专题（2025）",
+        "loc": "检索“霜降是秋天的最后”“霜降通常在每年的”",
+        "url": "https://www.cma.gov.cn/ztbd/2025zt/24jq/shuangjiang/index.html",
+        "note": "霜降是秋季最后一个节气，10月23或24日，黄经210°",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "中国气象局《二十四节气·立冬》专题（2025）",
+        "loc": "检索“是二十四节气中的”“于每年公历11月”",
+        "url": "https://www.cma.gov.cn/ztbd/2025zt/24jq/lidong/index.html",
+        "note": "立冬是第十九个节气、冬季开始，11月7至8日，黄经225°",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "中国气象局《二十四节气·小雪》专题（2025）",
+        "loc": "检索“冬季第二个节气”",
+        "url": "https://www.cma.gov.cn/ztbd/2025zt/24jq/xiaoxue/index.html",
+        "note": "小雪是冬季第二个节气，11月22或23日，黄经240°",
+        "checked": "2026-12-10"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "poe-017",
+    "module": "poetry",
+    "type": "choice",
+    "stem": "“立冬”与气象学上的“入冬”并不是一回事。下列说法正确的是（ ）",
+    "term": { "name": "立冬", "index": 19, "longitudeDeg": 225 },
+    "options": [
+      { "key": "A", "text": "立冬是太阳到达黄经225°的时刻，为二十四节气中的第十九个" },
+      { "key": "B", "text": "立冬当天，全国各地都已进入气象意义上的冬季" },
+      { "key": "C", "text": "气象上以连续5天滑动平均气温低于0℃判定入冬" },
+      { "key": "D", "text": "华南一带通常在立冬前后入冬，与北方同步" }
+    ],
+    "answer": "A",
+    "explanation": "立冬是第十九个节气、冬季的起点，通常在11月7日或8日交节，这时太阳到达黄经225°。气象上判断入冬看气温：连续5天滑动平均气温低于10℃时，以其中第一个低于10℃的日子为入冬日。中国气象局介绍，北方不少地方入冬与立冬时间接近，江南往往要到小雪或大雪前后，华南则几乎没有明显的冬季。",
+    "trap": "入冬的气温标准是10℃，不是0℃。节气按太阳位置划分，全国同一时刻；入冬按各地气温判定，南北差异很大，同一地方每年也不一样。",
+    "examPoint": "文化/二十四节气/立冬",
+    "difficulty": 3,
+    "sources": [
+      {
+        "kind": "official",
+        "title": "中国气象局《二十四节气·立冬》专题（2025）",
+        "loc": "检索“是二十四节气中的”“于每年公历11月”",
+        "url": "https://www.cma.gov.cn/ztbd/2025zt/24jq/lidong/index.html",
+        "note": "中国气象局：立冬是第十九个节气、冬季起始，11月7至8日，黄经225°；入冬的10℃标准及南北差异，同一地方各年不同",
+        "checked": "2026-12-10"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "poe-018",
+    "module": "poetry",
+    "type": "card",
+    "stem": "冬至",
+    "term": { "name": "冬至", "index": 22, "longitudeDeg": 270 },
+    "explanation": "冬季的第四个节气，太阳运行至黄经270°，几乎直射南回归线，北半球白昼最短、黑夜最长，此后太阳“往北复返”。冬至既是节气，也是民间传统的祭祖节日，古有“冬至大如年”之说；冬至后进入“数九”。三候：蚯蚓结，麋角解，水泉动。北方有“冬至饺子夏至面”的说法。",
+    "trap": "冬至白昼最短，却不是最冷的时候：民间说“冷在三九”，隆冬三九基本落在小寒节气内。冬至太阳直射南回归线，直射北回归线的是夏至。",
+    "examPoint": "文化/二十四节气/冬至",
+    "difficulty": 1,
+    "sources": [
+      {
+        "kind": "official",
+        "title": "中国气象局《二十四节气·冬至》专题（2025）",
+        "loc": "检索“冬至是冬季的第四”“在冬至这天”",
+        "url": "https://www.cma.gov.cn/ztbd/2025zt/24jq/dongzhi/index.html",
+        "note": "中国气象局：冬至是冬季第四个节气，黄经270°，太阳直射南回归线附近，白昼最短；既是节气也是祭祖节日；冬至大如年；数九；三候；冬至饺子夏至面",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "中国气象局《二十四节气·立冬》专题（2025）",
+        "loc": "检索“是二十四节气中的”",
+        "url": "https://www.cma.gov.cn/ztbd/2025zt/24jq/lidong/index.html",
+        "note": "立冬是第十九个节气（据此推知冬至为第二十二个）",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "中国气象局《二十四节气·小寒》专题（2025）",
+        "loc": "检索“我国民间有”“基本上处于小寒节”",
+        "url": "https://www.cma.gov.cn/ztbd/2025zt/24jq/xiaohan/index.html",
+        "note": "冷在三九，三九大多落在小寒节气内",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "中国气象局《二十四节气·夏至》专题（2025）",
+        "loc": "检索“几乎直射北回归线”",
+        "url": "https://www.cma.gov.cn/ztbd/2025zt/24jq/xiazhi/index.html",
+        "note": "夏至时太阳直射北回归线附近",
+        "checked": "2026-12-10"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "poe-019",
+    "module": "poetry",
+    "type": "card",
+    "stem": "小寒",
+    "term": { "name": "小寒", "index": 23, "longitudeDeg": 285 },
+    "explanation": "二十四节气中的第23个，太阳到达黄经285°时开始。《月令七十二候集解》：“十二月节，月初寒尚小，故云。月半则大矣。”民间说“冷在三九”，而隆冬三九基本处在小寒节气内，所以有“小寒胜大寒”的说法。三候：雁北乡，鹊始巢，雉始雊。",
+    "trap": "名字叫“小”寒，民间却有“小寒胜大寒”之说，因为三九多落在小寒。二十四节气的最后一个是大寒（第24个，黄经300°，通常在公历1月20日前后），不是小寒。",
+    "examPoint": "文化/二十四节气/小寒",
+    "difficulty": 2,
+    "sources": [
+      {
+        "kind": "official",
+        "title": "中国气象局《二十四节气·小寒》专题（2025）",
+        "loc": "检索“是二十四节气中的”“十二月节”",
+        "url": "https://www.cma.gov.cn/ztbd/2025zt/24jq/xiaohan/index.html",
+        "note": "中国气象局：小寒是第23个节气，黄经285°；《月令七十二候集解》释名；冷在三九、小寒胜大寒；三候",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "中国气象局《二十四节气·大寒》专题（2025）",
+        "loc": "检索“是二十四节气中的”“每年公历1月20”",
+        "url": "https://www.cma.gov.cn/ztbd/2025zt/24jq/dahan/index.html",
+        "note": "大寒是最后一个节气，1月20至21日，黄经300°",
+        "checked": "2026-12-10"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "poe-020",
+    "module": "poetry",
+    "type": "choice",
+    "stem": "下列关于节气名称含义的说法，错误的是（ ）",
+    "options": [
+      { "key": "A", "text": "寒露是二十四节气中第一个带“寒”字的节气" },
+      { "key": "B", "text": "大雪与小雪、雨水、谷雨一样，都是直接反映降水的节气" },
+      { "key": "C", "text": "小满得名于北方小麦等作物籽粒开始饱满、但还没有成熟" },
+      { "key": "D", "text": "处暑的“处”是“到处”的意思，表示暑热遍布各地" }
+    ],
+    "answer": "D",
+    "explanation": "《月令七十二候集解》：“处暑，七月中。处，止也。暑气至此而止矣。”处暑即“出暑”，指炎热离开，所以D错。寒露是第一个带“寒”字的节气；大雪和小雪、雨水、谷雨一样直接反映降水；小满指北方小麦等作物籽粒开始灌浆饱满，但还没有成熟。",
+    "trap": "“处”是“止”，处暑是暑气终止，不是暑热到处都是。“小满”只是小得盈满、还未大满，二十四节气里也没有“大满”。",
+    "examPoint": "文化/二十四节气/名称含义",
+    "difficulty": 2,
+    "sources": [
+      {
+        "kind": "official",
+        "title": "中国气象局《二十四节气·处暑》专题（2025）",
+        "loc": "检索“暑气至此而止矣”“是炎热离开的意思”",
+        "url": "https://www.cma.gov.cn/ztbd/2025zt/24jq/chushu/index.html",
+        "note": "处暑的“处”释为止，暑气到此结束，即“出暑”",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "中国气象局《二十四节气·寒露》专题（2025）",
+        "loc": "检索“寒露是二十四节气”",
+        "url": "https://www.cma.gov.cn/ztbd/2025zt/24jq/hanlu/index.html",
+        "note": "寒露是第一个带“寒”字的节气",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "中国气象局《二十四节气·大雪》专题（2025）",
+        "loc": "检索“它和小雪”",
+        "url": "https://www.cma.gov.cn/ztbd/2025zt/24jq/daxue/index.html",
+        "note": "大雪与小雪、雨水、谷雨都直接反映降水",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "中国气象局《二十四节气·小满》专题（2025）",
+        "loc": "检索“北方地区小麦等作”“只是小满”",
+        "url": "https://www.cma.gov.cn/ztbd/2025zt/24jq/xiaoman/index.html",
+        "note": "小满指北方小麦籽粒开始饱满但未成熟",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "文化部外联局《“二十四节气”正式列入联合国教科文组织人类非物质文化遗产代表作名录》（文化和旅游部网站，2016-11-30）",
+        "loc": "检索“立春、雨水、惊蛰”“立秋、处暑、白露”",
+        "url": "https://www.mct.gov.cn/whzx/bnsj/dwwhllj/201612/t20161214_773196.html",
+        "note": "列出全部二十四个节气名称，其中没有“大满”",
+        "checked": "2026-12-10"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "poe-021",
+    "module": "poetry",
+    "type": "match",
+    "stem": "将下列节气与相应的民俗一一对应。",
+    "options": {
+      "left": [
+        { "key": "L1", "text": "立夏" },
+        { "key": "L2", "text": "立秋" },
+        { "key": "L3", "text": "白露" },
+        { "key": "L4", "text": "大寒" }
+      ],
+      "right": [
+        { "key": "R1", "text": "收清露：收集露水" },
+        { "key": "R2", "text": "称人：横梁上挂秤，轮流称体重" },
+        { "key": "R3", "text": "除旧饰新、腌制年肴、准备年货" },
+        { "key": "R4", "text": "啃秋：吃西瓜或香瓜，寓意把秋天“咬住”" }
+      ]
+    },
+    "answer": { "L1": "R2", "L2": "R4", "L3": "R1", "L4": "R3" },
+    "explanation": "立夏有“立夏称人”的习俗，在横梁上挂大秤称体重；立秋有“贴秋膘”和“啃秋”（又称“咬秋”）；白露有收清露、饮白露茶的习俗；大寒接近春节，人们忙着除旧饰新、腌制年肴、准备年货。",
+    "trap": "“贴秋膘”“啃秋”都在立秋，不在处暑或秋分。大寒是二十四节气的最后一个，临近春节，所以与年货相连。",
+    "examPoint": "文化/二十四节气/节气民俗",
+    "difficulty": 2,
+    "sources": [
+      {
+        "kind": "official",
+        "title": "中国气象局《二十四节气·立夏》专题（2025）",
+        "loc": "检索“是指在横梁上挂一”“大人双手拉住秤钩”",
+        "url": "https://www.cma.gov.cn/ztbd/2025zt/24jq/lixia/index.html",
+        "note": "立夏称人：在横梁上挂秤称体重",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "中国气象局《二十四节气·立秋》专题（2025）",
+        "loc": "检索“补的办法就是”“还有一种民俗是”",
+        "url": "https://www.cma.gov.cn/ztbd/2025zt/24jq/liqiu/index.html",
+        "note": "立秋贴秋膘、啃秋（咬秋），吃西瓜或香瓜",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "中国气象局《二十四节气·白露》专题（2025）",
+        "loc": "检索“就是收集露水”“饮白露茶”",
+        "url": "https://www.cma.gov.cn/ztbd/2025zt/24jq/bailu/index.html",
+        "note": "白露收清露、饮白露茶",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "中国气象局《二十四节气·大寒》专题（2025）",
+        "loc": "检索“是二十四节气中的”“大寒节气接近春节”",
+        "url": "https://www.cma.gov.cn/ztbd/2025zt/24jq/dahan/index.html",
+        "note": "大寒是最后一个节气，临近春节，人们除旧饰新、准备年货",
+        "checked": "2026-12-10"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "poe-022",
+    "module": "poetry",
+    "type": "match",
+    "stem": "将下列诗词名句与它所写的节日或节令一一对应。",
+    "options": {
+      "left": [
+        { "key": "L1", "text": "“千门万户曈曈日，总把新桃换旧符。”（王安石）" },
+        { "key": "L2", "text": "“故乡今夜思千里，愁鬓明朝又一年。”（高适）" },
+        { "key": "L3", "text": "“家家乞巧望秋月，穿尽红丝几万条。”（林杰）" },
+        { "key": "L4", "text": "“但愿人长久，千里共婵娟。”（苏轼）" }
+      ],
+      "right": [
+        { "key": "R1", "text": "中秋" },
+        { "key": "R2", "text": "七夕" },
+        { "key": "R3", "text": "除夕" },
+        { "key": "R4", "text": "春节（正月初一）" }
+      ]
+    },
+    "answer": { "L1": "R4", "L2": "R3", "L3": "R2", "L4": "R1" },
+    "explanation": "王安石《元日》写爆竹声中送走旧岁、千门万户换上新桃符，人民日报在大年初一引它写春联；高适《除夜作》说“明朝又一年”，写的是旧年最后一夜；林杰《乞巧》首句即“七夕今宵看碧霄”，乞巧是七夕习俗；苏轼《水调歌头》小序为“丙辰中秋，欢饮达旦，大醉，作此篇，兼怀子由”。",
+    "trap": "除夕和春节相连但不同：《除夜作》的“明朝又一年”说明还在旧年最后一夜，《元日》写的是新年第一天。“望秋月”的是七夕之夜，不要因为“秋月”二字就配给中秋。",
+    "examPoint": "文化/传统节日/诗句辨节日",
+    "difficulty": 1,
+    "sources": [
+      {
+        "kind": "primary",
+        "title": "王安石《元日》（维基文库，据《王临川集》）",
+        "loc": "王安石《元日》；检索“元日作者”“爆竹聲中一歲除”",
+        "url": "https://zh.wikisource.org/wiki/元日_(王安石)",
+        "note": "王安石《元日》诗文，据《王临川集》",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "media",
+        "title": "人民网《总把新桃换旧符》（人民日报，2016-02-08）",
+        "loc": "检索“爆竹声中一岁除”“王安石要在”",
+        "url": "http://opinion.people.com.cn/n1/2016/0208/c1003-28117227.html",
+        "note": "人民日报大年初一引《元日》写春节",
+        "checked": "2026-12-10"
+      },
+      {
+        "w": "quantangshi",
+        "loc": "卷214 高适《除夜作》；检索“故鄉今夜思千里”",
+        "url": "https://zh.wikisource.org/wiki/全唐詩/卷214",
+        "note": "高适《除夜作》诗文及异文",
+        "checked": "2026-12-10"
+      },
+      {
+        "w": "quantangshi",
+        "loc": "卷472 林杰《乞巧》；检索“乞巧[编辑]七夕”“家家乞巧望秋月”",
+        "url": "https://zh.wikisource.org/wiki/全唐詩/卷472",
+        "note": "林杰《乞巧》诗文",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "水利部黄河水利委员会·黄河网《在古典诗词中相约七夕》（2023-08-22）",
+        "loc": "检索“又称女儿节”“穿七孔针”",
+        "url": "http://www.yrcc.gov.cn/hhwh/wxyc/202403/t20240323_428063.html",
+        "note": "黄河网：七夕又称乞巧节，穿针乞巧的习俗",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "primary",
+        "title": "苏轼《水调歌头·明月几时有》（维基文库，据《白香词谱笺》）",
+        "loc": "苏轼《水调歌头》小序及正文；检索“水調歌頭作者”“丙辰中秋”",
+        "url": "https://zh.wikisource.org/wiki/水調歌頭_(明月幾時有)",
+        "note": "苏轼《水调歌头》小序为丙辰中秋所作",
+        "checked": "2026-12-10"
+      }
+    ],
+    "verified": true,
+    "verifyNote": "《全唐诗》卷214《除夜作》末句注“愁一作霜”“又一作更”，本题取正文“愁鬓明朝又一年”。"
+  },
+  {
+    "id": "poe-023",
+    "module": "poetry",
+    "type": "choice",
+    "stem": "秦观《鹊桥仙》写七夕：“金风玉露一相逢，便胜却人间无数。”关于这首词和七夕，下列说法正确的是（ ）",
+    "poem": {
+      "title": "鹊桥仙",
+      "author": "秦观",
+      "dynasty": "北宋",
+      "text": "纤云弄巧，飞星传恨，银汉迢迢暗度。金风玉露一相逢，便胜却人间无数。柔情似水，佳期如梦，忍顾鹊桥归路。两情若是久长时，又岂在朝朝暮暮。"
+    },
+    "options": [
+      { "key": "A", "text": "《荆楚岁时记》把七夕记为祭月之夜" },
+      { "key": "B", "text": "七夕在农历八月十五" },
+      { "key": "C", "text": "词中的“银汉”指长江" },
+      { "key": "D", "text": "“金风”指秋风，古人以五行配四时，秋属金" }
+    ],
+    "answer": "D",
+    "explanation": "古人以四时配五行，秋属金，所以称秋风为“金风”；“银汉”即银河。七夕在农历七月初七，又称乞巧节、女儿节，与牛郎织女传说有关。《荆楚岁时记》：“七月七日，为牵牛织女聚会之夜”，妇女结彩缕、穿七孔针乞巧。",
+    "trap": "“金风”不是春风，也不是“金色的风”。“春祭日，秋祭月”说的是秋分（中秋节由“祭月节”而来），七夕是牛郎织女相会、乞巧的节日。",
+    "examPoint": "文化/传统节日/七夕",
+    "difficulty": 2,
+    "sources": [
+      {
+        "kind": "primary",
+        "title": "秦观《鹊桥仙（七夕）》（维基文库）",
+        "loc": "秦观《鹊桥仙》（七夕）；检索“鵲橋仙(七夕)”“纖雲弄巧”",
+        "url": "https://zh.wikisource.org/wiki/鵲橋仙_(秦觀)",
+        "note": "秦观《鹊桥仙》词文",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "水利部黄河水利委员会·黄河网《在古典诗词中相约七夕》（2023-08-22）",
+        "loc": "检索“又称女儿节”“七月七日”",
+        "url": "http://www.yrcc.gov.cn/hhwh/wxyc/202403/t20240323_428063.html",
+        "note": "黄河网：七夕在七月初七，又称女儿节、乞巧节；引《荆楚岁时记》；介绍秦观此词",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "中国气象局《二十四节气·白露》专题（2025）",
+        "loc": "检索“秋属金，金色白”",
+        "url": "https://www.cma.gov.cn/ztbd/2025zt/24jq/bailu/index.html",
+        "note": "中国气象局：秋属金，金色白",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "中国气象局《白露：露染秋光 风动微凉》（中国气象报社，2026-09-04）",
+        "loc": "检索“古人以四时配五行”",
+        "url": "https://www.cma.gov.cn/2011xzt/20160518/202609/t20260909_8031985.html",
+        "note": "中国气象局：古人以四时配五行，秋属金",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "中国气象局《二十四节气·秋分》专题（2025）",
+        "loc": "检索“古有“春祭日，秋”“如今的中秋节则是”",
+        "url": "https://www.cma.gov.cn/ztbd/2025zt/24jq/qiufen/index.html",
+        "note": "中国气象局：“春祭日，秋祭月”，中秋节由祭月节而来",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "encyclopedia",
+        "title": "可可诗词网《鹊桥仙》注释",
+        "loc": "检索“金风,秋风”“所以称秋风为金风”",
+        "url": "https://kekeshici.com/xueshenggushiwen/daxue/97153.html",
+        "note": "诗词注释：金风即秋风，银汉即银河",
+        "checked": "2026-12-10"
+      }
+    ],
+    "verified": true,
+    "verifyNote": "“金风即秋风”“银汉即银河”的字面注释取自诗词网站注释；官方页面只直接支撑“秋属金”。"
+  },
+  {
+    "id": "poe-024",
+    "module": "poetry",
+    "type": "choice",
+    "stem": "孟浩然《过故人庄》：“待到重阳日，还来就菊花。”关于诗中的这个节日，下列说法正确的是（ ）",
+    "poem": { "title": "过故人庄", "author": "孟浩然", "dynasty": "唐", "text": "故人具鸡黍，邀我至田家。绿树村边合，青山郭外斜。开筵面场圃，把酒话桑麻。待到重阳日，还来就菊花。" },
+    "options": [
+      { "key": "A", "text": "它在农历八月十五" },
+      { "key": "B", "text": "按现行《全国年节及纪念日放假办法》，这一天全体公民放假1天" },
+      { "key": "C", "text": "《中华人民共和国老年人权益保障法》规定这一天为老年节" },
+      { "key": "D", "text": "苏轼“但愿人长久，千里共婵娟”写的就是这个节日" }
+    ],
+    "answer": "C",
+    "explanation": "重阳在农历九月初九。2012年修订《老年人权益保障法》时写入“每年农历九月初九为老年节”，2018年修正文本为第十二条。按国务院令第795号修订的放假办法，全体公民放假的节日是元旦、春节、清明节、劳动节、端午节、中秋节、国庆节，没有重阳。“但愿人长久”出自苏轼中秋词。",
+    "trap": "重阳是法定的老年节，却不是全体公民放假的节日。“千里共婵娟”是苏轼丙辰中秋所作，不要和九月初九的重阳混淆。",
+    "examPoint": "文化/传统节日/重阳",
+    "difficulty": 2,
+    "sources": [
+      {
+        "w": "quantangshi",
+        "loc": "卷160 孟浩然《过故人庄》；检索“過故人莊”“待到重陽日”",
+        "url": "https://zh.wikisource.org/wiki/全唐詩/卷160",
+        "note": "孟浩然《过故人庄》诗文",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "中国政府网转中国人大网《中华人民共和国老年人权益保障法》（2018年第三次修正文本）",
+        "loc": "第十二条；检索“第十二条每年农历”“2012年12月”",
+        "url": "https://www.gov.cn/guoqing/2021-10/29/content_5647622.htm",
+        "note": "老年人权益保障法第十二条：农历九月初九为老年节；2012年修订",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "中国人大网转法制日报《每年农历九月初九为老年节》（2012-06-27）",
+        "loc": "检索“每年农历九月初九”",
+        "url": "http://www.npc.gov.cn/zgrdw/huiyi/cwh/1127/2012-06/27/content_1726853.htm",
+        "note": "2012年修订草案新增九月初九为老年节",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "中国政府网《国务院关于修改〈全国年节及纪念日放假办法〉的决定》（国令第795号，2024-11-12）",
+        "loc": "检索“国令第795号”“第二条全体公民放”",
+        "url": "https://www.gov.cn/zhengce/zhengceku/202411/content_6986381.htm",
+        "note": "放假办法第二条所列全体公民放假的节日中没有重阳",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "primary",
+        "title": "苏轼《水调歌头·明月几时有》（维基文库，据《白香词谱笺》）",
+        "loc": "苏轼《水调歌头》小序及正文；检索“丙辰中秋”“但願人長久”",
+        "url": "https://zh.wikisource.org/wiki/水調歌頭_(明月幾時有)",
+        "note": "苏轼《水调歌头》为丙辰中秋所作",
+        "checked": "2026-12-10"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "poe-025",
+    "module": "poetry",
+    "type": "locate",
+    "stem": "李白《早发白帝城》：“朝辞白帝彩云间，千里江陵一日还。”请在地图上标出诗人清晨辞别的白帝城。",
+    "poem": { "title": "早发白帝城", "author": "李白", "dynasty": "唐", "text": "朝辞白帝彩云间，千里江陵一日还。两岸猿声啼不住，轻舟已过万重山。" },
+    "answer": { "coord": [109.57, 31.04], "label": "白帝城", "modern": "重庆奉节", "radiusKm": 80 },
+    "explanation": "白帝城在今重庆奉节县瞿塘峡口的白帝山上，是长江三峡的西端起点。李白因入永王李璘幕府获罪，被判长流夜郎，行至白帝城时得到赦免的消息，随即乘舟东下江陵，写下这首诗。“千里江陵一日还”“轻舟已过万重山”写的就是顺江东下的迅疾。",
+    "trap": "白帝城是出发地，江陵是目的地（“千里江陵一日还”）；诗人是顺长江自西向东穿过“万重山”到江陵，不要把两地对调，也不要把白帝城点到三峡以东。",
+    "examPoint": "文化/诗词地名/长江三峡",
+    "difficulty": 1,
+    "map": {
+      "year": 759,
+      "highlight": [
+        { "kind": "label", "ref": "长江", "when": "before" },
+        { "kind": "gazetteer", "ref": "江陵", "when": "before", "label": "江陵（诗人此行的目的地）" },
+        { "kind": "gazetteer", "ref": "白帝城", "role": "answer" }
+      ]
+    },
+    "sources": [
+      {
+        "w": "quantangshi",
+        "loc": "卷181 李白《早发白帝城》；检索“早發白帝城”“朝辭白帝彩雲間”",
+        "url": "https://zh.wikisource.org/wiki/全唐詩/卷181",
+        "note": "李白《早发白帝城》诗文及“啼不住”异文",
+        "checked": "2026-12-10"
+      },
+      {
+        "w": "xintangshu",
+        "loc": "卷202 列传第一百二十七 文艺中 李白；检索“永王璘辟為府僚佐”“有詔長流夜郎”",
+        "url": "https://zh.wikisource.org/wiki/新唐書/卷202",
+        "note": "李白入永王幕府获罪，被判长流夜郎，后遇赦",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "重庆市档案馆《寻踪觅迹·巴山渝水｜白帝城：雄踞长江咽喉的千年传奇》（2026-04-10）",
+        "loc": "检索“作为长江三峡的西”“759年”",
+        "url": "https://jda.cq.gov.cn/web/article/1491470974442360832/web/content_1491470974442360832.html",
+        "note": "重庆市档案馆：白帝城为三峡西端起点；759年李白流放途中至此遇赦",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "重庆市文化和旅游发展委员会《白帝城》（2024-05-07）",
+        "loc": "检索“位于重庆市奉节县”",
+        "url": "http://whlyw.cq.gov.cn/zjwl/yzq/cqwlzy/zqwwzy/202405/t20240507_13182414.html",
+        "note": "重庆文旅委：白帝城在奉节县瞿塘峡口的白帝山上",
+        "checked": "2026-12-10"
+      }
+    ],
+    "verified": true,
+    "verifyNote": "map.year 759 依据重庆市档案馆文章；《新唐书》只记“有诏长流夜郎。会赦”，没有写遇赦的地点和年份。诗文“啼不住”依《全唐诗》注“一作‘住’”，底本作“啼不尽”。"
+  },
+  {
+    "id": "poe-026",
+    "module": "poetry",
+    "type": "choice",
+    "stem": "张继《枫桥夜泊》：“姑苏城外寒山寺，夜半钟声到客船。”诗中的寒山寺今在（ ）",
+    "poem": { "title": "枫桥夜泊", "author": "张继", "dynasty": "唐", "text": "月落乌啼霜满天，江枫渔火对愁眠。姑苏城外寒山寺，夜半钟声到客船。" },
+    "options": [
+      { "key": "A", "text": "浙江杭州" },
+      { "key": "B", "text": "江苏苏州" },
+      { "key": "C", "text": "江苏镇江" },
+      { "key": "D", "text": "浙江湖州" }
+    ],
+    "answer": "B",
+    "explanation": "“姑苏”即苏州：隋开皇九年平陈，改吴郡为苏州，因州西的姑苏山得名。寒山寺始建于南朝梁天监年间，今与江枫古桥、铁铃古关等同属苏州枫桥景区，寺内存有张继诗的石刻碑文。寒山寺以钟声闻名，每年12月31日夜仍举行敲钟108下的仪式。",
+    "trap": "姑苏指苏州，不是杭州。枫桥在苏州城外的古运河边（江南运河经浒墅关直达枫桥），寒山寺就在枫桥景区内。",
+    "examPoint": "文化/诗词地名/江南名胜",
+    "difficulty": 1,
+    "map": {
+      "year": 741,
+      "highlight": [
+        { "kind": "label", "ref": "长江", "when": "before" },
+        { "kind": "gazetteer", "ref": "寒山寺", "role": "answer" },
+        { "kind": "settlement", "ref": "tang:杭州", "role": "distractor", "label": "杭州（不是姑苏）" }
+      ]
+    },
+    "sources": [
+      {
+        "w": "quantangshi",
+        "loc": "卷242 张继《枫桥夜泊》；检索“楓橋夜泊”“姑蘇城外寒山寺”",
+        "url": "https://zh.wikisource.org/wiki/全唐詩/卷242",
+        "note": "张继《枫桥夜泊》诗文",
+        "checked": "2026-12-10"
+      },
+      {
+        "w": "yuanhezhi",
+        "loc": "卷25 江南道一 苏州；检索“改爲蘇州”“山在州西四十里”",
+        "url": "https://zh.wikisource.org/wiki/元和郡縣圖志/卷25",
+        "note": "隋开皇九年改吴郡为苏州，因州西的姑苏山得名",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "苏州市人民政府《枫桥夜泊》（运河十景专题，苏州市文化广电和旅游局，2021-10-29）",
+        "loc": "检索“寒山寺始建于南朝”“有张继诗的石刻碑”",
+        "url": "https://www.suzhou.gov.cn/szwgjyhsj/yhsjjbgk/202110/bfed4b0992444f74b1e21c4c67e7dcca.shtml",
+        "note": "苏州市文旅局：寒山寺属枫桥景区，始建于南朝梁天监年间，有张继诗碑，岁末敲钟108下；运河经浒墅关到枫桥",
+        "checked": "2026-12-10"
+      }
+    ],
+    "verified": true,
+    "verifyNote": "张继写这首诗的年份没有核实到，map.year 取唐代图层的默认年份741。"
+  },
+  {
+    "id": "poe-027",
+    "module": "poetry",
+    "type": "choice",
+    "stem": "辛弃疾《永遇乐·京口北固亭怀古》：“千古江山，英雄无觅，孙仲谋处。”词题中的京口，即今天的（ ）",
+    "poem": {
+      "title": "永遇乐·京口北固亭怀古",
+      "author": "辛弃疾",
+      "dynasty": "南宋",
+      "text": "千古江山，英雄无觅，孙仲谋处。舞榭歌台，风流总被，雨打风吹去。斜阳草树，寻常巷陌，人道寄奴曾住。想当年，金戈铁马，气吞万里如虎。元嘉草草，封狼居胥，赢得仓皇北顾。四十三年，望中犹记，烽火扬州路。可堪回首，佛狸祠下，一片神鸦社鼓。凭谁问：廉颇老矣，尚能饭否？"
+    },
+    "options": [
+      { "key": "A", "text": "江苏扬州" },
+      { "key": "B", "text": "江苏南京" },
+      { "key": "C", "text": "江苏常州" },
+      { "key": "D", "text": "江苏镇江" }
+    ],
+    "answer": "D",
+    "explanation": "镇江市京口区政府介绍，京口是镇江的古称之一，东吴孙权在这里筑铁瓮城、设京口镇。《元和郡县图志》也说孙权（字仲谋）曾把治所从吴迁到丹徒，号称“京城”，迁都建业后这里改为京口镇；北固山就在城北、下临长江。词中的“寄奴”是南朝宋武帝刘裕的小名，《宋书》说他家住京口。",
+    "trap": "京口是今镇江，不要和词中“烽火扬州路”的扬州混淆；扬州与镇江隔江相望，相距很近。它也不是孙权后来迁都的建业（今南京）。“孙仲谋”“寄奴”两位人物都与京口有关，是判断地点的线索。",
+    "examPoint": "文化/诗词地名/古今地名",
+    "difficulty": 2,
+    "map": {
+      "year": 1205,
+      "focus": { "center": [119.3, 32.2], "zoom": 4 },
+      "highlight": [
+        { "kind": "label", "ref": "长江", "when": "before" },
+        { "kind": "gazetteer", "ref": "京口", "role": "answer" },
+        { "kind": "settlement", "ref": "nansong:扬州", "role": "distractor" },
+        { "kind": "settlement", "ref": "nansong:建康", "role": "distractor" },
+        { "kind": "topic", "ref": "xinqiji-jingkou" }
+      ]
+    },
+    "sources": [
+      {
+        "kind": "primary",
+        "title": "辛弃疾《永遇乐·京口北固亭怀古》（维基文库）",
+        "loc": "检索“京口北固亭懷古”“千古江山”",
+        "url": "https://zh.wikisource.org/wiki/永遇樂_(辛棄疾)",
+        "note": "辛弃疾此词词文及题注年份",
+        "checked": "2026-12-10"
+      },
+      {
+        "w": "songshi",
+        "loc": "卷401 列传第一百六十 辛弃疾传；检索“寧宗召見”“尋差知鎮江府”",
+        "url": "https://zh.wikisource.org/wiki/宋史/卷401",
+        "note": "宁宗召见后，辛弃疾差知镇江府",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "镇江市京口区人民政府《京口概况》（2026-04-07）",
+        "loc": "检索“京口是镇江古称之”“东吴孙权筑铁瓮城”",
+        "url": "https://www.jingkou.gov.cn/jingkou/jkgk/201411/abba2b04934340e2b991462cb0b407e1.shtml",
+        "note": "京口是镇江古称之一；孙权筑铁瓮城、置京口镇",
+        "checked": "2026-12-10"
+      },
+      {
+        "w": "yuanhezhi",
+        "loc": "卷25 江南道一 润州；检索“孫權自吳理丹徒”“十六年遷都建業”",
+        "url": "https://zh.wikisource.org/wiki/元和郡縣圖志/卷25",
+        "note": "孙权自吴移治丹徒号京城，迁都建业后为京口镇；北固山在城北、下临长江",
+        "checked": "2026-12-10"
+      },
+      {
+        "w": "sgz",
+        "loc": "卷47 吴书二 吴主传；检索“孫權，字仲謀”",
+        "url": "https://zh.wikisource.org/wiki/三國志/卷47",
+        "note": "孙权字仲谋",
+        "checked": "2026-12-10"
+      },
+      {
+        "w": "songshu",
+        "loc": "卷1 本纪第一 武帝上；检索“小名寄奴”“居晉陵郡丹徒縣之”",
+        "url": "https://zh.wikisource.org/wiki/宋書/卷1",
+        "note": "刘裕小名寄奴，家居晋陵郡丹徒县京口里",
+        "checked": "2026-12-10"
+      }
+    ],
+    "verified": true,
+    "verifyNote": "map.year 1205 取维基文库题注所记写作年份，《宋史》只说辛弃疾此时差知镇江府；年份只用于选取地图图层，不计分。"
+  },
+  {
+    "id": "poe-028",
+    "module": "poetry",
+    "type": "choice",
+    "stem": "李白《望天门山》：“天门中断楚江开，碧水东流至此回。”诗中的天门山指的是（ ）",
+    "poem": { "title": "望天门山", "author": "李白", "dynasty": "唐", "text": "天门中断楚江开，碧水东流至此回。两岸青山相对出，孤帆一片日边来。" },
+    "options": [
+      { "key": "A", "text": "湖南张家界的天门山" },
+      { "key": "B", "text": "长江两岸隔江对峙的博望山与梁山" },
+      { "key": "C", "text": "庐山" },
+      { "key": "D", "text": "九华山" }
+    ],
+    "answer": "B",
+    "explanation": "天门山不是一座山，而是隔江对峙的两座山。《元和郡县图志》载，当涂县西三十五里有博望山，与和州隔江相对，江西岸为梁山，“两山相望如门，俗谓之天门山”。当涂今属安徽马鞍山。诗中“中断”“开”和“两岸青山相对出”，写的正是长江从两山之间穿过的地形。",
+    "trap": "这座天门山在安徽长江边，是夹江对峙的两座山；不要和湖南张家界永定区武陵山脉中的天门山混淆。",
+    "examPoint": "文化/诗词与自然地理/地形",
+    "difficulty": 2,
+    "map": {
+      "year": 741,
+      "highlight": [
+        { "kind": "label", "ref": "长江", "when": "before" },
+        { "kind": "gazetteer", "ref": "天门山", "role": "answer", "label": "天门山（博望山、梁山）" }
+      ]
+    },
+    "sources": [
+      {
+        "w": "quantangshi",
+        "loc": "卷180 李白《望天门山》；检索“望天門山”“天門中斷楚江開”",
+        "url": "https://zh.wikisource.org/wiki/全唐詩/卷180",
+        "note": "李白《望天门山》诗文",
+        "checked": "2026-12-10"
+      },
+      {
+        "w": "yuanhezhi",
+        "loc": "卷28 江南道四 宣州 当涂县；检索“在縣西三十五里”“江西岸曰梁山”",
+        "url": "https://zh.wikisource.org/wiki/元和郡縣圖志/卷28",
+        "note": "当涂县西的博望山与江西岸的梁山隔江相望如门，俗称天门山",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "encyclopedia",
+        "title": "维基百科「当涂县」",
+        "loc": "检索“安徽省下辖的一个”",
+        "url": "https://zh.wikipedia.org/wiki/当涂县",
+        "note": "当涂县今属马鞍山市（辅证）",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "encyclopedia",
+        "title": "维基百科「天门山 (张家界)」",
+        "loc": "检索“坐落在中国湖南省”“武陵山脉”",
+        "url": "https://zh.wikipedia.org/wiki/天门山_(张家界)",
+        "note": "张家界天门山属武陵山脉（辅证）",
+        "checked": "2026-12-10"
+      }
+    ],
+    "verified": true,
+    "verifyNote": "这首诗的写作年份没有核实到，map.year 取唐代图层的默认年份741。"
+  },
+  {
+    "id": "poe-029",
+    "module": "poetry",
+    "type": "choice",
+    "stem": "苏轼《念奴娇·赤壁怀古》：“故垒西边，人道是，三国周郎赤壁。”苏轼游览并写下这首词的“赤壁”，实际位于（ ）",
+    "poem": {
+      "title": "念奴娇·赤壁怀古",
+      "author": "苏轼",
+      "dynasty": "北宋",
+      "text": "大江东去，浪淘尽，千古风流人物。故垒西边，人道是，三国周郎赤壁。乱石穿空，惊涛拍岸，卷起千堆雪。江山如画，一时多少豪杰。遥想公瑾当年，小乔初嫁了，雄姿英发。羽扇纶巾，谈笑间，樯橹灰飞烟灭。故国神游，多情应笑我，早生华发。人生如梦，一尊还酹江月。"
+    },
+    "options": [
+      { "key": "A", "text": "今湖北赤壁市，就是赤壁之战的古战场" },
+      { "key": "B", "text": "今湖北黄冈，是黄州城外的“赤壁”" },
+      { "key": "C", "text": "今湖北武汉，黄鹤楼下的江边" },
+      { "key": "D", "text": "今湖南岳阳，洞庭湖入江处" }
+    ],
+    "answer": "B",
+    "explanation": "苏轼因乌台诗案以黄州团练副使安置，这首词作于贬居黄州期间。他在《东坡志林》里说：黄州守居数百步外有赤壁，“或言即周瑜破曹公处，不知果是否”。词中“人道是”三字也表明这只是传闻。黄州即今湖北黄冈；赤壁之战的战场，今主流意见认为在今湖北赤壁市。",
+    "trap": "“人道是”意为“人们说是”，苏轼本人也说“不知果是否”。他所游的黄州赤壁与赤壁之战的战场是两处地方，不要因为词中写到周瑜就选今赤壁市。",
+    "examPoint": "文化/诗词地名/同名异地",
+    "difficulty": 2,
+    "map": {
+      "year": 1082,
+      "focus": { "center": [114.4, 30.2], "zoom": 5 },
+      "highlight": [
+        { "kind": "gazetteer", "ref": "赤鼻矶", "role": "answer", "label": "黄州赤壁（苏轼所游）" },
+        { "kind": "gazetteer", "ref": "赤壁", "role": "distractor", "label": "赤壁之战战场（今赤壁市）" },
+        { "kind": "journey", "ref": "sushi", "stops": [7], "role": "context", "label": "黄州：苏轼贬居（1080年）" },
+        { "kind": "topic", "ref": "sushi-exile" },
+        { "kind": "topic", "ref": "battle-chibi" }
+      ]
+    },
+    "sources": [
+      {
+        "kind": "primary",
+        "title": "苏轼《念奴娇·赤壁怀古》（维基文库）",
+        "loc": "苏轼《念奴娇》（赤壁怀古）；检索“故壘西邊”“1082年”",
+        "url": "https://zh.wikisource.org/wiki/念奴嬌_(蘇軾)",
+        "note": "苏轼《念奴娇·赤壁怀古》词文、异文及题注年份",
+        "checked": "2026-12-10"
+      },
+      {
+        "w": "songshi",
+        "loc": "卷338 列传第九十七 苏轼传；检索“以黃州團練副使安”",
+        "url": "https://zh.wikisource.org/wiki/宋史/卷338",
+        "note": "苏轼以黄州团练副使安置",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "primary",
+        "title": "苏轼《东坡志林》卷四“赤壁洞穴”（维基文库）",
+        "loc": "卷四 赤壁洞穴；检索“黃州守居之數百步”",
+        "url": "https://zh.wikisource.org/wiki/東坡志林/卷四",
+        "note": "东坡志林：黄州有赤壁，或说是周瑜破曹处，苏轼自言不知真假",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "encyclopedia",
+        "title": "维基百科「苏轼」",
+        "loc": "检索“苏轼因乌台诗案入”“苏轼先后两次游览”",
+        "url": "https://zh.wikipedia.org/wiki/苏轼",
+        "note": "乌台诗案后贬黄州；1082年游黄州赤壁；1084年离开黄州（辅证）",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "encyclopedia",
+        "title": "维基百科「赤壁之战」",
+        "loc": "检索“今主流意见是赤壁”",
+        "url": "https://zh.wikipedia.org/wiki/赤壁之战",
+        "note": "今多认为赤壁之战在今赤壁市（辅证）",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "encyclopedia",
+        "title": "维基百科「黄州区」",
+        "loc": "检索“黄州区是中国湖北”",
+        "url": "https://zh.wikipedia.org/wiki/黄州区",
+        "note": "黄州区为黄冈市政府驻地（辅证）",
+        "checked": "2026-12-10"
+      }
+    ],
+    "verified": true,
+    "verifyNote": "“作于贬居黄州期间”是把维基文库题注的1082年与苏轼在黄州的时间（元丰二年贬，元丰七年离开）对照得出的。赤壁之战的确切地点历来有争议，这里只采“今主流意见”，答案不依赖它。词文“乱石穿空”“人生如梦”取维基文库所列异文（汇编本作“崩云”“人间”）。"
+  },
+  {
+    "id": "poe-030",
+    "module": "poetry",
+    "type": "choice",
+    "stem": "范仲淹《岳阳楼记》：“庆历四年春，滕子京谪守巴陵郡……属予作文以记之。”范仲淹写这篇记时，身在（ ）",
+    "options": [
+      { "key": "A", "text": "巴陵郡，登上岳阳楼即景而作" },
+      { "key": "B", "text": "苏州，他的家乡" },
+      { "key": "C", "text": "邓州，应滕子京之托而作" },
+      { "key": "D", "text": "杭州，他后来任职的地方" }
+    ],
+    "answer": "C",
+    "explanation": "文末署“时六年九月十五日”，即庆历六年。据《宋史·范仲淹传》，他罢政后知邠州，又以疾请知邓州；朝廷要调他去荆南，邓州百姓挽留，他也愿意留任，之后才徙杭州。庆历五年他到邓州任知州，《岳阳楼记》就是在邓州花洲书院应滕子京之托写成的，他一生并未到过岳阳。",
+    "trap": "文章写洞庭湖景色极细，容易误以为是登楼即景之作；但“属予作文以记之”说明是受滕子京之托撰写。“谪守巴陵郡”的是滕子京，范仲淹当时在邓州任上。",
+    "examPoint": "文化/诗文与地理/写作地",
+    "difficulty": 3,
+    "map": {
+      "year": 1046,
+      "highlight": [
+        { "kind": "gazetteer", "ref": "邓州", "role": "answer", "label": "邓州（范仲淹时任知州）" },
+        { "kind": "gazetteer", "ref": "岳阳楼", "role": "distractor" },
+        { "kind": "lake", "ref": "Dongting Hu", "role": "context" }
+      ]
+    },
+    "sources": [
+      {
+        "w": "fanzhongyanji",
+        "loc": "卷07 岳阳楼记；检索“慶曆四年春”“屬予作文以記之”",
+        "url": "https://zh.wikisource.org/wiki/范文正公集/卷07",
+        "note": "范仲淹《岳阳楼记》：受滕子京之托作记，落款庆历六年九月十五日",
+        "checked": "2026-12-10"
+      },
+      {
+        "w": "songshi",
+        "loc": "卷314 列传第七十三 范仲淹传；检索“以疾請鄧州”“鄧人遮使者請留”",
+        "url": "https://zh.wikisource.org/wiki/宋史/卷314",
+        "note": "范仲淹知邠州后请知邓州，邓人挽留，后徙杭州；籍贯苏州吴县",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "河南省文化和旅游厅《央媒观豫丨河南花洲书院：千年庭院 弦歌不绝》（新华社，2024-01-17）",
+        "loc": "检索“范仲淹应好友滕子”“范仲淹一生从未到”",
+        "url": "https://hct.henan.gov.cn/2024/01-17/2887102.html",
+        "note": "河南文旅厅转新华社：范仲淹庆历五年知邓州，《岳阳楼记》写成于邓州花洲书院，他未到过岳阳",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "media",
+        "title": "人民日报海外版《邓州花洲书院：〈岳阳楼记〉在这里写成》（2014-12-27）",
+        "loc": "检索“其诞生地河南省邓”“2014年12月”",
+        "url": "http://paper.people.com.cn/rmrbhwb/html/2014-12/27/content_1514996.htm",
+        "note": "人民日报海外版：《岳阳楼记》诞生地是邓州花洲书院",
+        "checked": "2026-12-10"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "poe-031",
+    "module": "poetry",
+    "type": "choice",
+    "stem": "王勃《滕王阁序》：“家君作宰，路出名区；童子何知，躬逢胜饯。”王勃途经洪州写下这篇序时，正在（ ）",
+    "options": [
+      { "key": "A", "text": "赴任洪州都督的途中" },
+      { "key": "B", "text": "被贬岭南、前往贬所的途中" },
+      { "key": "C", "text": "前往交趾探望任县令的父亲的途中" },
+      { "key": "D", "text": "进京参加科举考试的途中" }
+    ],
+    "answer": "C",
+    "explanation": "据《旧唐书·王勃传》，王勃因擅杀官奴获罪除名，父亲王福畤受牵连左迁交趾令；上元二年王勃“往交趾省父”，渡南海时落水而亡。序中“家君作宰，路出名区”，就是说父亲在远方做县令，自己探亲路过洪州这一名区。宴会的主人是洪州都督阎公。",
+    "trap": "“都督阎公”是宴会主人，不是王勃。《唐摭言》说王勃作序“时年十四”，而按《旧唐书》，他上元二年往交趾、渡海溺亡时已二十八岁，两说不合，作序的年份和年龄历来说法不一。",
+    "examPoint": "文化/诗文与地理/滕王阁",
+    "difficulty": 2,
+    "map": { "year": 675, "highlight": [{ "kind": "gazetteer", "ref": "滕王阁", "role": "context", "label": "洪州滕王阁" }] },
+    "sources": [
+      {
+        "w": "quantangwen",
+        "loc": "卷181 王勃《秋日登洪府滕王阁饯别序》；检索“家君作宰”“都督閻公之雅望”",
+        "url": "https://zh.wikisource.org/wiki/全唐文/卷0181",
+        "note": "王勃序文：“家君作宰，路出名区”，宴会主人为都督阎公",
+        "checked": "2026-12-10"
+      },
+      {
+        "w": "jiutangshu",
+        "loc": "卷190上 列传第一百四十上 文苑上 王勃；检索“坐勃左遷交趾令”“上元二年”",
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷190上",
+        "note": "王勃之父受牵连贬交趾令；上元二年王勃往交趾省父，渡海溺亡，年二十八",
+        "checked": "2026-12-10"
+      },
+      {
+        "w": "tangzhiyan",
+        "loc": "卷五；检索“滕王閣序”“都督閻公不之信”",
+        "url": "https://zh.wikisource.org/wiki/唐摭言/卷五",
+        "note": "《唐摭言》称王勃作序时十四岁，阎公起初不信",
+        "checked": "2026-12-10"
+      }
+    ],
+    "verified": true,
+    "verifyNote": "map.year 675 是上元二年，即《旧唐书》所记王勃往交趾省父的年份；《唐摭言》“时年十四”与之矛盾，作序年份并无定论。"
+  },
+  {
+    "id": "poe-032",
+    "module": "poetry",
+    "type": "choice",
+    "stem": "王维《使至塞上》：“萧关逢候骑，都护在燕然。”诗中的“燕然”用了哪段史事的典故？（ ）",
+    "poem": { "title": "使至塞上", "author": "王维", "dynasty": "唐", "text": "单车欲问边，属国过居延。征蓬出汉塞，归雁入胡天。大漠孤烟直，长河落日圆。萧关逢候骑，都护在燕然。" },
+    "options": [
+      { "key": "A", "text": "西汉霍去病追击匈奴，“封狼居胥山”" },
+      { "key": "B", "text": "西汉苏武被匈奴扣留，在北海牧羊" },
+      { "key": "C", "text": "东汉窦宪大破北匈奴，登燕然山刻石记功" },
+      { "key": "D", "text": "西汉张骞出使西域，“凿空”通西域" }
+    ],
+    "answer": "C",
+    "explanation": "《后汉书·窦宪传》载，永元元年窦宪等在稽落山大破北单于，随后“登燕然山，去塞三千余里，刻石勒功”，由班固作铭。王维用这个典故，说边塞主帅正在前线。燕然山即今蒙古国中部的杭爱山。",
+    "trap": "“封狼居胥”是霍去病的事，“燕然勒石”是东汉窦宪的事，两者都是汉军北击匈奴、登山纪功的典故，注意分清人物和朝代。苏武牧羊的地方是“北海”，与燕然无关。",
+    "examPoint": "文化/诗词典故/边塞",
+    "difficulty": 3,
+    "map": {
+      "year": 89,
+      "highlight": [
+        { "kind": "gazetteer", "ref": "燕然山", "role": "answer", "label": "燕然山（今杭爱山）" },
+        { "kind": "gazetteer", "ref": "狼居胥山", "role": "distractor", "label": "狼居胥山（霍去病）" },
+        { "kind": "gazetteer", "ref": "居延海", "role": "context", "label": "居延（“属国过居延”）" }
+      ]
+    },
+    "sources": [
+      {
+        "w": "quantangshi",
+        "loc": "卷126 王维《使至塞上》；检索“使至塞上”“蕭關逢候騎”",
+        "url": "https://zh.wikisource.org/wiki/全唐詩/卷126",
+        "note": "王维《使至塞上》诗文",
+        "checked": "2026-12-10"
+      },
+      {
+        "w": "houhanshu",
+        "loc": "卷23 窦融列传 附窦宪；检索“與北單于戰於稽落”“遂登燕然山”",
+        "url": "https://zh.wikisource.org/wiki/後漢書/卷23",
+        "note": "窦宪永元元年大破北单于，登燕然山刻石记功，班固作铭",
+        "checked": "2026-12-10"
+      },
+      {
+        "w": "hanshu",
+        "loc": "卷55 卫青霍去病传；检索“封狼居胥山”",
+        "url": "https://zh.wikisource.org/wiki/漢書/卷055",
+        "note": "霍去病封狼居胥山",
+        "checked": "2026-12-10"
+      },
+      {
+        "w": "hanshu",
+        "loc": "卷54 李广苏建传 附苏武；检索“乃徙武北海上無人”",
+        "url": "https://zh.wikisource.org/wiki/漢書/卷054",
+        "note": "苏武被匈奴迁到北海牧羊",
+        "checked": "2026-12-10"
+      },
+      {
+        "w": "shiji",
+        "loc": "卷123 大宛列传；检索“張騫鑿空”",
+        "url": "https://zh.wikisource.org/wiki/史記/卷123",
+        "note": "史记称张骞“凿空”",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "encyclopedia",
+        "title": "维基百科「杭爱山」（“燕然山”重定向）",
+        "loc": "检索“杭爱山在古代被称”“位于蒙古国中部的”",
+        "url": "https://zh.wikipedia.org/wiki/燕然山",
+        "note": "燕然山即今蒙古国中部的杭爱山（辅证）",
+        "checked": "2026-12-10"
+      }
+    ],
+    "verified": true,
+    "verifyNote": "map.year 89 是窦宪燕然勒石的永元元年，不是王维写诗的年份（写诗年份没有核实到）。"
+  },
+  {
+    "id": "poe-033",
+    "module": "poetry",
+    "type": "choice",
+    "stem": "岑参《白雪歌送武判官归京》有“轮台东门送君去”之句。据《新唐书·地理志》，唐代的轮台县隶属于（ ）",
+    "poem": {
+      "title": "白雪歌送武判官归京（节选）",
+      "author": "岑参",
+      "dynasty": "唐",
+      "text": "北风卷地白草折，胡天八月即飞雪。忽如一夜春风来，千树万树梨花开。……轮台东门送君去，去时雪满天山路。山回路转不见君，雪上空留马行处。"
+    },
+    "options": [
+      { "key": "A", "text": "安西大都护府" },
+      { "key": "B", "text": "单于大都护府" },
+      { "key": "C", "text": "北庭大都护府" },
+      { "key": "D", "text": "安北大都护府" }
+    ],
+    "answer": "C",
+    "explanation": "《新唐书·地理志》把轮台列为北庭大都护府所辖的四个县之一（金满、轮台、后庭、西海）；北庭大都护府原为庭州，长安二年（702）改设北庭都护府。题目只问《新唐书》所载唐轮台县的行政隶属。",
+    "trap": "今天新疆巴音郭楞州的轮台县，西汉时是轮台国所在，与《新唐书》所列北庭辖下的轮台县不是一回事，不要凭今天的县名误选安西。安西都护府后来移治龟兹。",
+    "examPoint": "文化/诗词地名/边塞与西域",
+    "difficulty": 3,
+    "map": {
+      "year": 702,
+      "highlight": [
+        { "kind": "milestone", "ref": "tang:702", "role": "answer", "label": "北庭都护府（庭州）" },
+        { "kind": "gazetteer", "ref": "龟兹", "role": "distractor", "label": "龟兹（安西都护府后期治所）" },
+        { "kind": "label", "ref": "天山", "role": "context" }
+      ]
+    },
+    "sources": [
+      {
+        "w": "quantangshi",
+        "loc": "卷199 岑参《白雪歌送武判官归京》；检索“白雪歌送武判官歸”“胡天八月即飛雪”",
+        "url": "https://zh.wikisource.org/wiki/全唐詩/卷199",
+        "note": "岑参《白雪歌送武判官归京》诗文",
+        "checked": "2026-12-10"
+      },
+      {
+        "w": "xintangshu",
+        "loc": "卷40 志第三十 地理四 北庭大都护府、安西大都护府；检索“北庭大都護府”“長安二年為北庭都”",
+        "url": "https://zh.wikisource.org/wiki/新唐書/卷040",
+        "note": "北庭大都护府本为庭州，长安二年设，辖金满、轮台、后庭、西海四县；安西都护府徙治龟兹",
+        "checked": "2026-12-10"
+      },
+      {
+        "w": "xintangshu",
+        "loc": "卷37 志第二十七 地理一 单于、安北大都护府；检索“單于大都護府”“安北大都護府”",
+        "url": "https://zh.wikisource.org/wiki/新唐書/卷037",
+        "note": "单于、安北都护府另有条目，不辖轮台",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "encyclopedia",
+        "title": "维基百科「轮台县」",
+        "loc": "检索“此地为轮台国”“巴音郭楞蒙古自治”",
+        "url": "https://zh.wikipedia.org/wiki/轮台县",
+        "note": "今轮台县属巴音郭楞州，西汉时为轮台国（辅证）",
+        "checked": "2026-12-10"
+      }
+    ],
+    "verified": true,
+    "verifyNote": "诗中的“轮台”是否就是《新唐书》所载县治、唐轮台县故址在哪里，都没有核实到可靠出处，所以题目只考《新唐书》所载的行政隶属，地图不标轮台县点位。"
+  },
+  {
+    "id": "poe-034",
+    "module": "poetry",
+    "type": "choice",
+    "stem": "下列诗句中的古地名与今地对应错误的是（ ）",
+    "options": [
+      { "key": "A", "text": "杜甫《蜀相》“锦官城外柏森森”——锦官城：今重庆" },
+      { "key": "B", "text": "李白《峨眉山月歌》“思君不见下渝州”——渝州：今重庆" },
+      { "key": "C", "text": "王维《渭城曲》“渭城朝雨浥轻尘”——渭城：今陕西咸阳" },
+      { "key": "D", "text": "刘禹锡《乌衣巷》“乌衣巷口夕阳斜”——乌衣巷：今江苏南京" }
+    ],
+    "answer": "A",
+    "explanation": "锦官城指成都：《华阳国志》说成都“道西城，故锦官也”，织锦在江中濯洗格外鲜明，所以称锦里。渝州是隋唐州名，治巴县，即今重庆，重庆简称“渝”即由此而来。《元和郡县图志》载汉以秦都咸阳之地为渭城县。乌衣巷在今南京秦淮河南岸，刘禹锡这首诗属《金陵五题》。",
+    "trap": "锦官城和渝州都在巴蜀，最容易混：锦官城（锦城、锦里）是成都，渝州才是重庆，记住重庆简称“渝”就不会错。",
+    "examPoint": "文化/诗词地名/古今对照",
+    "difficulty": 2,
+    "map": {
+      "highlight": [
+        { "kind": "settlement", "ref": "prc:成都", "role": "answer", "label": "锦官城（成都）" },
+        { "kind": "settlement", "ref": "prc:重庆", "role": "context", "label": "渝州（重庆）" },
+        { "kind": "settlement", "ref": "prc:咸阳", "role": "context", "label": "渭城（咸阳）" },
+        { "kind": "gazetteer", "ref": "乌衣巷", "role": "context" }
+      ]
+    },
+    "sources": [
+      {
+        "w": "quantangshi",
+        "loc": "卷226 杜甫《蜀相》；检索“丞相祠堂何處尋”",
+        "url": "https://zh.wikisource.org/wiki/全唐詩/卷226",
+        "note": "杜甫《蜀相》诗文",
+        "checked": "2026-12-10"
+      },
+      {
+        "w": "quantangshi",
+        "loc": "卷167 李白《峨眉山月歌》；检索“峨眉山月歌”“夜發清溪向三峽”",
+        "url": "https://zh.wikisource.org/wiki/全唐詩/卷167",
+        "note": "李白《峨眉山月歌》诗文",
+        "checked": "2026-12-10"
+      },
+      {
+        "w": "quantangshi",
+        "loc": "卷128 王维《渭城曲》；检索“渭城朝雨浥輕塵”",
+        "url": "https://zh.wikisource.org/wiki/全唐詩/卷128",
+        "note": "王维《渭城曲》诗文",
+        "checked": "2026-12-10"
+      },
+      {
+        "w": "quantangshi",
+        "loc": "卷365 刘禹锡《金陵五题》；检索“金陵五題”“朱雀橋邊野草花”",
+        "url": "https://zh.wikisource.org/wiki/全唐詩/卷365",
+        "note": "刘禹锡《乌衣巷》诗文",
+        "checked": "2026-12-10"
+      },
+      {
+        "w": "huayangguozhi",
+        "loc": "卷三 蜀志 成都县；检索“大江經成都縣南七”“其道西城”",
+        "url": "https://zh.wikisource.org/wiki/華陽國志/卷三",
+        "note": "成都城西为旧时锦官所在，故称锦里",
+        "checked": "2026-12-10"
+      },
+      {
+        "w": "yuanhezhi",
+        "loc": "卷1 关内道一 京兆府 咸阳县；检索“以為渭城縣”“按秦咸陽在今縣東”",
+        "url": "https://zh.wikisource.org/wiki/元和郡縣圖志/卷01",
+        "note": "汉代以秦都咸阳之地为渭城县",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "encyclopedia",
+        "title": "维基百科「渝州」",
+        "loc": "检索“治所在巴县”“今天重庆市的简称”",
+        "url": "https://zh.wikipedia.org/wiki/渝州",
+        "note": "渝州治巴县（今重庆），重庆简称渝由此而来（辅证）",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "encyclopedia",
+        "title": "维基百科「乌衣巷」",
+        "loc": "检索“乌衣巷在南京秦淮”",
+        "url": "https://zh.wikipedia.org/wiki/乌衣巷",
+        "note": "乌衣巷在南京秦淮河南岸（辅证）",
+        "checked": "2026-12-10"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "poe-035",
+    "module": "poetry",
+    "type": "choice",
+    "stem": "刘禹锡《竹枝词》：“东边日出西边雨，道是无晴却有晴。”诗中这种天气现象，主要成因是（ ）",
+    "poem": { "title": "竹枝词二首（其一）", "author": "刘禹锡", "dynasty": "唐", "text": "杨柳青青江水平，闻郎江上唱歌声。东边日出西边雨，道是无晴却有晴。" },
+    "options": [
+      { "key": "A", "text": "冷锋过境，形成大范围持续性降水" },
+      { "key": "B", "text": "局地短时强对流，雷雨云水平范围小，只形成狭小的雨区" },
+      { "key": "C", "text": "台风登陆，带来狂风暴雨" },
+      { "key": "D", "text": "准静止锋长期徘徊，形成连绵阴雨" }
+    ],
+    "answer": "B",
+    "explanation": "中国气象局的科普文章解释，“东边日出西边雨”主要由局地短时强对流天气造成，夏、秋季多发；这时降水的云多为雷雨云，垂直发展旺盛而水平范围较小，只能形成狭小的雨区，所以一处下雨、一处见日。据奉节县政府介绍，刘禹锡长庆年间任夔州刺史，在巴渝民歌基础上写下《竹枝词二首》，这是其一。",
+    "trap": "关键在“局地”二字：这类雷雨影响范围小、持续时间短（约半小时至几小时，短的仅几分钟），所以同一时刻相邻两地一晴一雨。不要当成大范围、长时间的连续降水。",
+    "examPoint": "文化/诗词与自然地理/天气现象",
+    "difficulty": 1,
+    "map": { "year": 822, "highlight": [{ "kind": "event", "ref": "tang:822b", "role": "context" }] },
+    "sources": [
+      {
+        "w": "quantangshi",
+        "loc": "卷365 刘禹锡《竹枝词二首》；检索“竹枝詞二首”“東邊日出西邊雨”",
+        "url": "https://zh.wikisource.org/wiki/全唐詩/卷365",
+        "note": "刘禹锡《竹枝词二首》诗文",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "中国气象局《太原“东边日出西边雨”》（中国气象报社，2011-08-17）",
+        "loc": "检索“这种现象主要是由”“局地强对流天气在”",
+        "url": "https://www.cma.gov.cn/kppd/kppdqxsj/kppdqxgc/201211/t20121128_193030.html",
+        "note": "中国气象局：东边日出西边雨多由局地短时强对流造成，夏秋多发，雷雨云水平范围小、雨区狭小、持续时间短",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "奉节县人民政府《走进奉节》",
+        "loc": "检索“刘禹锡自长庆元年”“在巴渝民歌的基础”",
+        "url": "https://www.cqfj.gov.cn/index/zjfj/",
+        "note": "奉节县政府：刘禹锡821至824年任夔州刺史，依巴渝民歌作《竹枝词》",
+        "checked": "2026-12-10"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "poe-036",
+    "module": "poetry",
+    "type": "match",
+    "stem": "将下列诗句与它所写的名楼一一对应。",
+    "options": {
+      "left": [
+        { "key": "L1", "text": "“白日依山尽，黄河入海流。”" },
+        { "key": "L2", "text": "“晴川历历汉阳树，芳草萋萋鹦鹉洲。”" },
+        { "key": "L3", "text": "“吴楚东南坼，乾坤日夜浮。”" },
+        { "key": "L4", "text": "“画栋朝飞南浦云，珠帘暮卷西山雨。”" }
+      ],
+      "right": [
+        { "key": "R1", "text": "岳阳楼" },
+        { "key": "R2", "text": "滕王阁" },
+        { "key": "R3", "text": "鹳雀楼" },
+        { "key": "R4", "text": "黄鹤楼" }
+      ]
+    },
+    "answer": { "L1": "R3", "L2": "R4", "L3": "R1", "L4": "R2" },
+    "explanation": "四句在《全唐诗》中分别出自《登鹳雀楼》（卷253，署王之涣）、崔颢《黄鹤楼》、杜甫《登岳阳楼》、王勃《滕王阁》。杜诗首联就是“昔闻洞庭水，今上岳阳楼”。四座楼的今址依次在山西永济、湖北武汉、湖南岳阳、江西南昌。",
+    "trap": "“汉阳树”“鹦鹉洲”出自《黄鹤楼》，不要因“汉阳”二字另找地方；“吴楚东南坼”写洞庭湖，配岳阳楼。题目按诗题配楼，不考作者归属：《全唐诗》卷253在《登鹳雀楼》下另注一说作朱斌。",
+    "examPoint": "文化/诗词地名/名楼名篇",
+    "difficulty": 1,
+    "map": {
+      "highlight": [
+        { "kind": "gazetteer", "ref": "鹳雀楼", "role": "answer" },
+        { "kind": "gazetteer", "ref": "黄鹤楼", "role": "answer" },
+        { "kind": "gazetteer", "ref": "岳阳楼", "role": "answer" },
+        { "kind": "gazetteer", "ref": "滕王阁", "role": "answer" }
+      ]
+    },
+    "sources": [
+      {
+        "w": "quantangshi",
+        "loc": "卷253 王之涣《登鹳雀楼》；检索“登鸛雀樓”“白日依山盡”",
+        "url": "https://zh.wikisource.org/wiki/全唐詩/卷253",
+        "note": "《登鹳雀楼》诗文（卷253署王之涣，另注一说）",
+        "checked": "2026-12-10"
+      },
+      {
+        "w": "quantangshi",
+        "loc": "卷130 崔颢《黄鹤楼》；检索“晴川歷歷漢陽樹”",
+        "url": "https://zh.wikisource.org/wiki/全唐詩/卷130",
+        "note": "崔颢《黄鹤楼》诗文",
+        "checked": "2026-12-10"
+      },
+      {
+        "w": "quantangshi",
+        "loc": "卷233 杜甫《登岳阳楼》；检索“登岳陽樓”“昔聞洞庭水”",
+        "url": "https://zh.wikisource.org/wiki/全唐詩/卷233",
+        "note": "杜甫《登岳阳楼》诗文",
+        "checked": "2026-12-10"
+      },
+      {
+        "w": "quantangshi",
+        "loc": "卷55 王勃《滕王阁》；检索“畫棟朝飛南浦雲”",
+        "url": "https://zh.wikisource.org/wiki/全唐詩/卷055",
+        "note": "王勃《滕王阁》诗文",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "encyclopedia",
+        "title": "维基百科「中国四大名楼」",
+        "loc": "检索“位于湖北武汉的黄”“位于湖南岳阳的岳”",
+        "url": "https://zh.wikipedia.org/wiki/中国四大名楼",
+        "note": "四座名楼的今址（辅证）",
+        "checked": "2026-12-10"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "poe-037",
+    "module": "poetry",
+    "type": "match",
+    "stem": "下列名句都和一次贬谪有关。将名句与相关的贬谪之地一一对应。",
+    "options": {
+      "left": [
+        { "key": "L1", "text": "“同是天涯沦落人，相逢何必曾相识。”（白居易《琵琶行》）" },
+        { "key": "L2", "text": "“醉翁之意不在酒，在乎山水之间也。”（欧阳修《醉翁亭记》）" },
+        { "key": "L3", "text": "“孰知赋敛之毒，有甚是蛇者乎！”（柳宗元《捕蛇者说》）" },
+        { "key": "L4", "text": "“我寄愁心与明月，随君直到夜郎西。”（李白寄王昌龄）" }
+      ],
+      "right": [
+        { "key": "R1", "text": "永州" },
+        { "key": "R2", "text": "龙标" },
+        { "key": "R3", "text": "江州" },
+        { "key": "R4", "text": "滁州" }
+      ]
+    },
+    "answer": { "L1": "R3", "L2": "R4", "L3": "R1", "L4": "R2" },
+    "explanation": "白居易《琵琶引》序说“元和十年，予左迁九江郡司马”，即贬江州司马；欧阳修左迁知滁州，自号“醉翁”，《醉翁亭记》开篇“环滁皆山也”；柳宗元贬永州司马，《捕蛇者说》写“永州之野产异蛇”；李白诗题为《闻王昌龄左迁龙标遥有此寄》，龙标是王昌龄的贬所。",
+    "trap": "李白诗里出现了“夜郎”，但贬到龙标的是王昌龄（诗题“闻王昌龄左迁龙标”），不要配成李白自己的经历。白居易序中的“九江郡司马”就是史书里的“江州司马”。",
+    "examPoint": "文化/诗词地名/贬谪之地",
+    "difficulty": 2,
+    "map": {
+      "highlight": [
+        { "kind": "gazetteer", "ref": "琵琶亭", "role": "answer", "label": "江州（琵琶亭）" },
+        { "kind": "gazetteer", "ref": "醉翁亭", "role": "answer", "label": "滁州（醉翁亭）" },
+        { "kind": "gazetteer", "ref": "永州", "role": "answer" },
+        { "kind": "gazetteer", "ref": "龙标", "role": "answer" }
+      ]
+    },
+    "sources": [
+      {
+        "w": "quantangshi",
+        "loc": "卷435 白居易《琵琶引》并序；检索“元和十年”“同是天涯淪落人”",
+        "url": "https://zh.wikisource.org/wiki/全唐詩/卷435",
+        "note": "白居易《琵琶引》序：元和十年左迁九江郡司马",
+        "checked": "2026-12-10"
+      },
+      {
+        "w": "jiutangshu",
+        "loc": "卷166 列传第一百一十六 元稹；检索“俄而白居易亦貶江”",
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷166",
+        "note": "元稹传：白居易也被贬为江州司马",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "primary",
+        "title": "欧阳修《醉翁亭记》（维基文库）",
+        "loc": "检索“環滁皆山也”“醉翁之意不在酒”",
+        "url": "https://zh.wikisource.org/wiki/醉翁亭記",
+        "note": "欧阳修《醉翁亭记》全文",
+        "checked": "2026-12-10"
+      },
+      {
+        "w": "songshi",
+        "loc": "卷319 列传第七十八 欧阳修传；检索“左遷知制誥”“脩始在滁州”",
+        "url": "https://zh.wikisource.org/wiki/宋史/卷319",
+        "note": "欧阳修左迁知滁州，在滁州自号醉翁",
+        "checked": "2026-12-10"
+      },
+      {
+        "w": "quantangwen",
+        "loc": "卷584 柳宗元《捕蛇者说》；检索“捕蛇者說永州之野”“孰知賦斂之毒”",
+        "url": "https://zh.wikisource.org/wiki/全唐文/卷0584",
+        "note": "柳宗元《捕蛇者说》：永州之野产异蛇",
+        "checked": "2026-12-10"
+      },
+      {
+        "w": "jiutangshu",
+        "loc": "卷160 列传第一百一十 柳宗元；检索“再貶永州司馬”",
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷160",
+        "note": "柳宗元再贬永州司马",
+        "checked": "2026-12-10"
+      },
+      {
+        "w": "quantangshi",
+        "loc": "卷172 李白诗；检索“聞王昌齡左遷龍標”“我寄愁心與明月”",
+        "url": "https://zh.wikisource.org/wiki/全唐詩/卷172",
+        "note": "李白《闻王昌龄左迁龙标遥有此寄》诗文及异文",
+        "checked": "2026-12-10"
+      },
+      {
+        "w": "xintangshu",
+        "loc": "卷203 列传第一百二十八 文艺下 王昌龄；检索“不護細行”",
+        "url": "https://zh.wikisource.org/wiki/新唐書/卷203",
+        "note": "王昌龄被贬为龙标尉",
+        "checked": "2026-12-10"
+      }
+    ],
+    "verified": true,
+    "verifyNote": "李白诗末句“随君”依《全唐诗》注“一作‘君’”，底本作“随风”。"
+  },
+  {
+    "id": "poe-038",
+    "module": "poetry",
+    "type": "order",
+    "stem": "杜甫《闻官军收河南河北》在诗末设想了一条还乡路线。将下列地点按诗中设想的行程先后排序（从听到捷报的地方算起）。",
+    "options": [
+      { "key": "A", "text": "襄阳", "ref": { "kind": "gazetteer", "ref": "襄阳" } },
+      { "key": "B", "text": "巫峡", "ref": { "kind": "gazetteer", "ref": "巫峡" } },
+      { "key": "C", "text": "洛阳", "ref": { "kind": "gazetteer", "ref": "洛邑" } },
+      { "key": "D", "text": "剑外", "ref": { "kind": "gazetteer", "ref": "剑外" } },
+      { "key": "E", "text": "巴峡", "ref": { "kind": "gazetteer", "ref": "巴峡" } }
+    ],
+    "answer": ["D", "E", "B", "A", "C"],
+    "explanation": "首句“剑外忽传收蓟北”，诗人在剑外蜀中听到捷报；末联设想立即还乡：“即从巴峡穿巫峡，便下襄阳向洛阳”，句下自注“余田园在东京”。广德元年（763）正月，史朝义兵败，缢死于林中。《旧唐书》载杜甫此前已入蜀，依严武居成都浣花里。",
+    "trap": "“即从巴峡穿巫峡”：先巴峡后巫峡；“便下襄阳向洛阳”：先到襄阳，再向洛阳。剑外是听到消息的起点，洛阳（东京）是田园所在的终点，不要首尾颠倒。",
+    "examPoint": "文化/诗词地名/行程路线",
+    "difficulty": 2,
+    "map": {
+      "year": 763,
+      "highlight": [{ "kind": "journey", "ref": "dufu", "stops": [7], "role": "context" }, { "kind": "topic", "ref": "dufu-763" }]
+    },
+    "sources": [
+      {
+        "w": "quantangshi",
+        "loc": "卷227 杜甫《闻官军收河南河北》；检索“劍外忽傳收薊北”“即從巴峽穿巫峽”",
+        "url": "https://zh.wikisource.org/wiki/全唐詩/卷227",
+        "note": "杜甫《闻官军收河南河北》诗文与原注“余田园在东京”",
+        "checked": "2026-12-10"
+      },
+      {
+        "w": "zztj",
+        "loc": "卷222 唐纪三十八 广德元年；检索“廣德元年”“朝義窮蹙”",
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷222",
+        "note": "广德元年正月史朝义兵败自缢",
+        "checked": "2026-12-10"
+      },
+      {
+        "w": "jiutangshu",
+        "loc": "卷190下 列传第一百四十下 文苑下 杜甫；检索“上元二年冬”“甫於成都浣花里種”",
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷190下",
+        "note": "严武镇成都时，杜甫在成都浣花里结庐",
+        "checked": "2026-12-10"
+      }
+    ],
+    "verified": true,
+    "verifyNote": "写作年份据诗题所写史事（广德元年正月史朝义败亡）推定为763年。"
+  },
+  {
+    "id": "poe-039",
+    "module": "poetry",
+    "type": "order",
+    "stem": "将苏轼先后任职或贬居的下列地方，按时间先后排序。",
+    "options": [
+      {
+        "key": "A",
+        "text": "惠州",
+        "sortLabel": "绍圣元年（1094）",
+        "ref": { "kind": "journey", "ref": "sushi", "stops": [10] }
+      },
+      { "key": "B", "text": "徐州", "sortLabel": "熙宁十年", "ref": { "kind": "journey", "ref": "sushi", "stops": [5] } },
+      {
+        "key": "C",
+        "text": "儋州（昌化军）",
+        "sortLabel": "绍圣四年（1097）",
+        "ref": { "kind": "journey", "ref": "sushi", "stops": [11] }
+      },
+      { "key": "D", "text": "密州", "sortLabel": "熙宁七年", "ref": { "kind": "journey", "ref": "sushi", "stops": [4] } },
+      {
+        "key": "E",
+        "text": "黄州",
+        "sortLabel": "元丰二年（1079）",
+        "ref": { "kind": "journey", "ref": "sushi", "stops": [7] }
+      }
+    ],
+    "answer": ["D", "B", "E", "A", "C"],
+    "explanation": "据苏辙为兄长写的墓志铭和《宋史·苏轼传》：苏轼由杭州通判移知密州，又自密州徙知徐州，再徙湖州；因诗文获罪下御史台狱，以黄州团练副使安置。哲宗绍圣元年贬惠州，绍圣四年再以琼州别驾安置昌化军，昌化即故儋耳地。他在《自题金山画像》中写“问汝平生功业，黄州惠州儋州”。",
+    "trap": "密州、徐州是乌台诗案之前的知州任所，黄州是诗案后的第一次贬所；惠州、儋州是绍圣年间的再贬。儋州在惠州之后：他在惠州住了三年，才再贬昌化。",
+    "examPoint": "文化/诗人行迹/苏轼",
+    "difficulty": 2,
+    "map": {
+      "year": 1097,
+      "highlight": [
+        { "kind": "journey", "ref": "sushi", "role": "context", "label": "苏轼宦海贬谪全程（1056—1101年）" },
+        { "kind": "topic", "ref": "sushi-exile" }
+      ]
+    },
+    "sources": [
+      {
+        "kind": "primary",
+        "title": "苏辙《亡兄子瞻端明墓志铭》（维基文库）",
+        "loc": "苏辙《亡兄子瞻端明墓志铭》；检索“自杭徙知密州”“自密徙徐”",
+        "url": "https://zh.wikisource.org/wiki/亡兄子瞻端明墓誌銘",
+        "note": "苏辙所撰墓志：苏轼自杭州移密州、再徙徐州、湖州，下御史狱后黄州安置；绍圣元年安置惠州，四年安置昌化",
+        "checked": "2026-12-10"
+      },
+      {
+        "w": "songshi",
+        "loc": "卷338 列传第九十七 苏轼传；检索“惠州安置”“又貶瓊州別駕”",
+        "url": "https://zh.wikisource.org/wiki/宋史/卷338",
+        "note": "苏轼在惠州三年，后贬琼州别驾居昌化，昌化即古儋耳",
+        "checked": "2026-12-10"
+      },
+      {
+        "w": "songshi",
+        "loc": "卷18 本纪第十八 哲宗二 绍圣元年、四年；检索“紹聖元年春正月”“詔謫惠州”",
+        "url": "https://zh.wikisource.org/wiki/宋史/卷018",
+        "note": "绍圣元年诏谪惠州；绍圣四年移昌化军安置",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "primary",
+        "title": "苏轼《自题金山画像》（维基文库）",
+        "loc": "苏轼《自题金山画像》；检索“問汝平生功業”",
+        "url": "https://zh.wikisource.org/wiki/自題金山畫像",
+        "note": "苏轼《自题金山画像》",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "encyclopedia",
+        "title": "维基百科「苏轼」",
+        "loc": "检索“至熙宁七年夏回到”“熙宁十年受命知河”",
+        "url": "https://zh.wikipedia.org/wiki/苏轼",
+        "note": "各任所对应的年号与公历年（辅证）",
+        "checked": "2026-12-10"
+      }
+    ],
+    "verified": true,
+    "verifyNote": "排序依据墓志铭与《宋史》；sortLabel 中的熙宁七年、熙宁十年和三个公历年份取自维基百科，元丰二年是乌台诗案定罪、贬黄州的年份，到黄州已是次年。"
+  },
+  {
+    "id": "poe-040",
+    "module": "poetry",
+    "type": "card",
+    "stem": "文天祥《过零丁洋》：惶恐滩与零丁洋",
+    "poem": {
+      "title": "过零丁洋",
+      "author": "文天祥",
+      "dynasty": "南宋",
+      "text": "辛苦遭逢起一经，干戈寥落四周星。山河破碎风飘絮，身世浮沉雨打萍。惶恐滩头说惶恐，零丁洋里叹零丁。人生自古谁无死？留取丹心照汗青。"
+    },
+    "explanation": "“惶恐滩”是赣江上的险滩：《明史·地理志》载万安县境内赣江有十八滩，“皇恐为最险”。“零丁洋”即今珠江口的伶仃洋。文天祥在五坡岭被元将张弘范俘获，被带往厓山；张弘范逼他写信招降张世杰，他写下所过零丁洋的这首诗作答，以“人生自古谁无死，留取丹心照汗青”明志。",
+    "trap": "两处地名一在江西、一在广东：惶恐滩在赣江（今江西万安），零丁洋在珠江口。另有一说认为惶恐滩指香港的龙鼓滩。苏轼也有诗《八月七日初入赣过惶恐滩》，写“十八滩头一叶身”，说的是赣江的这处险滩。",
+    "examPoint": "文化/诗词地名/南宋抗元",
+    "difficulty": 2,
+    "map": {
+      "year": 1279,
+      "highlight": [
+        { "kind": "gazetteer", "ref": "惶恐滩", "role": "context" },
+        { "kind": "gazetteer", "ref": "零丁洋", "role": "context" },
+        { "kind": "gazetteer", "ref": "崖山", "role": "context", "label": "厓山" },
+        { "kind": "topic", "ref": "wentianxiang-lingdingyang" }
+      ]
+    },
+    "sources": [
+      {
+        "kind": "primary",
+        "title": "文天祥《过零丁洋》（维基文库，收于《文山先生文集》卷14、《指南后录》）",
+        "loc": "文天祥《过零丁洋》；检索“惶恐灘頭說惶恐”“1279年”",
+        "url": "https://zh.wikisource.org/wiki/過零丁洋",
+        "note": "文天祥《过零丁洋》诗文与题注",
+        "checked": "2026-12-10"
+      },
+      {
+        "w": "songshi",
+        "loc": "卷418 列传第一百七十七 文天祥传；检索“天祥方飯五坡嶺”“與俱入厓山”",
+        "url": "https://zh.wikisource.org/wiki/宋史/卷418",
+        "note": "文天祥在五坡岭被俘，被带入厓山，张弘范要他写信招降张世杰，他以过零丁洋诗作答",
+        "checked": "2026-12-10"
+      },
+      {
+        "w": "mingshi",
+        "loc": "卷43 志第十九 地理四 江西 吉安府 万安；检索“城西有贛江”“在縣境者十八灘”",
+        "url": "https://zh.wikisource.org/wiki/明史/卷43",
+        "note": "万安县境内赣江有十八滩，皇恐滩最险",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "primary",
+        "title": "苏轼《八月七日初入赣过惶恐滩》（维基文库）",
+        "loc": "苏轼《八月七日初入赣过惶恐滩》；检索“十八灘頭一葉身”“地名惶恐泣孤臣”",
+        "url": "https://zh.wikisource.org/wiki/八月七日初入贛過惶恐灘",
+        "note": "苏轼《八月七日初入赣过惶恐滩》",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "encyclopedia",
+        "title": "维基百科「伶仃洋」",
+        "loc": "检索“又称零丁洋”“是珠江的河口湾”",
+        "url": "https://zh.wikipedia.org/wiki/伶仃洋",
+        "note": "伶仃洋即零丁洋，在珠江口；惶恐滩另有香港龙鼓滩一说（辅证）",
+        "checked": "2026-12-10"
+      }
+    ],
+    "verified": true,
+    "verifyNote": "惶恐滩的所指有两说，卡片以《明史·地理志》的赣江万安十八滩为主，另一说写进易错点。"
+  }
+]
