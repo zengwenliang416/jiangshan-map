@@ -1,0 +1,4627 @@
+[
+ {
+  "id": "xia.yu",
+  "name": "文命",
+  "title": "禹",
+  "temple": null,
+  "posthumous": null,
+  "eras": null,
+  "aliases": [],
+  "deeds": "传说治水、受舜禅让，建立夏；《史记》称其为夏后氏。",
+  "exam": 3
+ },
+ {
+  "id": "xia.qi",
+  "name": "启",
+  "title": "启",
+  "temple": null,
+  "posthumous": null,
+  "eras": null,
+  "aliases": [],
+  "deeds": "禹之子；继位后征有扈氏，与世袭制兴起联系。",
+  "exam": 3
+ },
+ {
+  "id": "xia.taikang",
+  "name": "太康",
+  "title": "太康",
+  "temple": null,
+  "posthumous": null,
+  "eras": null,
+  "aliases": [],
+  "deeds": "启之子；传说失国，后世称太康失国。",
+  "exam": 1
+ },
+ {
+  "id": "xia.shaokang",
+  "name": "少康",
+  "title": "少康",
+  "temple": null,
+  "posthumous": null,
+  "eras": null,
+  "aliases": [],
+  "deeds": "传说联合旧部复夏，后称少康中兴。",
+  "exam": 1
+ },
+ {
+  "id": "xia.jie",
+  "name": "履癸",
+  "title": "桀",
+  "temple": null,
+  "posthumous": null,
+  "eras": null,
+  "aliases": [],
+  "deeds": "史书称其失道，被商汤击败；桀为传统贬称，不填作可确证的正式谥号。",
+  "exam": 2
+ },
+ {
+  "id": "shang.tang",
+  "name": "天乙",
+  "title": "商汤",
+  "temple": null,
+  "posthumous": null,
+  "eras": null,
+  "aliases": [],
+  "deeds": "灭夏立商，任用伊尹；成汤是通称，此处不强配统一称制下的庙谥号。",
+  "exam": 3
+ },
+ {
+  "id": "shang.pangeng",
+  "name": "盘庚",
+  "title": "盘庚",
+  "temple": null,
+  "posthumous": null,
+  "eras": null,
+  "aliases": [],
+  "deeds": "传统考点为盘庚迁殷，《尚书·盘庚》载迁都训诰。",
+  "exam": 2
+ },
+ {
+  "id": "shang.wuding",
+  "name": "武丁",
+  "title": "武丁",
+  "temple": "高宗（传世文献称）",
+  "posthumous": null,
+  "eras": null,
+  "aliases": [],
+  "deeds": "商王朝强盛；甲骨卜辞反映其时的征伐、祭祀与妇好事迹。",
+  "exam": 2
+ },
+ {
+  "id": "shang.dixin",
+  "name": "受",
+  "title": "帝辛（纣）",
+  "temple": null,
+  "posthumous": null,
+  "eras": null,
+  "aliases": [],
+  "deeds": "通称帝辛；为周武王所败。纣是后世通行贬称，不作确证的正式谥号。",
+  "exam": 2
+ },
+ {
+  "id": "zhou.wuwang",
+  "name": "姬发",
+  "title": "周武王",
+  "temple": null,
+  "posthumous": "武王（简谥）",
+  "eras": null,
+  "aliases": [],
+  "deeds": "伐纣克商，建立周，分封宗亲和功臣。",
+  "exam": 3
+ },
+ {
+  "id": "zhou.chengwang",
+  "name": "姬诵",
+  "title": "周成王",
+  "temple": null,
+  "posthumous": "成王（简谥）",
+  "eras": null,
+  "aliases": [],
+  "deeds": "早期由周公辅政；平定叛乱后营建洛邑。",
+  "exam": 2
+ },
+ {
+  "id": "zhou.kangwang",
+  "name": "姬钊",
+  "title": "周康王",
+  "temple": null,
+  "posthumous": "康王（简谥）",
+  "eras": null,
+  "aliases": [],
+  "deeds": "与成王合称成康之治；《史记》称其时天下安宁。",
+  "exam": 1
+ },
+ {
+  "id": "zhou.zhaowang",
+  "name": "姬瑕",
+  "title": "周昭王",
+  "temple": null,
+  "posthumous": "昭王（简谥）",
+  "eras": null,
+  "aliases": [],
+  "deeds": "南征楚地，《史记》称“南巡狩不返”。",
+  "exam": 1
+ },
+ {
+  "id": "zhou.muwang",
+  "name": "姬满",
+  "title": "周穆王",
+  "temple": null,
+  "posthumous": "穆王（简谥）",
+  "eras": null,
+  "aliases": [],
+  "deeds": "传世文献记其征犬戎；《吕刑》传统系于穆王时。",
+  "exam": 1
+ },
+ {
+  "id": "zhou.gongwang",
+  "name": "姬繄扈",
+  "title": "周共王",
+  "temple": null,
+  "posthumous": "共王（简谥）",
+  "eras": null,
+  "aliases": [],
+  "deeds": "亦作恭王；西周中期周王。",
+  "exam": 1
+ },
+ {
+  "id": "zhou.yiwang",
+  "name": "姬囏",
+  "title": "周懿王",
+  "temple": null,
+  "posthumous": "懿王（简谥）",
+  "eras": null,
+  "aliases": [],
+  "deeds": "《史记》称其时“王室遂衰”。",
+  "exam": 1
+ },
+ {
+  "id": "zhou.xiaowang",
+  "name": "姬辟方",
+  "title": "周孝王",
+  "temple": null,
+  "posthumous": "孝王（简谥）",
+  "eras": null,
+  "aliases": [],
+  "deeds": "懿王之叔；封非子于秦，为秦国先祖受封之始。",
+  "exam": 1
+ },
+ {
+  "id": "zhou.yiwang2",
+  "name": "姬燮",
+  "title": "周夷王",
+  "temple": null,
+  "posthumous": "夷王（简谥）",
+  "eras": null,
+  "aliases": [],
+  "deeds": "懿王之子，孝王死后诸侯复立之。",
+  "exam": 1
+ },
+ {
+  "id": "zhou.liwang",
+  "name": "姬胡",
+  "title": "周厉王",
+  "temple": null,
+  "posthumous": "厉王（简谥，亦作剌王）",
+  "eras": null,
+  "aliases": [],
+  "deeds": "因专利、弭谤等激起国人暴动，出奔于彘。",
+  "exam": 2
+ },
+ {
+  "id": "zhou.gonghe",
+  "name": "周公、召公（一说共伯和）",
+  "title": "共和行政",
+  "temple": null,
+  "posthumous": null,
+  "eras": null,
+  "aliases": [],
+  "deeds": "厉王出奔后由大臣执政十四年，前841年为共和元年。",
+  "exam": 3
+ },
+ {
+  "id": "zhou.xuanwang",
+  "name": "姬静",
+  "title": "周宣王",
+  "temple": null,
+  "posthumous": "宣王（简谥）",
+  "eras": null,
+  "aliases": [],
+  "deeds": "共和之后即位；早年周势有所恢复，后世称宣王中兴。",
+  "exam": 1
+ },
+ {
+  "id": "zhou.youwang",
+  "name": "姬宫湦",
+  "title": "周幽王",
+  "temple": null,
+  "posthumous": "幽王（简谥）",
+  "eras": null,
+  "aliases": [],
+  "deeds": "废申后及太子宜臼，申侯联合犬戎等攻周，幽王被杀。",
+  "exam": 2
+ },
+ {
+  "id": "zhou.pingwang",
+  "name": "姬宜臼",
+  "title": "周平王",
+  "temple": null,
+  "posthumous": "平王（简谥）",
+  "eras": null,
+  "aliases": [],
+  "deeds": "东迁洛邑，开启东周；并非春秋五霸。",
+  "exam": 2
+ },
+ {
+  "id": "zhou.huanwang",
+  "name": "姬林",
+  "title": "周桓王",
+  "temple": null,
+  "posthumous": "桓王（简谥）",
+  "eras": null,
+  "aliases": [],
+  "deeds": "前707年繻葛之战为郑所败，王室威信下降。",
+  "exam": 1
+ },
+ {
+  "id": "zhou.zhuangwang",
+  "name": "姬佗",
+  "title": "周庄王",
+  "temple": null,
+  "posthumous": "庄王（简谥）",
+  "eras": null,
+  "aliases": [],
+  "deeds": "东周初期周王。",
+  "exam": 1
+ },
+ {
+  "id": "zhou.xiwang",
+  "name": "姬胡齐",
+  "title": "周釐王",
+  "temple": null,
+  "posthumous": "釐王（简谥）",
+  "eras": null,
+  "aliases": [],
+  "deeds": "亦作僖王；齐桓公称霸之初在位。",
+  "exam": 1
+ },
+ {
+  "id": "zhou.huiwang",
+  "name": "姬阆",
+  "title": "周惠王",
+  "temple": null,
+  "posthumous": "惠王（简谥）",
+  "eras": null,
+  "aliases": [],
+  "deeds": "在位时王子颓之乱；齐桓公“尊王”。",
+  "exam": 1
+ },
+ {
+  "id": "zhou.xiangwang",
+  "name": "姬郑",
+  "title": "周襄王",
+  "temple": null,
+  "posthumous": "襄王（简谥）",
+  "eras": null,
+  "aliases": [],
+  "deeds": "晋文公城濮之战后践土会盟，襄王策命晋侯为伯。",
+  "exam": 1
+ },
+ {
+  "id": "zhou.qingwang",
+  "name": "姬壬臣",
+  "title": "周顷王",
+  "temple": null,
+  "posthumous": "顷王（简谥）",
+  "eras": null,
+  "aliases": [],
+  "deeds": "春秋中期周王。",
+  "exam": 1
+ },
+ {
+  "id": "zhou.kuangwang",
+  "name": "姬班",
+  "title": "周匡王",
+  "temple": null,
+  "posthumous": "匡王（简谥）",
+  "eras": null,
+  "aliases": [],
+  "deeds": "春秋中期周王。",
+  "exam": 1
+ },
+ {
+  "id": "zhou.dingwang",
+  "name": "姬瑜",
+  "title": "周定王",
+  "temple": null,
+  "posthumous": "定王（简谥）",
+  "eras": null,
+  "aliases": [],
+  "deeds": "楚庄王陈兵周郊“问鼎”之事在其时。",
+  "exam": 2
+ },
+ {
+  "id": "zhou.jianwang",
+  "name": "姬夷",
+  "title": "周简王",
+  "temple": null,
+  "posthumous": "简王（简谥）",
+  "eras": null,
+  "aliases": [],
+  "deeds": "春秋中期周王。",
+  "exam": 1
+ },
+ {
+  "id": "zhou.lingwang",
+  "name": "姬泄心",
+  "title": "周灵王",
+  "temple": null,
+  "posthumous": "灵王（简谥）",
+  "eras": null,
+  "aliases": [],
+  "deeds": "春秋后期周王；孔子生于其在位时。",
+  "exam": 1
+ },
+ {
+  "id": "zhou.jingwang",
+  "name": "姬贵",
+  "title": "周景王",
+  "temple": null,
+  "posthumous": "景王（简谥）",
+  "eras": null,
+  "aliases": [],
+  "deeds": "铸大钱；死后王子朝之乱。",
+  "exam": 1
+ },
+ {
+  "id": "zhou.daowang",
+  "name": "姬猛",
+  "title": "周悼王",
+  "temple": null,
+  "posthumous": "悼王（简谥）",
+  "eras": null,
+  "aliases": [],
+  "deeds": "即位当年为王子朝所杀。",
+  "exam": 1
+ },
+ {
+  "id": "zhou.jingwang2",
+  "name": "姬匄",
+  "title": "周敬王",
+  "temple": null,
+  "posthumous": "敬王（简谥）",
+  "eras": null,
+  "aliases": [],
+  "deeds": "王子朝之乱后由晋支持复入成周。",
+  "exam": 1
+ },
+ {
+  "id": "zhou.yuanwang",
+  "name": "姬仁",
+  "title": "周元王",
+  "temple": null,
+  "posthumous": "元王（简谥）",
+  "eras": null,
+  "aliases": [],
+  "deeds": "战国开端（教材口径前475年）时的周王。",
+  "exam": 1
+ },
+ {
+  "id": "zhou.zhendingwang",
+  "name": "姬介",
+  "title": "周贞定王",
+  "temple": null,
+  "posthumous": "贞定王（简谥）",
+  "eras": null,
+  "aliases": [],
+  "deeds": "亦称定王；三家灭智氏（前453）在其时。",
+  "exam": 1
+ },
+ {
+  "id": "zhou.aiwang",
+  "name": "姬去疾",
+  "title": "周哀王",
+  "temple": null,
+  "posthumous": "哀王（简谥）",
+  "eras": null,
+  "aliases": [],
+  "deeds": "在位三月为弟所杀。",
+  "exam": 1
+ },
+ {
+  "id": "zhou.siwang",
+  "name": "姬叔",
+  "title": "周思王",
+  "temple": null,
+  "posthumous": "思王（简谥）",
+  "eras": null,
+  "aliases": [],
+  "deeds": "弑兄自立，五月后又被弟所杀。",
+  "exam": 1
+ },
+ {
+  "id": "zhou.kaowang",
+  "name": "姬嵬",
+  "title": "周考王",
+  "temple": null,
+  "posthumous": "考王（简谥）",
+  "eras": null,
+  "aliases": [],
+  "deeds": "封弟揭于河南，是为西周桓公。",
+  "exam": 1
+ },
+ {
+  "id": "zhou.weiliewang",
+  "name": "姬午",
+  "title": "周威烈王",
+  "temple": null,
+  "posthumous": "威烈王（简谥）",
+  "eras": null,
+  "aliases": [],
+  "deeds": "前403年命韩、赵、魏为诸侯，《资治通鉴》以此开篇。",
+  "exam": 3
+ },
+ {
+  "id": "zhou.anwang",
+  "name": "姬骄",
+  "title": "周安王",
+  "temple": null,
+  "posthumous": "安王（简谥）",
+  "eras": null,
+  "aliases": [],
+  "deeds": "前386年命田和为诸侯，田氏代齐。",
+  "exam": 2
+ },
+ {
+  "id": "zhou.liewang",
+  "name": "姬喜",
+  "title": "周烈王",
+  "temple": null,
+  "posthumous": "烈王（简谥）",
+  "eras": null,
+  "aliases": [],
+  "deeds": "战国前期周王。",
+  "exam": 1
+ },
+ {
+  "id": "zhou.xianwang",
+  "name": "姬扁",
+  "title": "周显王",
+  "temple": null,
+  "posthumous": "显王（简谥）",
+  "eras": null,
+  "aliases": [],
+  "deeds": "在位时商鞅变法、齐魏桂陵马陵之战。",
+  "exam": 1
+ },
+ {
+  "id": "zhou.shenjingwang",
+  "name": "姬定",
+  "title": "周慎靓王",
+  "temple": null,
+  "posthumous": "慎靓王（简谥）",
+  "eras": null,
+  "aliases": [],
+  "deeds": "战国中期周王。",
+  "exam": 1
+ },
+ {
+  "id": "zhou.nanwang",
+  "name": "姬延",
+  "title": "周赧王",
+  "temple": null,
+  "posthumous": "赧王（简谥）",
+  "eras": null,
+  "aliases": [],
+  "deeds": "“债台高筑”典故相关；前256年卒，周亡。",
+  "exam": 2
+ },
+ {
+  "id": "cq.qihuangong",
+  "name": "姜小白",
+  "title": "齐桓公",
+  "temple": null,
+  "posthumous": "桓公（简谥）",
+  "eras": null,
+  "aliases": [],
+  "deeds": "任管仲，尊王攘夷，葵丘会盟；两种五霸说均列。",
+  "exam": 3
+ },
+ {
+  "id": "cq.songxianggong",
+  "name": "子兹甫",
+  "title": "宋襄公",
+  "temple": null,
+  "posthumous": "襄公（简谥）",
+  "eras": null,
+  "aliases": [],
+  "deeds": "泓水之战讲“不鼓不成列”而败于楚；五霸之一说。",
+  "exam": 1
+ },
+ {
+  "id": "cq.jinwengong",
+  "name": "姬重耳",
+  "title": "晋文公",
+  "temple": null,
+  "posthumous": "文公（简谥）",
+  "eras": null,
+  "aliases": [],
+  "deeds": "城濮败楚、践土会盟；两种五霸说均列。",
+  "exam": 3
+ },
+ {
+  "id": "cq.chuzhuangwang",
+  "name": "熊旅",
+  "title": "楚庄王",
+  "temple": null,
+  "posthumous": "庄王（简谥）",
+  "eras": null,
+  "aliases": [],
+  "deeds": "“一鸣惊人”；问鼎周室，邲之战败晋，春秋五霸之一。",
+  "exam": 3
+ },
+ {
+  "id": "zg.chuhuaiwang",
+  "name": "熊槐",
+  "title": "楚怀王",
+  "temple": null,
+  "posthumous": "怀王（简谥）",
+  "eras": null,
+  "aliases": [],
+  "deeds": "与秦交涉失利，入秦被扣后死于秦；勿与楚义帝混同。",
+  "exam": 2
+ },
+ {
+  "id": "cq.helv",
+  "name": "姬光",
+  "title": "吴王阖闾",
+  "temple": null,
+  "posthumous": null,
+  "eras": null,
+  "aliases": [],
+  "deeds": "任伍子胥等，柏举败楚；荀子五霸说列入。",
+  "exam": 1
+ },
+ {
+  "id": "cq.fuchai",
+  "name": "夫差",
+  "title": "吴王夫差",
+  "temple": null,
+  "posthumous": null,
+  "eras": null,
+  "aliases": [],
+  "deeds": "败越后北上争霸，黄池会盟；后被勾践灭吴。两种指定名单不列。",
+  "exam": 2
+ },
+ {
+  "id": "cq.goujian",
+  "name": "勾践",
+  "title": "越王勾践",
+  "temple": null,
+  "posthumous": null,
+  "eras": null,
+  "aliases": [],
+  "deeds": "会稽受困后复国，前473年灭吴；荀子五霸说列入。",
+  "exam": 3
+ },
+ {
+  "id": "qinguo.mugong",
+  "name": "嬴任好",
+  "title": "秦穆公",
+  "temple": null,
+  "posthumous": "穆公（简谥，亦作缪公）",
+  "eras": null,
+  "aliases": [],
+  "deeds": "任用百里奚，称霸西戎；《史记索隐》五霸说列入，荀子说不列。",
+  "exam": 2
+ },
+ {
+  "id": "qinguo.xiaogong",
+  "name": "嬴渠梁",
+  "title": "秦孝公",
+  "temple": null,
+  "posthumous": "孝公（简谥）",
+  "eras": null,
+  "aliases": [],
+  "deeds": "任商鞅两次变法，迁都咸阳，秦由此强盛。",
+  "exam": 3
+ },
+ {
+  "id": "qinguo.huiwen",
+  "name": "嬴驷",
+  "title": "秦惠文王",
+  "temple": null,
+  "posthumous": "惠文王（简谥）",
+  "eras": null,
+  "aliases": [],
+  "deeds": "车裂商鞅而沿用新法；用张仪连横，前316年取巴蜀。",
+  "exam": 2
+ },
+ {
+  "id": "qinguo.wuwang",
+  "name": "嬴荡",
+  "title": "秦武王",
+  "temple": null,
+  "posthumous": "武王（简谥）",
+  "eras": null,
+  "aliases": [],
+  "deeds": "设丞相；与力士举鼎绝膑而卒。",
+  "exam": 1
+ },
+ {
+  "id": "qinguo.zhaoxiang",
+  "name": "嬴稷",
+  "title": "秦昭襄王",
+  "temple": null,
+  "posthumous": "昭襄王（简谥，亦称昭王）",
+  "eras": null,
+  "aliases": [],
+  "deeds": "用白起、范雎等；秦赢得长平之战，灭西周国。",
+  "exam": 2
+ },
+ {
+  "id": "qinguo.xiaowen",
+  "name": "嬴柱",
+  "title": "秦孝文王",
+  "temple": null,
+  "posthumous": "孝文王（简谥）",
+  "eras": null,
+  "aliases": [],
+  "deeds": "服丧期满即位，三日而卒。",
+  "exam": 1
+ },
+ {
+  "id": "qinguo.zhuangxiang",
+  "name": "嬴子楚",
+  "title": "秦庄襄王",
+  "temple": null,
+  "posthumous": "庄襄王（简谥）",
+  "eras": null,
+  "aliases": [],
+  "deeds": "即“奇货可居”的子楚；任吕不韦为相，灭东周君。",
+  "exam": 1
+ },
+ {
+  "id": "qin.shihuang",
+  "name": "嬴政",
+  "title": "秦始皇",
+  "temple": null,
+  "posthumous": null,
+  "eras": null,
+  "aliases": [
+   "秦王政",
+   "赵政（《史记》）"
+  ],
+  "deeds": "前246年即秦王位，前230—前221年灭六国，自称始皇帝；废谥法，行郡县，统一文字、度量衡。",
+  "exam": 3
+ },
+ {
+  "id": "zg.weiwenhou",
+  "name": "魏斯",
+  "title": "魏文侯",
+  "temple": null,
+  "posthumous": "文侯（简谥）",
+  "eras": null,
+  "aliases": [],
+  "deeds": "用李悝变法、吴起治军；韩赵魏获周王承认为诸侯。",
+  "exam": 2
+ },
+ {
+  "id": "zg.weihuiwang",
+  "name": "魏罃",
+  "title": "魏惠王",
+  "temple": null,
+  "posthumous": "惠王（简谥）",
+  "eras": null,
+  "aliases": [],
+  "deeds": "迁都大梁，亦称梁惠王；魏在桂陵、马陵败于齐。",
+  "exam": 1
+ },
+ {
+  "id": "zg.hanzhaohou",
+  "name": "韩武",
+  "title": "韩昭侯",
+  "temple": null,
+  "posthumous": "昭侯（简谥）",
+  "eras": null,
+  "aliases": [
+   "通行称"
+  ],
+  "deeds": "任申不害为相，整顿韩国吏治。",
+  "exam": 1
+ },
+ {
+  "id": "zg.zhaowulingwang",
+  "name": "赵雍",
+  "title": "赵武灵王",
+  "temple": null,
+  "posthumous": "武灵王（简谥）",
+  "eras": null,
+  "aliases": [],
+  "deeds": "推行胡服骑射，向北方拓展；退位后死于沙丘之乱。",
+  "exam": 3
+ },
+ {
+  "id": "zg.qiweiwang",
+  "name": "田因齐",
+  "title": "齐威王",
+  "temple": null,
+  "posthumous": "威王（简谥）",
+  "eras": null,
+  "aliases": [],
+  "deeds": "整顿吏治，任用田忌、孙膑等，在桂陵挫魏；马陵时在位者有异说。",
+  "exam": 2
+ },
+ {
+  "id": "zg.yanzhaowang",
+  "name": "姬职",
+  "title": "燕昭王",
+  "temple": null,
+  "posthumous": "昭王（简谥）",
+  "eras": null,
+  "aliases": [
+   "通行称"
+  ],
+  "deeds": "招贤，命乐毅联合诸国攻齐。",
+  "exam": 1
+ },
+ {
+  "id": "qin.ershi",
+  "name": "胡亥",
+  "title": "秦二世",
+  "temple": null,
+  "posthumous": null,
+  "eras": null,
+  "aliases": [],
+  "deeds": "沙丘事变后继位；秦末起义爆发，被赵高迫令自尽。",
+  "exam": 2
+ },
+ {
+  "id": "qin.ziying",
+  "name": "子婴",
+  "title": "秦王子婴",
+  "temple": null,
+  "posthumous": null,
+  "eras": null,
+  "aliases": [],
+  "deeds": "以秦王而非皇帝身份继位，诛赵高；向刘邦投降，秦亡。",
+  "exam": 1
+ },
+ {
+  "id": "xichu.xiangyu",
+  "name": "项羽",
+  "title": "西楚霸王",
+  "temple": null,
+  "posthumous": null,
+  "eras": null,
+  "aliases": [
+   "项籍"
+  ],
+  "deeds": "巨鹿之战破秦军主力；自立西楚霸王，楚汉之争中垓下败亡。",
+  "exam": 3
+ },
+ {
+  "id": "xihan.gaozu",
+  "name": "刘邦",
+  "title": "汉高祖",
+  "temple": "太祖",
+  "posthumous": "高皇帝",
+  "eras": null,
+  "aliases": [],
+  "deeds": "败项羽建汉，定都关中；郡国并行。高祖是通称，非正式庙号。",
+  "exam": 3
+ },
+ {
+  "id": "xihan.huidi",
+  "name": "刘盈",
+  "title": "汉惠帝",
+  "temple": null,
+  "posthumous": "孝惠皇帝",
+  "eras": null,
+  "aliases": [],
+  "deeds": "吕后有重要政治影响；萧何、曹参相继为相。",
+  "exam": 1
+ },
+ {
+  "id": "xihan.lvhou",
+  "name": "吕雉",
+  "title": "吕后",
+  "temple": null,
+  "posthumous": "高皇后",
+  "eras": null,
+  "aliases": [],
+  "deeds": "惠帝死后临朝称制八年，先后立两少帝；“高后”纪年不是年号。",
+  "exam": 2
+ },
+ {
+  "id": "xihan.qianshaodi",
+  "name": "刘恭",
+  "title": "汉前少帝",
+  "temple": null,
+  "posthumous": null,
+  "eras": null,
+  "aliases": [],
+  "deeds": "惠帝死后被立，吕后称制；后被废杀。",
+  "exam": 1
+ },
+ {
+  "id": "xihan.houshaodi",
+  "name": "刘弘",
+  "title": "汉后少帝",
+  "temple": null,
+  "posthumous": null,
+  "eras": null,
+  "aliases": [
+   "此前名山、义"
+  ],
+  "deeds": "吕后所立；吕氏败后被废杀，群臣迎立代王刘恒。",
+  "exam": 1
+ },
+ {
+  "id": "xihan.wendi",
+  "name": "刘恒",
+  "title": "汉文帝",
+  "temple": "太宗",
+  "posthumous": "孝文皇帝",
+  "eras": null,
+  "aliases": [],
+  "deeds": "休养生息，减轻刑罚和赋税；前元、后元是纪年分段。",
+  "exam": 3
+ },
+ {
+  "id": "xihan.jingdi",
+  "name": "刘启",
+  "title": "汉景帝",
+  "temple": null,
+  "posthumous": "孝景皇帝",
+  "eras": null,
+  "aliases": [],
+  "deeds": "平七国之乱，延续休养生息；前元、中元、后元是纪年分段。",
+  "exam": 3
+ },
+ {
+  "id": "xihan.wudi",
+  "name": "刘彻",
+  "title": "汉武帝",
+  "temple": "世宗",
+  "posthumous": "孝武皇帝",
+  "eras": [
+   "建元",
+   "元光",
+   "元朔",
+   "元狩",
+   "元鼎",
+   "元封",
+   "太初",
+   "天汉",
+   "太始",
+   "征和",
+   "后元"
+  ],
+  "aliases": [],
+  "deeds": "推恩、设刺史、击匈奴、遣张骞；从武帝起使用年号，早期年号或有追定。",
+  "exam": 3
+ },
+ {
+  "id": "xihan.zhaodi",
+  "name": "刘弗陵",
+  "title": "汉昭帝",
+  "temple": null,
+  "posthumous": "孝昭皇帝",
+  "eras": [
+   "始元",
+   "元凤",
+   "元平"
+  ],
+  "aliases": [
+   "亦记改名刘弗"
+  ],
+  "deeds": "霍光辅政；始元年间有盐铁会议。",
+  "exam": 1
+ },
+ {
+  "id": "xihan.liuhe",
+  "name": "刘贺",
+  "title": "昌邑王刘贺",
+  "temple": null,
+  "posthumous": null,
+  "eras": [],
+  "aliases": [],
+  "deeds": "昭帝死后即位，不另改元；霍光废之，后封海昏侯。",
+  "exam": 1
+ },
+ {
+  "id": "xihan.xuandi",
+  "name": "刘询",
+  "title": "汉宣帝",
+  "temple": "中宗",
+  "posthumous": "孝宣皇帝",
+  "eras": [
+   "本始",
+   "地节",
+   "元康",
+   "神爵",
+   "五凤",
+   "甘露",
+   "黄龙"
+  ],
+  "aliases": [
+   "原名刘病已"
+  ],
+  "deeds": "有昭宣中兴之称；神爵二年设西域都护。",
+  "exam": 2
+ },
+ {
+  "id": "xihan.yuandi",
+  "name": "刘奭",
+  "title": "汉元帝",
+  "temple": null,
+  "posthumous": "孝元皇帝",
+  "eras": [
+   "初元",
+   "永光",
+   "建昭",
+   "竟宁"
+  ],
+  "aliases": [],
+  "deeds": "王昭君在其时出塞；曾称高宗，后不列为宗。",
+  "exam": 1
+ },
+ {
+  "id": "xihan.chengdi",
+  "name": "刘骜",
+  "title": "汉成帝",
+  "temple": null,
+  "posthumous": "孝成皇帝",
+  "eras": [
+   "建始",
+   "河平",
+   "阳朔",
+   "鸿嘉",
+   "永始",
+   "元延",
+   "绥和"
+  ],
+  "aliases": [],
+  "deeds": "王氏外戚势盛；王莽曾尊其为统宗，后除。",
+  "exam": 1
+ },
+ {
+  "id": "xihan.aidi",
+  "name": "刘欣",
+  "title": "汉哀帝",
+  "temple": null,
+  "posthumous": "孝哀皇帝",
+  "erasNote": "前5年一度改元太初元将，旋即恢复建平。",
+  "eras": [
+   "建平",
+   "太初元将",
+   "元寿"
+  ],
+  "aliases": [],
+  "deeds": "短暂改元太初元将后复用建平；断袖典故与董贤相关。",
+  "exam": 1
+ },
+ {
+  "id": "xihan.pingdi",
+  "name": "刘衎",
+  "title": "汉平帝",
+  "temple": null,
+  "posthumous": "孝平皇帝",
+  "eras": [
+   "元始"
+  ],
+  "aliases": [
+   "原名刘箕子"
+  ],
+  "deeds": "幼年在位，王莽专政；王莽曾尊其为元宗，后除。",
+  "exam": 1
+ },
+ {
+  "id": "xin.wangmang",
+  "name": "王莽",
+  "title": "王莽",
+  "temple": null,
+  "posthumous": null,
+  "erasNote": "居摄、初始是西汉末摄政时所用；始建国起为新朝年号。",
+  "eras": [
+   "居摄",
+   "初始",
+   "始建国",
+   "天凤",
+   "地皇"
+  ],
+  "aliases": [
+   "新帝",
+   "假皇帝"
+  ],
+  "deeds": "由摄政走向代汉建新，推行托古改制；新朝隔开西汉与东汉。",
+  "exam": 2
+ },
+ {
+  "id": "xihan.ruziying",
+  "name": "刘婴",
+  "title": "孺子婴",
+  "temple": null,
+  "posthumous": null,
+  "erasNote": "居摄、初始是王莽摄政的纪年，不是孺子婴的年号。",
+  "eras": [],
+  "aliases": [],
+  "deeds": "王莽摄政时立为皇太子；居摄、初始为摄政纪年，不是刘婴的帝王年号。",
+  "exam": 1
+ },
+ {
+  "id": "gengshi.liuxuan",
+  "name": "刘玄",
+  "title": "更始帝",
+  "temple": null,
+  "posthumous": null,
+  "eras": [
+   "更始"
+  ],
+  "aliases": [],
+  "deeds": "绿林军拥立称帝，入长安；25年降赤眉后被杀。",
+  "exam": 1
+ },
+ {
+  "id": "donghan.guangwu",
+  "name": "刘秀",
+  "title": "汉光武帝",
+  "temple": "世祖",
+  "posthumous": "光武皇帝",
+  "eras": [
+   "建武",
+   "建武中元"
+  ],
+  "aliases": [],
+  "deeds": "重建汉朝，定都洛阳；平定各地势力，减轻部分赋役并推行度田。",
+  "exam": 3
+ },
+ {
+  "id": "donghan.mingdi",
+  "name": "刘庄",
+  "title": "汉明帝",
+  "temple": "显宗",
+  "posthumous": "孝明皇帝",
+  "eras": [
+   "永平"
+  ],
+  "aliases": [
+   "初名刘阳"
+  ],
+  "deeds": "与章帝并称明章之治；于永平年间命窦固出击匈奴、班超出使西域。",
+  "exam": 2
+ },
+ {
+  "id": "donghan.zhangdi",
+  "name": "刘炟",
+  "title": "汉章帝",
+  "temple": "肃宗",
+  "posthumous": "孝章皇帝",
+  "eras": [
+   "建初",
+   "元和",
+   "章和"
+  ],
+  "aliases": [],
+  "deeds": "延续明章之治，主持白虎观经学会议。",
+  "exam": 1
+ },
+ {
+  "id": "donghan.hedi",
+  "name": "刘肇",
+  "title": "汉和帝",
+  "temple": null,
+  "posthumous": "孝和皇帝",
+  "eras": [
+   "永元",
+   "元兴"
+  ],
+  "aliases": [],
+  "deeds": "借郑众除窦氏；蔡伦在元兴元年献纸。曾上庙号穆宗，190年撤销。",
+  "exam": 1
+ },
+ {
+  "id": "donghan.shangdi",
+  "name": "刘隆",
+  "title": "汉殇帝",
+  "temple": null,
+  "posthumous": "孝殇皇帝",
+  "eras": [
+   "延平"
+  ],
+  "aliases": [],
+  "deeds": "和帝少子，出生百余日即位，邓太后临朝。",
+  "exam": 1
+ },
+ {
+  "id": "donghan.andi",
+  "name": "刘祜",
+  "title": "汉安帝",
+  "temple": null,
+  "posthumous": "孝安皇帝",
+  "eras": [
+   "永初",
+   "元初",
+   "永宁",
+   "建光",
+   "延光"
+  ],
+  "aliases": [],
+  "deeds": "早期邓太后临朝；曾上庙号恭宗，190年撤销。",
+  "exam": 1
+ },
+ {
+  "id": "donghan.liuyi",
+  "name": "刘懿",
+  "title": "汉少帝（北乡侯）",
+  "temple": null,
+  "posthumous": null,
+  "eras": [],
+  "aliases": [],
+  "deeds": "阎太后拥立，未及另改元而病亡；延光是沿用安帝的年号。",
+  "exam": 1
+ },
+ {
+  "id": "donghan.shundi",
+  "name": "刘保",
+  "title": "汉顺帝",
+  "temple": null,
+  "posthumous": "孝顺皇帝",
+  "eras": [
+   "永建",
+   "阳嘉",
+   "永和",
+   "汉安",
+   "建康"
+  ],
+  "aliases": [],
+  "deeds": "宦官孙程等拥立；张衡制地动仪。曾上庙号敬宗，190年撤销。",
+  "exam": 1
+ },
+ {
+  "id": "donghan.chongdi",
+  "name": "刘炳",
+  "title": "汉冲帝",
+  "temple": null,
+  "posthumous": "孝冲皇帝",
+  "erasNote": "永憙亦作永嘉。",
+  "eras": [
+   "永憙"
+  ],
+  "aliases": [],
+  "deeds": "幼年在位，梁太后临朝、梁冀用事。",
+  "exam": 1
+ },
+ {
+  "id": "donghan.zhidi",
+  "name": "刘缵",
+  "title": "汉质帝",
+  "temple": null,
+  "posthumous": "孝质皇帝",
+  "eras": [
+   "本初"
+  ],
+  "aliases": [],
+  "deeds": "被梁冀拥立，《后汉书》记后被梁冀毒杀。",
+  "exam": 1
+ },
+ {
+  "id": "donghan.huandi",
+  "name": "刘志",
+  "title": "汉桓帝",
+  "temple": null,
+  "posthumous": "孝桓皇帝",
+  "eras": [
+   "建和",
+   "和平",
+   "元嘉",
+   "永兴",
+   "永寿",
+   "延熹",
+   "永康"
+  ],
+  "aliases": [],
+  "deeds": "借宦官诛梁冀；发生第一次党锢。曾上庙号威宗，190年撤销。",
+  "exam": 1
+ },
+ {
+  "id": "donghan.lingdi",
+  "name": "刘宏",
+  "title": "汉灵帝",
+  "temple": null,
+  "posthumous": "孝灵皇帝",
+  "eras": [
+   "建宁",
+   "熹平",
+   "光和",
+   "中平"
+  ],
+  "aliases": [],
+  "deeds": "发生第二次党锢；中平元年黄巾起义，后置州牧强化州权。",
+  "exam": 1
+ },
+ {
+  "id": "donghan.liubian",
+  "name": "刘辩",
+  "title": "汉少帝（弘农王）",
+  "temple": null,
+  "posthumous": "怀王（被废为弘农王后的王谥）",
+  "eras": [
+   "光熹",
+   "昭宁"
+  ],
+  "aliases": [],
+  "deeds": "何太后临朝；被董卓废为弘农王，次年遇害。光熹亦作光喜。",
+  "exam": 1
+ },
+ {
+  "id": "donghan.xiandi",
+  "name": "刘协",
+  "title": "汉献帝",
+  "temple": null,
+  "posthumous": "孝献皇帝（曹魏所谥；蜀汉另追谥孝愍皇帝）",
+  "erasNote": "189年改元永汉后旋废，复称中平六年。",
+  "eras": [
+   "永汉",
+   "初平",
+   "兴平",
+   "建安",
+   "延康"
+  ],
+  "aliases": [],
+  "deeds": "曾废永汉复称中平六年；196年迁许，220年禅位于曹丕。",
+  "exam": 2
+ },
+ {
+  "id": "wei.caopi",
+  "name": "曹丕",
+  "title": "魏文帝",
+  "temple": "高祖",
+  "posthumous": "文皇帝",
+  "eras": [
+   "黄初"
+  ],
+  "aliases": [],
+  "deeds": "代汉建魏；采用九品中正制；著《典论》。",
+  "exam": 3
+ },
+ {
+  "id": "wei.caorui",
+  "name": "曹叡",
+  "title": "魏明帝",
+  "temple": "烈祖",
+  "posthumous": "明皇帝",
+  "eras": [
+   "太和",
+   "青龙",
+   "景初"
+  ],
+  "aliases": [],
+  "deeds": "在位时魏抵御蜀汉北伐；命司马懿平辽东公孙渊。",
+  "exam": 1
+ },
+ {
+  "id": "wei.caofang",
+  "name": "曹芳",
+  "title": "魏齐王",
+  "temple": null,
+  "posthumous": "厉公（入晋后，以邵陵县公受谥）",
+  "eras": [
+   "正始",
+   "嘉平"
+  ],
+  "aliases": [],
+  "deeds": "在位期间发生高平陵之变，后为司马师所废。",
+  "exam": 1
+ },
+ {
+  "id": "wei.caomao",
+  "name": "曹髦",
+  "title": "魏高贵乡公",
+  "temple": null,
+  "posthumous": null,
+  "eras": [
+   "正元",
+   "甘露"
+  ],
+  "aliases": [],
+  "deeds": "不满司马昭专权，率近侍讨伐，出宫时被杀。",
+  "exam": 1
+ },
+ {
+  "id": "wei.caohuan",
+  "name": "曹奂",
+  "title": "魏元帝",
+  "temple": null,
+  "posthumous": "元皇帝",
+  "eras": [
+   "景元",
+   "咸熙"
+  ],
+  "aliases": [],
+  "deeds": "在位时魏灭蜀；禅位司马炎，晋封陈留王。",
+  "exam": 1
+ },
+ {
+  "id": "shu.liubei",
+  "name": "刘备",
+  "title": "蜀汉昭烈帝",
+  "temple": null,
+  "posthumous": "昭烈皇帝",
+  "eras": [
+   "章武"
+  ],
+  "aliases": [],
+  "deeds": "入据益州后在成都称帝；夷陵战败，白帝城托孤。",
+  "exam": 3
+ },
+ {
+  "id": "shu.liushan",
+  "name": "刘禅",
+  "title": "蜀汉后主",
+  "temple": null,
+  "posthumous": "思公（入晋后，以安乐公受谥）",
+  "eras": [
+   "建兴",
+   "延熙",
+   "景耀",
+   "炎兴"
+  ],
+  "aliases": [],
+  "deeds": "诸葛亮辅政并北伐；263年降魏，后封安乐公。",
+  "exam": 2
+ },
+ {
+  "id": "wu.sunquan",
+  "name": "孙权",
+  "title": "吴大帝",
+  "temple": "太祖",
+  "posthumous": "大皇帝",
+  "eras": [
+   "黄武",
+   "黄龙",
+   "嘉禾",
+   "赤乌",
+   "太元",
+   "神凤"
+  ],
+  "aliases": [],
+  "deeds": "经营江东；称帝后迁都建业；遣卫温、诸葛直赴夷洲。",
+  "exam": 3
+ },
+ {
+  "id": "wu.sunliang",
+  "name": "孙亮",
+  "title": "吴会稽王",
+  "temple": null,
+  "posthumous": null,
+  "eras": [
+   "建兴",
+   "五凤",
+   "太平"
+  ],
+  "aliases": [],
+  "deeds": "幼年即位，后为权臣孙綝所废。",
+  "exam": 1
+ },
+ {
+  "id": "wu.sunxiu",
+  "name": "孙休",
+  "title": "吴景帝",
+  "temple": null,
+  "posthumous": "景皇帝",
+  "eras": [
+   "永安"
+  ],
+  "aliases": [],
+  "deeds": "与丁奉等诛除孙綝，颁诏设置学官。",
+  "exam": 1
+ },
+ {
+  "id": "wu.sunhao",
+  "name": "孙皓",
+  "title": "吴末帝",
+  "temple": null,
+  "posthumous": null,
+  "eras": [
+   "元兴",
+   "甘露",
+   "宝鼎",
+   "建衡",
+   "凤凰",
+   "天册",
+   "天玺",
+   "天纪"
+  ],
+  "aliases": [],
+  "deeds": "吴末年在位，280年向晋军投降，封归命侯。",
+  "exam": 1
+ },
+ {
+  "id": "xijin.wudi",
+  "name": "司马炎",
+  "title": "晋武帝",
+  "temple": "世祖",
+  "posthumous": "武皇帝",
+  "eras": [
+   "泰始",
+   "咸宁",
+   "太康"
+  ],
+  "aliases": [],
+  "deeds": "代魏建晋，280年灭吴统一；分封司马氏宗王。",
+  "exam": 3
+ },
+ {
+  "id": "xijin.huidi",
+  "name": "司马衷",
+  "title": "晋惠帝",
+  "temple": null,
+  "posthumous": "孝惠皇帝",
+  "eras": [
+   "永熙",
+   "元康",
+   "永康",
+   "永宁",
+   "太安",
+   "永兴",
+   "光熙"
+  ],
+  "aliases": [],
+  "deeds": "八王之乱发生于其在位期间；曾被司马伦废，旋复位。",
+  "exam": 2
+ },
+ {
+  "id": "xijin.simalun",
+  "name": "司马伦",
+  "title": "赵王司马伦",
+  "temple": null,
+  "posthumous": null,
+  "eras": [
+   "建始"
+  ],
+  "aliases": [],
+  "deeds": "废惠帝自立，数月后败亡；不计入西晋四位正统皇帝。",
+  "exam": 1
+ },
+ {
+  "id": "xijin.huaidi",
+  "name": "司马炽",
+  "title": "晋怀帝",
+  "temple": null,
+  "posthumous": "孝怀皇帝",
+  "eras": [
+   "永嘉"
+  ],
+  "aliases": [],
+  "deeds": "永嘉之乱中洛阳失陷，被汉赵军俘获，后在平阳遇害。",
+  "exam": 1
+ },
+ {
+  "id": "xijin.mindi",
+  "name": "司马邺",
+  "title": "晋愍帝",
+  "temple": null,
+  "posthumous": "孝愍皇帝",
+  "eras": [
+   "建兴"
+  ],
+  "aliases": [],
+  "deeds": "在长安即位，316年向汉赵军出降，西晋亡；后遇害。",
+  "exam": 1
+ },
+ {
+  "id": "dongjin.yuandi",
+  "name": "司马睿",
+  "title": "晋元帝",
+  "temple": "中宗",
+  "posthumous": "元皇帝",
+  "eras": [
+   "建武",
+   "太兴",
+   "永昌"
+  ],
+  "aliases": [],
+  "deeds": "依托王导等士族经营江南，在建康重建晋廷。",
+  "exam": 2
+ },
+ {
+  "id": "dongjin.mingdi",
+  "name": "司马绍",
+  "title": "晋明帝",
+  "temple": "肃祖",
+  "posthumous": "明皇帝",
+  "eras": [
+   "太宁"
+  ],
+  "aliases": [],
+  "deeds": "任用王导、温峤等，平定王敦之乱。",
+  "exam": 1
+ },
+ {
+  "id": "dongjin.chengdi",
+  "name": "司马衍",
+  "title": "晋成帝",
+  "temple": "显宗",
+  "posthumous": "成皇帝",
+  "eras": [
+   "咸和",
+   "咸康"
+  ],
+  "aliases": [],
+  "deeds": "幼年即位；苏峻一度攻陷建康，后由陶侃、温峤等平乱。",
+  "exam": 1
+ },
+ {
+  "id": "dongjin.kangdi",
+  "name": "司马岳",
+  "title": "晋康帝",
+  "temple": null,
+  "posthumous": "康皇帝",
+  "eras": [
+   "建元"
+  ],
+  "aliases": [],
+  "deeds": "成帝之弟，继位后由庾冰、何充等重臣辅政。",
+  "exam": 1
+ },
+ {
+  "id": "dongjin.mudi",
+  "name": "司马聃",
+  "title": "晋穆帝",
+  "temple": "孝宗",
+  "posthumous": "穆皇帝",
+  "eras": [
+   "永和",
+   "升平"
+  ],
+  "aliases": [],
+  "deeds": "年幼即位；在位时桓温灭成汉并北伐，发生兰亭雅集。",
+  "exam": 1
+ },
+ {
+  "id": "dongjin.aidi",
+  "name": "司马丕",
+  "title": "晋哀帝",
+  "temple": null,
+  "posthumous": "哀皇帝",
+  "eras": [
+   "隆和",
+   "兴宁"
+  ],
+  "aliases": [],
+  "deeds": "在位时推行庚戌土断；服食丹药致病。",
+  "exam": 1
+ },
+ {
+  "id": "dongjin.feidi",
+  "name": "司马奕",
+  "title": "晋废帝（海西公）",
+  "temple": null,
+  "posthumous": null,
+  "eras": [
+   "太和"
+  ],
+  "aliases": [],
+  "deeds": "在位时桓温北伐前燕失利，随后被桓温废黜。",
+  "exam": 1
+ },
+ {
+  "id": "dongjin.jianwendi",
+  "name": "司马昱",
+  "title": "晋简文帝",
+  "temple": "太宗",
+  "posthumous": "简文皇帝",
+  "eras": [
+   "咸安"
+  ],
+  "aliases": [],
+  "deeds": "桓温废司马奕后拥立；在位不足两年。",
+  "exam": 1
+ },
+ {
+  "id": "dongjin.xiaowudi",
+  "name": "司马曜",
+  "title": "晋孝武帝",
+  "temple": "烈宗",
+  "posthumous": "孝武皇帝",
+  "eras": [
+   "宁康",
+   "太元"
+  ],
+  "aliases": [],
+  "deeds": "在位时任用谢安等，383年东晋获淝水之战胜利。",
+  "exam": 1
+ },
+ {
+  "id": "dongjin.andi",
+  "name": "司马德宗",
+  "title": "晋安帝",
+  "temple": null,
+  "posthumous": "安皇帝",
+  "eras": [
+   "隆安",
+   "元兴",
+   "义熙"
+  ],
+  "aliases": [],
+  "deeds": "桓玄篡晋后被废；刘裕等起兵恢复晋廷，其后刘裕掌权。",
+  "exam": 1
+ },
+ {
+  "id": "dongjin.huanxuan",
+  "name": "桓玄",
+  "title": "桓玄（楚）",
+  "temple": null,
+  "posthumous": null,
+  "eras": [
+   "永始"
+  ],
+  "aliases": [],
+  "deeds": "404年篡晋称楚帝，刘裕起兵后败死。",
+  "exam": 1
+ },
+ {
+  "id": "dongjin.gongdi",
+  "name": "司马德文",
+  "title": "晋恭帝",
+  "temple": null,
+  "posthumous": "恭皇帝",
+  "eras": [
+   "元熙"
+  ],
+  "aliases": [],
+  "deeds": "420年禅位刘裕，东晋结束，南朝刘宋建立。",
+  "exam": 1
+ },
+ {
+  "id": "song5.wudi",
+  "name": "刘裕",
+  "title": "宋武帝",
+  "temple": "高祖",
+  "posthumous": "武皇帝",
+  "eras": [
+   "永初"
+  ],
+  "aliases": [],
+  "deeds": "代晋建立刘宋，开南朝宋、齐、梁、陈更替之始。",
+  "exam": 2
+ },
+ {
+  "id": "song5.shaodi",
+  "name": "刘义符",
+  "title": "宋少帝",
+  "temple": null,
+  "posthumous": null,
+  "eras": [
+   "景平"
+  ],
+  "aliases": [
+   "营阳王"
+  ],
+  "deeds": "即位两年被徐羡之等废杀。",
+  "exam": 1
+ },
+ {
+  "id": "song5.wendi",
+  "name": "刘义隆",
+  "title": "宋文帝",
+  "temple": "太祖",
+  "posthumous": "文皇帝",
+  "eras": [
+   "元嘉"
+  ],
+  "aliases": [],
+  "deeds": "在位前期有‘元嘉之治’，多次北伐北魏未能持久。",
+  "exam": 1
+ },
+ {
+  "id": "song5.liushao",
+  "name": "刘劭",
+  "title": "元凶刘劭",
+  "temple": null,
+  "posthumous": null,
+  "eras": [
+   "太初"
+  ],
+  "aliases": [],
+  "deeds": "弑父文帝自立，三月后兵败被杀，史称“元凶”。",
+  "exam": 1
+ },
+ {
+  "id": "song5.xiaowudi",
+  "name": "刘骏",
+  "title": "宋孝武帝",
+  "temple": "世祖",
+  "posthumous": "孝武皇帝",
+  "eras": [
+   "孝建",
+   "大明"
+  ],
+  "aliases": [],
+  "deeds": "平定刘劭之乱即位；强化皇权，削弱宗室。",
+  "exam": 1
+ },
+ {
+  "id": "song5.qianfeidi",
+  "name": "刘子业",
+  "title": "宋前废帝",
+  "temple": null,
+  "posthumous": null,
+  "eras": [
+   "永光",
+   "景和"
+  ],
+  "aliases": [],
+  "deeds": "在位一年多，暴虐被弑。",
+  "exam": 1
+ },
+ {
+  "id": "song5.mingdi",
+  "name": "刘彧",
+  "title": "宋明帝",
+  "temple": "太宗",
+  "posthumous": "明皇帝",
+  "eras": [
+   "泰始",
+   "泰豫"
+  ],
+  "aliases": [],
+  "deeds": "在位时大杀宗室，北方淮北之地入北魏。",
+  "exam": 1
+ },
+ {
+  "id": "song5.houfeidi",
+  "name": "刘昱",
+  "title": "宋后废帝",
+  "temple": null,
+  "posthumous": null,
+  "eras": [
+   "元徽"
+  ],
+  "aliases": [
+   "苍梧王"
+  ],
+  "deeds": "少年即位，后被萧道成指使杀害。",
+  "exam": 1
+ },
+ {
+  "id": "song5.shundi",
+  "name": "刘準",
+  "title": "宋顺帝",
+  "temple": null,
+  "posthumous": "顺皇帝",
+  "eras": [
+   "昇明"
+  ],
+  "aliases": [],
+  "deeds": "萧道成所立，479年禅位，刘宋亡。",
+  "exam": 1
+ },
+ {
+  "id": "qi5.gaodi",
+  "name": "萧道成",
+  "title": "齐高帝",
+  "temple": "太祖",
+  "posthumous": "高皇帝",
+  "eras": [
+   "建元"
+  ],
+  "aliases": [],
+  "deeds": "取代刘宋，建立南朝齐。",
+  "exam": 1
+ },
+ {
+  "id": "qi5.wudi",
+  "name": "萧赜",
+  "title": "齐武帝",
+  "temple": "世祖",
+  "posthumous": "武皇帝",
+  "eras": [
+   "永明"
+  ],
+  "aliases": [],
+  "deeds": "在位十一年，史称“永明之治”。",
+  "exam": 1
+ },
+ {
+  "id": "qi5.yulinwang",
+  "name": "萧昭业",
+  "title": "齐郁林王",
+  "temple": null,
+  "posthumous": null,
+  "eras": [
+   "隆昌"
+  ],
+  "aliases": [],
+  "deeds": "即位次年被萧鸾所杀。",
+  "exam": 1
+ },
+ {
+  "id": "qi5.hailingwang",
+  "name": "萧昭文",
+  "title": "齐海陵王",
+  "temple": null,
+  "posthumous": null,
+  "eras": [
+   "延兴"
+  ],
+  "aliases": [],
+  "deeds": "萧鸾所立，数月后被废杀。",
+  "exam": 1
+ },
+ {
+  "id": "qi5.mingdi",
+  "name": "萧鸾",
+  "title": "齐明帝",
+  "temple": "高宗",
+  "posthumous": "明皇帝",
+  "eras": [
+   "建武",
+   "永泰"
+  ],
+  "aliases": [],
+  "deeds": "杀郁林王、海陵王自立，诛高帝、武帝子孙。",
+  "exam": 1
+ },
+ {
+  "id": "qi5.donghunhou",
+  "name": "萧宝卷",
+  "title": "齐东昏侯",
+  "temple": null,
+  "posthumous": null,
+  "eras": [
+   "永元"
+  ],
+  "aliases": [],
+  "deeds": "昏乱滥杀，萧衍兵围建康时被杀。",
+  "exam": 1
+ },
+ {
+  "id": "qi5.hedi",
+  "name": "萧宝融",
+  "title": "齐和帝",
+  "temple": null,
+  "posthumous": "和皇帝",
+  "eras": [
+   "中兴"
+  ],
+  "aliases": [],
+  "deeds": "萧衍等在江陵拥立，502年禅位，南齐亡。",
+  "exam": 1
+ },
+ {
+  "id": "liang.wudi",
+  "name": "萧衍",
+  "title": "梁武帝",
+  "temple": "高祖",
+  "posthumous": "武皇帝",
+  "eras": [
+   "天监",
+   "普通",
+   "大通",
+   "中大通",
+   "大同",
+   "中大同",
+   "太清"
+  ],
+  "aliases": [],
+  "deeds": "代齐建梁；崇佛，数次舍身同泰寺；侯景围台城后去世。",
+  "exam": 2
+ },
+ {
+  "id": "liang.jianwendi",
+  "name": "萧纲",
+  "title": "梁简文帝",
+  "temple": "太宗",
+  "posthumous": "简文皇帝",
+  "eras": [
+   "大宝"
+  ],
+  "aliases": [],
+  "deeds": "侯景之乱中即位，受侯景控制，后被杀；宫体诗代表。",
+  "exam": 1
+ },
+ {
+  "id": "liang.xiaodong",
+  "name": "萧栋",
+  "title": "豫章王萧栋",
+  "temple": null,
+  "posthumous": null,
+  "eras": [
+   "天正"
+  ],
+  "aliases": [
+   "豫章王"
+  ],
+  "deeds": "侯景所立，三月后禅位侯景。",
+  "exam": 1
+ },
+ {
+  "id": "liang.houjing",
+  "name": "侯景",
+  "title": "侯景（汉）",
+  "temple": null,
+  "posthumous": null,
+  "eras": [
+   "太始"
+  ],
+  "aliases": [],
+  "deeds": "东魏降将，叛梁围台城，自立为汉帝，552年败死。",
+  "exam": 2
+ },
+ {
+  "id": "liang.xiaoji",
+  "name": "萧纪",
+  "title": "武陵王萧纪",
+  "temple": null,
+  "posthumous": null,
+  "eras": [
+   "天正"
+  ],
+  "aliases": [],
+  "deeds": "梁武帝第八子，在益州称帝，东下与元帝争位失败。",
+  "exam": 1
+ },
+ {
+  "id": "liang.yuandi",
+  "name": "萧绎",
+  "title": "梁元帝",
+  "temple": "世祖",
+  "posthumous": "孝元皇帝",
+  "eras": [
+   "承圣"
+  ],
+  "aliases": [],
+  "deeds": "在江陵即位；554年西魏破江陵，焚书十四万卷后被杀。",
+  "exam": 1
+ },
+ {
+  "id": "liang.xiaoyuanming",
+  "name": "萧渊明",
+  "title": "贞阳侯萧渊明",
+  "temple": null,
+  "posthumous": null,
+  "eras": [
+   "天成"
+  ],
+  "aliases": [],
+  "deeds": "北齐护送入建康称帝，数月后被陈霸先所废。",
+  "exam": 1
+ },
+ {
+  "id": "liang.jingdi",
+  "name": "萧方智",
+  "title": "梁敬帝",
+  "temple": null,
+  "posthumous": "敬皇帝",
+  "eras": [
+   "绍泰",
+   "太平"
+  ],
+  "aliases": [],
+  "deeds": "陈霸先所立，557年禅位，梁亡。",
+  "exam": 1
+ },
+ {
+  "id": "chen.wudi",
+  "name": "陈霸先",
+  "title": "陈武帝",
+  "temple": "高祖",
+  "posthumous": "武皇帝",
+  "eras": [
+   "永定"
+  ],
+  "aliases": [],
+  "deeds": "参与平定侯景之乱，后代梁建立陈朝。",
+  "exam": 1
+ },
+ {
+  "id": "chen.wendi",
+  "name": "陈蒨",
+  "title": "陈文帝",
+  "temple": "世祖",
+  "posthumous": "文皇帝",
+  "eras": [
+   "天嘉",
+   "天康"
+  ],
+  "aliases": [],
+  "deeds": "整顿吏治，恢复江南经济。",
+  "exam": 1
+ },
+ {
+  "id": "chen.feidi",
+  "name": "陈伯宗",
+  "title": "陈废帝",
+  "temple": null,
+  "posthumous": null,
+  "eras": [
+   "光大"
+  ],
+  "aliases": [
+   "临海王"
+  ],
+  "deeds": "即位两年被叔父陈顼所废。",
+  "exam": 1
+ },
+ {
+  "id": "chen.xuandi",
+  "name": "陈顼",
+  "title": "陈宣帝",
+  "temple": "高宗",
+  "posthumous": "孝宣皇帝",
+  "eras": [
+   "太建"
+  ],
+  "aliases": [],
+  "deeds": "北伐夺得淮南，后又失于北周。",
+  "exam": 1
+ },
+ {
+  "id": "chen.houzhu",
+  "name": "陈叔宝",
+  "title": "陈后主",
+  "temple": null,
+  "posthumous": "炀（隋追赠长城县公后谥）",
+  "eras": [
+   "至德",
+   "祯明"
+  ],
+  "aliases": [],
+  "deeds": "南朝陈末帝；589年隋军攻入建康后被俘。",
+  "exam": 2
+ },
+ {
+  "id": "beiwei.daowu",
+  "name": "拓跋珪",
+  "title": "北魏道武帝",
+  "temple": "太祖",
+  "posthumous": "道武皇帝",
+  "eras": [
+   "登国",
+   "皇始",
+   "天兴",
+   "天赐"
+  ],
+  "aliases": [],
+  "deeds": "386年建立北魏，398年迁都平城并称帝。",
+  "exam": 2
+ },
+ {
+  "id": "beiwei.mingyuan",
+  "name": "拓跋嗣",
+  "title": "北魏明元帝",
+  "temple": "太宗",
+  "posthumous": "明元皇帝",
+  "eras": [
+   "永兴",
+   "神瑞",
+   "泰常"
+  ],
+  "aliases": [],
+  "deeds": "道武帝之子，攻取刘宋河南之地。",
+  "exam": 1
+ },
+ {
+  "id": "beiwei.taiwu",
+  "name": "拓跋焘",
+  "title": "北魏太武帝",
+  "temple": "世祖",
+  "posthumous": "太武皇帝",
+  "eras": [
+   "始光",
+   "神䴥",
+   "延和",
+   "太延",
+   "太平真君",
+   "正平"
+  ],
+  "aliases": [],
+  "deeds": "439年灭北凉、统一北方；在位时曾大举禁毁佛教。",
+  "exam": 1
+ },
+ {
+  "id": "beiwei.tuobayu",
+  "name": "拓跋余",
+  "title": "南安王拓跋余",
+  "temple": null,
+  "posthumous": null,
+  "eras": [
+   "承平"
+  ],
+  "aliases": [],
+  "deeds": "宗爱杀太武帝后所立，同年又被宗爱所杀。",
+  "exam": 1
+ },
+ {
+  "id": "beiwei.wencheng",
+  "name": "拓跋濬",
+  "title": "北魏文成帝",
+  "temple": "高宗",
+  "posthumous": "文成皇帝",
+  "eras": [
+   "兴安",
+   "兴光",
+   "太安",
+   "和平"
+  ],
+  "aliases": [],
+  "deeds": "恢复佛教，开凿云冈石窟（昙曜五窟）。",
+  "exam": 2
+ },
+ {
+  "id": "beiwei.xianwen",
+  "name": "拓跋弘",
+  "title": "北魏献文帝",
+  "temple": "显祖",
+  "posthumous": "献文皇帝",
+  "eras": [
+   "天安",
+   "皇兴"
+  ],
+  "aliases": [],
+  "deeds": "471年传位孝文帝，为太上皇帝。",
+  "exam": 1
+ },
+ {
+  "id": "beiwei.xiaowen",
+  "name": "元宏",
+  "title": "北魏孝文帝",
+  "temple": "高祖",
+  "posthumous": "孝文皇帝",
+  "eras": [
+   "延兴",
+   "承明",
+   "太和"
+  ],
+  "aliases": [
+   "拓跋宏"
+  ],
+  "deeds": "推行均田制、三长制；494年迁都洛阳，改汉姓、禁胡服胡语。",
+  "exam": 3
+ },
+ {
+  "id": "beiwei.xuanwu",
+  "name": "元恪",
+  "title": "北魏宣武帝",
+  "temple": "世宗",
+  "posthumous": "宣武皇帝",
+  "eras": [
+   "景明",
+   "正始",
+   "永平",
+   "延昌"
+  ],
+  "aliases": [],
+  "deeds": "在位时开凿龙门石窟宾阳洞等。",
+  "exam": 1
+ },
+ {
+  "id": "beiwei.xiaoming",
+  "name": "元诩",
+  "title": "北魏孝明帝",
+  "temple": "肃宗",
+  "posthumous": "孝明皇帝",
+  "eras": [
+   "熙平",
+   "神龟",
+   "正光",
+   "孝昌",
+   "武泰"
+  ],
+  "aliases": [],
+  "deeds": "胡太后临朝；六镇起义爆发；与胡太后冲突后暴卒。",
+  "exam": 1
+ },
+ {
+  "id": "beiwei.yuanguniang",
+  "name": "元姑娘",
+  "title": "元姑娘",
+  "temple": null,
+  "posthumous": null,
+  "eras": [],
+  "aliases": [],
+  "deeds": "胡太后在孝明帝死后先立其女，诈称皇子，次日改立元钊。",
+  "exam": 1
+ },
+ {
+  "id": "beiwei.yuanzhao",
+  "name": "元钊",
+  "title": "北魏幼主",
+  "temple": null,
+  "posthumous": null,
+  "eras": [],
+  "aliases": [
+   "幼主"
+  ],
+  "deeds": "三岁被胡太后所立；河阴之变时被尔朱荣沉于黄河。",
+  "exam": 1
+ },
+ {
+  "id": "beiwei.xiaozhuang",
+  "name": "元子攸",
+  "title": "北魏孝庄帝",
+  "temple": "敬宗",
+  "posthumous": "孝庄皇帝",
+  "eras": [
+   "建义",
+   "永安"
+  ],
+  "aliases": [],
+  "deeds": "尔朱荣所立；530年手刃尔朱荣，同年被尔朱兆所弑。",
+  "exam": 1
+ },
+ {
+  "id": "beiwei.yuanye",
+  "name": "元晔",
+  "title": "长广王元晔",
+  "temple": null,
+  "posthumous": null,
+  "eras": [
+   "建明"
+  ],
+  "aliases": [],
+  "deeds": "尔朱兆等在晋阳拥立，次年被废。",
+  "exam": 1
+ },
+ {
+  "id": "beiwei.jiemin",
+  "name": "元恭",
+  "title": "北魏节闵帝",
+  "temple": null,
+  "posthumous": "节闵皇帝",
+  "eras": [
+   "普泰"
+  ],
+  "aliases": [
+   "前废帝"
+  ],
+  "deeds": "尔朱世隆所立，被高欢所废。",
+  "exam": 1
+ },
+ {
+  "id": "beiwei.yuanlang",
+  "name": "元朗",
+  "title": "安定王元朗",
+  "temple": null,
+  "posthumous": null,
+  "eras": [
+   "中兴"
+  ],
+  "aliases": [
+   "后废帝",
+   "安定王"
+  ],
+  "deeds": "高欢在信都所立，次年被废。",
+  "exam": 1
+ },
+ {
+  "id": "beiwei.xiaowu",
+  "name": "元修",
+  "title": "北魏孝武帝",
+  "temple": null,
+  "posthumous": "孝武皇帝",
+  "eras": [
+   "太昌",
+   "永兴",
+   "永熙"
+  ],
+  "aliases": [
+   "出帝"
+  ],
+  "deeds": "高欢所立，534年西奔长安投宇文泰，北魏分裂。",
+  "exam": 1
+ },
+ {
+  "id": "dongwei.xiaojing",
+  "name": "元善见",
+  "title": "东魏孝静帝",
+  "temple": null,
+  "posthumous": "孝静皇帝",
+  "eras": [
+   "天平",
+   "元象",
+   "兴和",
+   "武定"
+  ],
+  "aliases": [],
+  "deeds": "由高欢拥立，东魏都邺；后禅位高洋。",
+  "exam": 1
+ },
+ {
+  "id": "xiwei.wendi",
+  "name": "元宝炬",
+  "title": "西魏文帝",
+  "temple": null,
+  "posthumous": "文皇帝",
+  "eras": [
+   "大统"
+  ],
+  "aliases": [],
+  "deeds": "由宇文泰等拥立，西魏都长安，宇文泰掌军政。",
+  "exam": 1
+ },
+ {
+  "id": "xiwei.feidi",
+  "name": "元钦",
+  "title": "西魏废帝",
+  "temple": null,
+  "posthumous": null,
+  "eras": [],
+  "aliases": [],
+  "deeds": "不立年号；谋诛宇文泰，事泄被废。",
+  "exam": 1
+ },
+ {
+  "id": "xiwei.gongdi",
+  "name": "元廓",
+  "title": "西魏恭帝",
+  "temple": null,
+  "posthumous": "恭皇帝",
+  "eras": [],
+  "aliases": [],
+  "deeds": "不立年号；禅位宇文觉，西魏亡。",
+  "exam": 1
+ },
+ {
+  "id": "beiqi.wenxuan",
+  "name": "高洋",
+  "title": "北齐文宣帝",
+  "temple": "显祖",
+  "posthumous": "文宣皇帝（通用）",
+  "eras": [
+   "天保"
+  ],
+  "aliases": [],
+  "deeds": "代东魏建北齐，都邺；身后庙谥几经改易，终为显祖文宣皇帝。",
+  "exam": 1
+ },
+ {
+  "id": "beiqi.feidi",
+  "name": "高殷",
+  "title": "北齐废帝",
+  "temple": null,
+  "posthumous": null,
+  "eras": [
+   "乾明"
+  ],
+  "aliases": [],
+  "deeds": "即位次年被叔父高演所废。",
+  "exam": 1
+ },
+ {
+  "id": "beiqi.xiaozhao",
+  "name": "高演",
+  "title": "北齐孝昭帝",
+  "temple": "肃宗",
+  "posthumous": "孝昭皇帝",
+  "eras": [
+   "皇建"
+  ],
+  "aliases": [],
+  "deeds": "废高殷自立，在位一年余坠马而卒。",
+  "exam": 1
+ },
+ {
+  "id": "beiqi.wucheng",
+  "name": "高湛",
+  "title": "北齐武成帝",
+  "temple": "世祖",
+  "posthumous": "武成皇帝",
+  "eras": [
+   "太宁",
+   "河清"
+  ],
+  "aliases": [],
+  "deeds": "565年传位后主，为太上皇帝。",
+  "exam": 1
+ },
+ {
+  "id": "beiqi.houzhu",
+  "name": "高纬",
+  "title": "北齐后主",
+  "temple": null,
+  "posthumous": null,
+  "eras": [
+   "天统",
+   "武平",
+   "隆化"
+  ],
+  "aliases": [],
+  "deeds": "宠信佞幸，杀斛律光，北齐衰亡。",
+  "exam": 1
+ },
+ {
+  "id": "beiqi.youzhu",
+  "name": "高恒",
+  "title": "北齐幼主",
+  "temple": null,
+  "posthumous": null,
+  "eras": [
+   "承光"
+  ],
+  "aliases": [],
+  "deeds": "受禅不足一月，被北周俘获。",
+  "exam": 1
+ },
+ {
+  "id": "beizhou.xiaomin",
+  "name": "宇文觉",
+  "title": "北周孝闵帝",
+  "temple": null,
+  "posthumous": "孝闵皇帝（追尊）",
+  "eras": [],
+  "aliases": [],
+  "deeds": "代西魏建北周；以天王名义即位，旋被宇文护废黜。",
+  "exam": 1
+ },
+ {
+  "id": "beizhou.mingdi",
+  "name": "宇文毓",
+  "title": "北周明帝",
+  "temple": "世宗",
+  "posthumous": "明皇帝",
+  "eras": [
+   "武成"
+  ],
+  "aliases": [],
+  "deeds": "559年改称皇帝，被宇文护毒杀。",
+  "exam": 1
+ },
+ {
+  "id": "beizhou.wudi",
+  "name": "宇文邕",
+  "title": "北周武帝",
+  "temple": "高祖",
+  "posthumous": "武皇帝",
+  "eras": [
+   "保定",
+   "天和",
+   "建德",
+   "宣政"
+  ],
+  "aliases": [],
+  "deeds": "诛宇文护，施行灭佛措施；577年灭北齐、统一北方。",
+  "exam": 2
+ },
+ {
+  "id": "beizhou.xuandi",
+  "name": "宇文赟",
+  "title": "北周宣帝",
+  "temple": null,
+  "posthumous": "宣皇帝",
+  "eras": [
+   "大成"
+  ],
+  "aliases": [],
+  "deeds": "579年传位静帝，自称天元皇帝。",
+  "exam": 1
+ },
+ {
+  "id": "beizhou.jingdi",
+  "name": "宇文阐",
+  "title": "北周静帝",
+  "temple": null,
+  "posthumous": "静皇帝",
+  "eras": [
+   "大象",
+   "大定"
+  ],
+  "aliases": [],
+  "deeds": "杨坚辅政，581年禅位，北周亡。",
+  "exam": 1
+ },
+ {
+  "id": "sui.wendi",
+  "name": "杨坚",
+  "title": "隋文帝",
+  "temple": "高祖",
+  "posthumous": "文皇帝",
+  "eras": [
+   "开皇",
+   "仁寿"
+  ],
+  "aliases": [],
+  "deeds": "代北周建隋，589年灭陈；开皇之治；整官制、修律令。",
+  "exam": 3
+ },
+ {
+  "id": "sui.yangdi",
+  "name": "杨广",
+  "title": "隋炀帝",
+  "temple": "世祖",
+  "posthumous": "炀皇帝（唐所谥；杨侗上庙号世祖，谥明皇帝）",
+  "eras": [
+   "大业"
+  ],
+  "aliases": [],
+  "deeds": "营建东都、修运河；科举传统以其设进士科；三征高句丽，死于江都之变。",
+  "exam": 3
+ },
+ {
+  "id": "sui.yangyou",
+  "name": "杨侑",
+  "title": "隋恭帝",
+  "temple": null,
+  "posthumous": "恭皇帝",
+  "eras": [
+   "义宁"
+  ],
+  "aliases": [],
+  "deeds": "李渊入长安后拥立；618年禅位李渊。",
+  "exam": 1
+ },
+ {
+  "id": "sui.yanghao",
+  "name": "杨浩",
+  "title": "秦王杨浩",
+  "temple": null,
+  "posthumous": null,
+  "erasNote": "沿用炀帝大业年号。",
+  "eras": [
+   "大业"
+  ],
+  "aliases": [],
+  "deeds": "宇文化及弑炀帝后拥其为帝，沿用大业；后被宇文化及杀害。",
+  "exam": 1
+ },
+ {
+  "id": "sui.yangtong",
+  "name": "杨侗",
+  "title": "皇泰主",
+  "temple": null,
+  "posthumous": "恭皇帝（王世充所谥）",
+  "eras": [
+   "皇泰"
+  ],
+  "aliases": [],
+  "deeds": "炀帝遇弑后由东都群臣拥立，后被王世充废杀。",
+  "exam": 1
+ },
+ {
+  "id": "tang.gaozu",
+  "name": "李渊",
+  "title": "唐高祖",
+  "temple": "高祖",
+  "posthumous": "太武皇帝（初谥）",
+  "eras": [
+   "武德"
+  ],
+  "aliases": [],
+  "deeds": "由太原起兵入长安，受杨侑禅建唐，逐步平定各地割据。",
+  "exam": 3
+ },
+ {
+  "id": "tang.taizong",
+  "name": "李世民",
+  "title": "唐太宗",
+  "temple": "太宗",
+  "posthumous": "文皇帝（初谥）",
+  "eras": [
+   "贞观"
+  ],
+  "aliases": [],
+  "deeds": "玄武门之变后即位；纳谏用贤、开贞观之治。",
+  "exam": 3
+ },
+ {
+  "id": "tang.gaozong",
+  "name": "李治",
+  "title": "唐高宗",
+  "temple": "高宗",
+  "posthumous": "天皇大帝（初谥）",
+  "eras": [
+   "永徽",
+   "显庆",
+   "龙朔",
+   "麟德",
+   "乾封",
+   "总章",
+   "咸亨",
+   "上元",
+   "仪凤",
+   "调露",
+   "永隆",
+   "开耀",
+   "永淳",
+   "弘道"
+  ],
+  "aliases": [],
+  "deeds": "永徽修律疏；在位时唐灭西突厥汗国、高句丽；武后参政。",
+  "exam": 2
+ },
+ {
+  "id": "tang.zhongzong",
+  "name": "李显",
+  "title": "唐中宗",
+  "temple": "中宗",
+  "posthumous": "孝和皇帝（初谥）",
+  "eras": [
+   "嗣圣",
+   "神龙",
+   "景龙"
+  ],
+  "aliases": [],
+  "deeds": "初即位旋为武后所废；神龙政变后复位，恢复唐号。",
+  "exam": 1
+ },
+ {
+  "id": "tang.ruizong",
+  "name": "李旦",
+  "title": "唐睿宗",
+  "temple": "睿宗",
+  "posthumous": "玄真大圣大兴孝皇帝（终谥）",
+  "erasNote": "684—690年武太后临朝称制时的光宅、垂拱、永昌、载初也在睿宗名下。",
+  "eras": [
+   "文明",
+   "景云",
+   "太极",
+   "延和"
+  ],
+  "aliases": [],
+  "deeds": "初立时武后掌政；唐隆政变后复位，后传位李隆基。",
+  "exam": 1
+ },
+ {
+  "id": "wuzhou.wuzetian",
+  "name": "武曌",
+  "title": "武则天",
+  "temple": null,
+  "posthumous": "则天大圣皇后（遗制所称，后改谥）",
+  "erasNote": "神龙元年正月改元后，同月神龙政变退位。",
+  "eras": [
+   "天授",
+   "如意",
+   "长寿",
+   "延载",
+   "证圣",
+   "天册万岁",
+   "万岁登封",
+   "万岁通天",
+   "神功",
+   "圣历",
+   "久视",
+   "大足",
+   "长安",
+   "神龙"
+  ],
+  "aliases": [
+   "武曌",
+   "则天大圣皇帝"
+  ],
+  "deeds": "称帝改唐为周，建都神都；此前亲策贡士，称帝后设武举。",
+  "exam": 3
+ },
+ {
+  "id": "tang.chongmao",
+  "name": "李重茂",
+  "title": "唐少帝",
+  "temple": null,
+  "posthumous": "殇皇帝",
+  "eras": [
+   "唐隆"
+  ],
+  "aliases": [
+   "殇帝",
+   "温王"
+  ],
+  "deeds": "中宗死后被拥立；唐隆政变后让位于睿宗。",
+  "exam": 1
+ },
+ {
+  "id": "tang.xuanzong",
+  "name": "李隆基",
+  "title": "唐玄宗",
+  "temple": "玄宗",
+  "posthumous": "至道大圣大明孝皇帝",
+  "eras": [
+   "先天",
+   "开元",
+   "天宝"
+  ],
+  "aliases": [],
+  "deeds": "开元盛世；天宝末安史之乱爆发，入蜀后成为太上皇。",
+  "exam": 3
+ },
+ {
+  "id": "tang.suzong",
+  "name": "李亨",
+  "title": "唐肃宗",
+  "temple": "肃宗",
+  "posthumous": "文明武德大圣大宣孝皇帝",
+  "eras": [
+   "至德",
+   "乾元",
+   "上元",
+   "宝应"
+  ],
+  "aliases": [],
+  "deeds": "安史之乱中在灵武即位；任郭子仪等收复长安、洛阳。",
+  "exam": 1
+ },
+ {
+  "id": "tang.daizong",
+  "name": "李豫",
+  "title": "唐代宗",
+  "temple": "代宗",
+  "posthumous": "睿文孝武皇帝",
+  "erasNote": "宝应为肃宗临终所改，代宗沿用。",
+  "eras": [
+   "宝应",
+   "广德",
+   "永泰",
+   "大历"
+  ],
+  "aliases": [],
+  "deeds": "在位初安史之乱结束；吐蕃一度攻入长安。",
+  "exam": 1
+ },
+ {
+  "id": "tang.dezong",
+  "name": "李适",
+  "title": "唐德宗",
+  "temple": "德宗",
+  "posthumous": "神武孝文皇帝",
+  "eras": [
+   "建中",
+   "兴元",
+   "贞元"
+  ],
+  "aliases": [],
+  "deeds": "780年用杨炎行两税法；泾原兵变中一度出奔。",
+  "exam": 1
+ },
+ {
+  "id": "tang.shunzong",
+  "name": "李诵",
+  "title": "唐顺宗",
+  "temple": "顺宗",
+  "posthumous": "至德大圣大安孝皇帝",
+  "eras": [
+   "永贞"
+  ],
+  "aliases": [],
+  "deeds": "任用王叔文等推行改革，旋即内禅。",
+  "exam": 1
+ },
+ {
+  "id": "tang.xianzong",
+  "name": "李纯",
+  "title": "唐宪宗",
+  "temple": "宪宗",
+  "posthumous": "圣神章武孝皇帝",
+  "eras": [
+   "元和"
+  ],
+  "aliases": [],
+  "deeds": "平定淮西等藩镇，史称元和中兴；韩愈谏迎佛骨。",
+  "exam": 2
+ },
+ {
+  "id": "tang.muzong",
+  "name": "李恒",
+  "title": "唐穆宗",
+  "temple": "穆宗",
+  "posthumous": "睿圣文惠孝皇帝",
+  "eras": [
+   "长庆"
+  ],
+  "aliases": [],
+  "deeds": "河朔藩镇再叛；在位时唐蕃长庆会盟。",
+  "exam": 1
+ },
+ {
+  "id": "tang.jingzong",
+  "name": "李湛",
+  "title": "唐敬宗",
+  "temple": "敬宗",
+  "posthumous": "睿武昭愍孝皇帝",
+  "eras": [
+   "宝历"
+  ],
+  "aliases": [],
+  "deeds": "少年即位，终为宦官等所杀。",
+  "exam": 1
+ },
+ {
+  "id": "tang.wenzong",
+  "name": "李昂",
+  "title": "唐文宗",
+  "temple": "文宗",
+  "posthumous": "元圣昭献孝皇帝",
+  "eras": [
+   "大和",
+   "开成"
+  ],
+  "aliases": [],
+  "deeds": "谋除宦官势力，835年甘露之变失败。",
+  "exam": 1
+ },
+ {
+  "id": "tang.wuzong",
+  "name": "李炎",
+  "title": "唐武宗",
+  "temple": "武宗",
+  "posthumous": "至道昭肃孝皇帝",
+  "eras": [
+   "会昌"
+  ],
+  "aliases": [],
+  "deeds": "会昌灭佛；任李德裕处理藩镇等军政事务。",
+  "exam": 2
+ },
+ {
+  "id": "tang.xuanzong2",
+  "name": "李忱",
+  "title": "唐宣宗",
+  "temple": "宣宗",
+  "posthumous": "圣武献文孝皇帝",
+  "eras": [
+   "大中"
+  ],
+  "aliases": [],
+  "deeds": "即位后恢复部分佛教寺院；在位时张议潮归唐、经略河西。",
+  "exam": 1
+ },
+ {
+  "id": "tang.yizong",
+  "name": "李漼",
+  "title": "唐懿宗",
+  "temple": "懿宗",
+  "posthumous": "昭圣恭惠孝皇帝",
+  "eras": [
+   "咸通"
+  ],
+  "aliases": [],
+  "deeds": "在位时发生庞勋起义；晚年迎佛骨。",
+  "exam": 1
+ },
+ {
+  "id": "tang.xizong",
+  "name": "李儇",
+  "title": "唐僖宗",
+  "temple": "僖宗",
+  "posthumous": "惠圣恭定孝皇帝",
+  "eras": [
+   "乾符",
+   "广明",
+   "中和",
+   "光启",
+   "文德"
+  ],
+  "aliases": [],
+  "deeds": "在位时黄巢起义攻入长安，僖宗出奔成都。",
+  "exam": 1
+ },
+ {
+  "id": "tang.zhaozong",
+  "name": "李晔",
+  "title": "唐昭宗",
+  "temple": "昭宗",
+  "posthumous": "圣穆景文孝皇帝",
+  "eras": [
+   "龙纪",
+   "大顺",
+   "景福",
+   "乾宁",
+   "光化",
+   "天复",
+   "天祐"
+  ],
+  "aliases": [],
+  "deeds": "一度被宦官幽废，后复位；受朱温挟制迁洛，终被害。",
+  "exam": 1
+ },
+ {
+  "id": "tang.liyu",
+  "name": "李裕",
+  "title": "德王李裕",
+  "temple": null,
+  "posthumous": null,
+  "eras": [],
+  "aliases": [
+   "德王"
+  ],
+  "deeds": "昭宗太子；光化三年被宦官刘季述等拥立，次年昭宗复位后复为德王，905年被朱温所杀。",
+  "exam": 1
+ },
+ {
+  "id": "tang.aidi",
+  "name": "李柷",
+  "title": "唐哀帝",
+  "temple": null,
+  "posthumous": "哀皇帝（后梁所谥；后唐追谥昭宣光烈孝皇帝）",
+  "erasNote": "沿用昭宗天祐年号。",
+  "eras": [
+   "天祐"
+  ],
+  "aliases": [
+   "昭宣帝"
+  ],
+  "deeds": "朱温拥立，沿用天祐；907年被迫禅位，唐亡。",
+  "exam": 1
+ },
+ {
+  "id": "houliang.taizu",
+  "name": "朱温",
+  "title": "后梁太祖",
+  "temple": "太祖",
+  "posthumous": "神武元圣孝皇帝",
+  "eras": [
+   "开平",
+   "乾化"
+  ],
+  "aliases": [
+   "赐名全忠",
+   "称帝改名晃"
+  ],
+  "deeds": "由唐末藩镇势力崛起，907年废唐自立建后梁，开启五代。",
+  "exam": 2
+ },
+ {
+  "id": "houliang.zhuyougui",
+  "name": "朱友珪",
+  "title": "郢王朱友珪",
+  "temple": null,
+  "posthumous": null,
+  "eras": [
+   "凤历"
+  ],
+  "aliases": [],
+  "deeds": "弑父朱温自立，八个月后被朱友贞所推翻。",
+  "exam": 1
+ },
+ {
+  "id": "houliang.modi",
+  "name": "朱友贞",
+  "title": "后梁末帝",
+  "temple": null,
+  "posthumous": null,
+  "erasNote": "即位初沿用太祖乾化年号。",
+  "eras": [
+   "乾化",
+   "贞明",
+   "龙德"
+  ],
+  "aliases": [],
+  "deeds": "923年后唐军入汴，自杀，后梁亡。",
+  "exam": 1
+ },
+ {
+  "id": "houtang.zhuangzong",
+  "name": "李存勖",
+  "title": "后唐庄宗",
+  "temple": "庄宗",
+  "posthumous": "光圣神闵孝皇帝",
+  "eras": [
+   "同光"
+  ],
+  "aliases": [],
+  "deeds": "923年称帝灭后梁，925年灭前蜀，后死于兵变。",
+  "exam": 2
+ },
+ {
+  "id": "houtang.mingzong",
+  "name": "李嗣源",
+  "title": "后唐明宗",
+  "temple": "明宗",
+  "posthumous": "圣德和武钦孝皇帝",
+  "eras": [
+   "天成",
+   "长兴"
+  ],
+  "aliases": [
+   "即位后改名亶"
+  ],
+  "deeds": "兵变后即位；在位时命国子监校刻儒家经籍。",
+  "exam": 1
+ },
+ {
+  "id": "houtang.minndi",
+  "name": "李从厚",
+  "title": "后唐闵帝",
+  "temple": null,
+  "posthumous": "闵皇帝",
+  "eras": [
+   "应顺"
+  ],
+  "aliases": [],
+  "deeds": "即位数月被李从珂所废杀。",
+  "exam": 1
+ },
+ {
+  "id": "houtang.modi",
+  "name": "李从珂",
+  "title": "后唐末帝",
+  "temple": null,
+  "posthumous": null,
+  "eras": [
+   "清泰"
+  ],
+  "aliases": [],
+  "deeds": "起兵夺位；936年石敬瑭借契丹兵攻入洛阳，自焚。",
+  "exam": 1
+ },
+ {
+  "id": "houjin.gaozu",
+  "name": "石敬瑭",
+  "title": "后晋高祖",
+  "temple": "高祖",
+  "posthumous": "圣文章武明德孝皇帝",
+  "eras": [
+   "天福"
+  ],
+  "aliases": [],
+  "deeds": "借契丹兵力建后晋，承诺割让燕云十六州；938年献交图籍。",
+  "exam": 2
+ },
+ {
+  "id": "houjin.chudi",
+  "name": "石重贵",
+  "title": "后晋出帝",
+  "temple": null,
+  "posthumous": null,
+  "erasNote": "即位初沿用高祖天福年号。",
+  "eras": [
+   "天福",
+   "开运"
+  ],
+  "aliases": [
+   "少帝"
+  ],
+  "deeds": "对契丹称孙不称臣，契丹入汴被俘，后晋亡。",
+  "exam": 1
+ },
+ {
+  "id": "houhan.gaozu",
+  "name": "刘知远",
+  "title": "后汉高祖",
+  "temple": "高祖",
+  "posthumous": "睿文圣武昭肃孝皇帝",
+  "erasNote": "称帝后沿用后晋天福年号，948年改元乾祐，同月去世。",
+  "eras": [
+   "天福"
+  ],
+  "aliases": [
+   "称帝后改名暠"
+  ],
+  "deeds": "契丹灭后晋后，于太原称帝，沿用后晋天福年号，继而入汴建立统治。",
+  "exam": 1
+ },
+ {
+  "id": "houhan.yindi",
+  "name": "刘承祐",
+  "title": "后汉隐帝",
+  "temple": null,
+  "posthumous": "隐皇帝",
+  "eras": [
+   "乾祐"
+  ],
+  "aliases": [],
+  "deeds": "诛杀大臣，郭威起兵后被杀。",
+  "exam": 1
+ },
+ {
+  "id": "houzhou.taizu",
+  "name": "郭威",
+  "title": "后周太祖",
+  "temple": "太祖",
+  "posthumous": "圣神恭肃文武孝皇帝",
+  "eras": [
+   "广顺",
+   "显德"
+  ],
+  "aliases": [],
+  "deeds": "代后汉建后周，废除部分苛征，并整饬政务。",
+  "exam": 2
+ },
+ {
+  "id": "houzhou.shizong",
+  "name": "柴荣",
+  "title": "后周世宗",
+  "temple": "世宗",
+  "posthumous": "睿武孝文皇帝",
+  "eras": [
+   "显德"
+  ],
+  "aliases": [
+   "亦称郭荣"
+  ],
+  "deeds": "整军、限佛、修法；南征得淮南，北伐契丹。",
+  "exam": 2
+ },
+ {
+  "id": "houzhou.gongdi",
+  "name": "柴宗训",
+  "title": "后周恭帝",
+  "temple": null,
+  "posthumous": "恭皇帝",
+  "eras": [
+   "显德"
+  ],
+  "aliases": [],
+  "deeds": "七岁即位；陈桥兵变后禅位赵匡胤。",
+  "exam": 1
+ },
+ {
+  "id": "nantang.liezu",
+  "name": "李昪",
+  "title": "南唐烈祖",
+  "temple": "烈祖",
+  "posthumous": "光文肃武孝高皇帝",
+  "eras": [
+   "昇元"
+  ],
+  "aliases": [
+   "曾名徐知诰"
+  ],
+  "deeds": "代吴建国，初号齐，后改国号唐，史称南唐。",
+  "exam": 1
+ },
+ {
+  "id": "nantang.yuanzong",
+  "name": "李璟",
+  "title": "南唐元宗（中主）",
+  "temple": "元宗",
+  "posthumous": "明道崇德文宣孝皇帝",
+  "eras": [
+   "保大",
+   "中兴",
+   "交泰"
+  ],
+  "aliases": [],
+  "deeds": "在位时南唐一度扩张，后兵败割地于后周；善作词。",
+  "exam": 1
+ },
+ {
+  "id": "nantang.houzhu",
+  "name": "李煜",
+  "title": "南唐后主",
+  "temple": null,
+  "posthumous": null,
+  "erasNote": "南唐958年起奉中原正朔，后主未另立年号。",
+  "eras": [],
+  "aliases": [
+   "初名从嘉"
+  ],
+  "deeds": "未自建年号；975年金陵被宋攻破后投降，词作有《虞美人》。",
+  "exam": 3
+ },
+ {
+  "id": "liao.taizu",
+  "name": "耶律阿保机",
+  "title": "辽太祖",
+  "temple": "太祖",
+  "posthumous": "大圣大明神烈天皇帝（终谥）",
+  "eras": [
+   "神册",
+   "天赞",
+   "天显"
+  ],
+  "aliases": [],
+  "deeds": "称帝建契丹政权；营建皇都；制契丹字；灭渤海国，置东丹国。",
+  "exam": 3
+ },
+ {
+  "id": "liao.shulv",
+  "name": "述律平",
+  "title": "述律后",
+  "temple": null,
+  "posthumous": "淳钦皇后（谥）",
+  "eras": [],
+  "aliases": [],
+  "deeds": "太祖之后，太祖死后称制；“断腕”殉葬之事传为典故。",
+  "exam": 2
+ },
+ {
+  "id": "liao.taizong",
+  "name": "耶律德光",
+  "title": "辽太宗",
+  "temple": "太宗",
+  "posthumous": "孝武惠文皇帝（终谥）",
+  "eras": [
+   "天显",
+   "会同",
+   "大同"
+  ],
+  "aliases": [],
+  "deeds": "扶立后晋并取得燕云十六州；灭后晋，947年入汴建号大辽。",
+  "exam": 2
+ },
+ {
+  "id": "liao.shizong",
+  "name": "耶律阮",
+  "title": "辽世宗",
+  "temple": "世宗",
+  "posthumous": "孝和庄宪皇帝",
+  "eras": [
+   "天禄"
+  ],
+  "aliases": [],
+  "deeds": "太宗死后军中即位，后遇弑。",
+  "exam": 1
+ },
+ {
+  "id": "liao.muzong",
+  "name": "耶律璟",
+  "title": "辽穆宗",
+  "temple": "穆宗",
+  "posthumous": "孝安敬正皇帝",
+  "eras": [
+   "应历"
+  ],
+  "aliases": [],
+  "deeds": "嗜酒好猎，被近侍所杀；号“睡王”。",
+  "exam": 1
+ },
+ {
+  "id": "liao.jingzong",
+  "name": "耶律贤",
+  "title": "辽景宗",
+  "temple": "景宗",
+  "posthumous": "孝成康靖皇帝",
+  "eras": [
+   "保宁",
+   "乾亨"
+  ],
+  "aliases": [],
+  "deeds": "在位时高梁河之战败宋；皇后萧绰参政。",
+  "exam": 1
+ },
+ {
+  "id": "liao.shengzong",
+  "name": "耶律隆绪",
+  "title": "辽圣宗",
+  "temple": "圣宗",
+  "posthumous": "文武大孝宣皇帝（终谥）",
+  "eras": [
+   "统和",
+   "开泰",
+   "太平"
+  ],
+  "aliases": [],
+  "deeds": "早年由萧太后摄政；与北宋订澶渊之盟；营建中京。",
+  "exam": 2
+ },
+ {
+  "id": "liao.xingzong",
+  "name": "耶律宗真",
+  "title": "辽兴宗",
+  "temple": "兴宗",
+  "posthumous": "神圣孝章皇帝",
+  "eras": [
+   "景福",
+   "重熙"
+  ],
+  "aliases": [],
+  "deeds": "1042年乘宋夏战争向宋索要关南地，增岁币（重熙增币）。",
+  "exam": 1
+ },
+ {
+  "id": "liao.daozong",
+  "name": "耶律洪基",
+  "title": "辽道宗",
+  "temple": "道宗",
+  "posthumous": "仁圣大孝文皇帝（终谥）",
+  "eras": [
+   "清宁",
+   "咸雍",
+   "大康",
+   "大安",
+   "寿昌"
+  ],
+  "aliases": [],
+  "deeds": "1066年复称大辽；朝中发生耶律重元叛乱、萧观音冤案。",
+  "exam": 1
+ },
+ {
+  "id": "liao.tianzuo",
+  "name": "耶律延禧",
+  "title": "辽天祚帝",
+  "temple": null,
+  "posthumous": null,
+  "eras": [
+   "乾统",
+   "天庆",
+   "保大"
+  ],
+  "aliases": [],
+  "deeds": "在位时女真建金，辽五京相继失守；1125年被金俘获。",
+  "exam": 1
+ },
+ {
+  "id": "liao.yelvchun",
+  "name": "耶律淳",
+  "title": "北辽耶律淳",
+  "temple": null,
+  "posthumous": null,
+  "eras": [
+   "建福"
+  ],
+  "aliases": [],
+  "deeds": "天祚帝出奔后在南京被拥立，史称北辽，同年病卒。",
+  "exam": 1
+ },
+ {
+  "id": "beisong.taizu",
+  "name": "赵匡胤",
+  "title": "宋太祖",
+  "temple": "太祖",
+  "posthumous": "大孝皇帝（终谥简称）",
+  "eras": [
+   "建隆",
+   "乾德",
+   "开宝"
+  ],
+  "aliases": [],
+  "deeds": "陈桥兵变，取代后周；收将领兵权；以先南后北推进统一。",
+  "exam": 3
+ },
+ {
+  "id": "beisong.taizong",
+  "name": "赵光义",
+  "title": "宋太宗",
+  "temple": "太宗",
+  "posthumous": "至仁应道神功圣德文武睿烈大明广孝皇帝（全谥）",
+  "eras": [
+   "太平兴国",
+   "雍熙",
+   "端拱",
+   "淳化",
+   "至道"
+  ],
+  "aliases": [
+   "赵匡义",
+   "赵炅"
+  ],
+  "deeds": "979年灭北汉；高梁河、雍熙北伐两次攻辽失利。",
+  "exam": 2
+ },
+ {
+  "id": "beisong.zhenzong",
+  "name": "赵恒",
+  "title": "宋真宗",
+  "temple": "真宗",
+  "posthumous": "元孝皇帝（终谥简称）",
+  "eras": [
+   "咸平",
+   "景德",
+   "大中祥符",
+   "天禧",
+   "乾兴"
+  ],
+  "aliases": [],
+  "deeds": "澶渊议和；泰山封禅。",
+  "exam": 2
+ },
+ {
+  "id": "beisong.renzong",
+  "name": "赵祯",
+  "title": "宋仁宗",
+  "temple": "仁宗",
+  "posthumous": "明孝皇帝（终谥简称）",
+  "eras": [
+   "天圣",
+   "明道",
+   "景祐",
+   "宝元",
+   "康定",
+   "庆历",
+   "皇祐",
+   "至和",
+   "嘉祐"
+  ],
+  "aliases": [],
+  "deeds": "推行庆历新政；与西夏达成庆历和议；政府发行交子。",
+  "exam": 2
+ },
+ {
+  "id": "beisong.yingzong",
+  "name": "赵曙",
+  "title": "宋英宗",
+  "temple": "英宗",
+  "posthumous": "宣孝皇帝（终谥简称）",
+  "eras": [
+   "治平"
+  ],
+  "aliases": [],
+  "deeds": "濮议讨论生父尊号；命司马光继续编修通史，后定名《资治通鉴》。",
+  "exam": 1
+ },
+ {
+  "id": "beisong.shenzong",
+  "name": "赵顼",
+  "title": "宋神宗",
+  "temple": "神宗",
+  "posthumous": "圣孝皇帝（终谥简称）",
+  "eras": [
+   "熙宁",
+   "元丰"
+  ],
+  "aliases": [],
+  "deeds": "支持王安石变法；推行元丰改制；《资治通鉴》成书。",
+  "exam": 2
+ },
+ {
+  "id": "beisong.zhezong",
+  "name": "赵煦",
+  "title": "宋哲宗",
+  "temple": "哲宗",
+  "posthumous": "昭孝皇帝（终谥简称）",
+  "eras": [
+   "元祐",
+   "绍圣",
+   "元符"
+  ],
+  "aliases": [],
+  "deeds": "高太后听政时多废新法；亲政后重新推行部分新法。",
+  "exam": 1
+ },
+ {
+  "id": "beisong.huizong",
+  "name": "赵佶",
+  "title": "宋徽宗",
+  "temple": "徽宗",
+  "posthumous": "显孝皇帝（终谥简称）",
+  "eras": [
+   "建中靖国",
+   "崇宁",
+   "大观",
+   "政和",
+   "重和",
+   "宣和"
+  ],
+  "aliases": [],
+  "deeds": "擅书画，创瘦金体；宋金订海上之盟；靖康之变中被金军俘获。",
+  "exam": 2
+ },
+ {
+  "id": "beisong.qinzong",
+  "name": "赵桓",
+  "title": "宋钦宗",
+  "temple": "钦宗",
+  "posthumous": "恭文顺德仁孝皇帝（终谥）",
+  "eras": [
+   "靖康"
+  ],
+  "aliases": [],
+  "deeds": "金军两度围攻开封；与徽宗同被俘，北宋覆亡。",
+  "exam": 2
+ },
+ {
+  "id": "nansong.gaozong",
+  "name": "赵构",
+  "title": "宋高宗",
+  "temple": "高宗",
+  "posthumous": "宪孝皇帝（终谥简称）",
+  "eras": [
+   "建炎",
+   "绍兴"
+  ],
+  "aliases": [],
+  "deeds": "在应天府即位，后以临安为行在；与金议和，岳飞遇害。",
+  "exam": 3
+ },
+ {
+  "id": "nansong.zhaofu",
+  "name": "赵旉",
+  "title": "皇子赵旉（明受）",
+  "temple": null,
+  "posthumous": null,
+  "eras": [
+   "明受"
+  ],
+  "aliases": [],
+  "deeds": "苗刘兵变中被立，一月后高宗复辟；同年病卒，谥元懿太子。",
+  "exam": 1
+ },
+ {
+  "id": "nansong.xiaozong",
+  "name": "赵昚",
+  "title": "宋孝宗",
+  "temple": "孝宗",
+  "posthumous": "哲文神武成孝皇帝（全谥）",
+  "eras": [
+   "隆兴",
+   "乾道",
+   "淳熙"
+  ],
+  "aliases": [],
+  "deeds": "为岳飞昭雪；隆兴北伐失利后订隆兴和议。",
+  "exam": 2
+ },
+ {
+  "id": "nansong.guangzong",
+  "name": "赵惇",
+  "title": "宋光宗",
+  "temple": "光宗",
+  "posthumous": "慈孝皇帝（终谥简称）",
+  "eras": [
+   "绍熙"
+  ],
+  "aliases": [],
+  "deeds": "绍熙末因朝局与宫廷矛盾内禅，宁宗继位。",
+  "exam": 1
+ },
+ {
+  "id": "nansong.ningzong",
+  "name": "赵扩",
+  "title": "宋宁宗",
+  "temple": "宁宗",
+  "posthumous": "恭孝皇帝（终谥简称）",
+  "eras": [
+   "庆元",
+   "嘉泰",
+   "开禧",
+   "嘉定"
+  ],
+  "aliases": [],
+  "deeds": "庆元党禁；韩侂胄主持开禧北伐失败；与金订嘉定和议。",
+  "exam": 1
+ },
+ {
+  "id": "nansong.lizong",
+  "name": "赵昀",
+  "title": "宋理宗",
+  "temple": "理宗",
+  "posthumous": "安孝皇帝（终谥简称）",
+  "eras": [
+   "宝庆",
+   "绍定",
+   "端平",
+   "嘉熙",
+   "淳祐",
+   "宝祐",
+   "开庆",
+   "景定"
+  ],
+  "aliases": [],
+  "deeds": "史弥远死后推行端平更化；联合蒙古灭金；尊崇朱熹理学。",
+  "exam": 1
+ },
+ {
+  "id": "nansong.duzong",
+  "name": "赵禥",
+  "title": "宋度宗",
+  "temple": "度宗",
+  "posthumous": "端文明武景孝皇帝（终谥）",
+  "eras": [
+   "咸淳"
+  ],
+  "aliases": [],
+  "deeds": "贾似道长期掌权；在位时襄阳、樊城失陷。",
+  "exam": 1
+ },
+ {
+  "id": "nansong.gongdi",
+  "name": "赵㬎",
+  "title": "宋恭帝",
+  "temple": null,
+  "posthumous": null,
+  "eras": [
+   "德祐"
+  ],
+  "aliases": [],
+  "deeds": "幼年即位，谢太皇太后临朝；元军进逼临安，宋廷出降。",
+  "exam": 1
+ },
+ {
+  "id": "nansong.duanzong",
+  "name": "赵昰",
+  "title": "宋端宗",
+  "temple": "端宗",
+  "posthumous": "裕文昭武愍孝皇帝（终谥）",
+  "eras": [
+   "景炎"
+  ],
+  "aliases": [],
+  "deeds": "在福州即位，南宋流亡朝廷继续抗元。",
+  "exam": 1
+ },
+ {
+  "id": "nansong.zhaobing",
+  "name": "赵昺",
+  "title": "宋末帝",
+  "temple": null,
+  "posthumous": null,
+  "eras": [
+   "祥兴"
+  ],
+  "aliases": [],
+  "deeds": "宋军崖山失败，陆秀夫负其投海，南宋灭亡。",
+  "exam": 2
+ },
+ {
+  "id": "xixia.jingzong",
+  "name": "李元昊",
+  "title": "夏景宗",
+  "temple": "景宗",
+  "posthumous": "武烈皇帝（全谥）",
+  "eras": [
+   "天授礼法延祚"
+  ],
+  "aliases": [
+   "又称嵬名曩霄"
+  ],
+  "deeds": "称帝建夏；推行西夏文字；与北宋作战并订庆历和议。",
+  "exam": 3
+ },
+ {
+  "id": "xixia.yizong",
+  "name": "李谅祚",
+  "title": "夏毅宗",
+  "temple": "毅宗",
+  "posthumous": "昭英皇帝",
+  "eras": [
+   "延嗣宁国",
+   "天祐垂圣",
+   "福圣承道",
+   "奲都",
+   "拱化"
+  ],
+  "aliases": [],
+  "deeds": "幼年即位，母族没藏氏专权；亲政后改行汉礼。",
+  "exam": 1
+ },
+ {
+  "id": "xixia.huizong",
+  "name": "李秉常",
+  "title": "夏惠宗",
+  "temple": "惠宗",
+  "posthumous": "康靖皇帝（全谥）",
+  "eras": [
+   "乾道",
+   "天赐礼盛国庆",
+   "大安",
+   "天安礼定"
+  ],
+  "aliases": [],
+  "deeds": "初由梁太后掌政，宋神宗时宋夏发生五路伐夏和永乐城之战。",
+  "exam": 1
+ },
+ {
+  "id": "xixia.chongzong",
+  "name": "李乾顺",
+  "title": "夏崇宗",
+  "temple": "崇宗",
+  "posthumous": "圣文皇帝（全谥）",
+  "eras": [
+   "天仪治平",
+   "天祐民安",
+   "永安",
+   "贞观",
+   "雍宁",
+   "元德",
+   "正德",
+   "大德"
+  ],
+  "aliases": [],
+  "deeds": "初由梁太后掌政；后亲政，娶辽成安公主，辽亡后与金维持臣属关系。",
+  "exam": 1
+ },
+ {
+  "id": "xixia.renzong",
+  "name": "李仁孝",
+  "title": "夏仁宗",
+  "temple": "仁宗",
+  "posthumous": "圣德皇帝（全谥）",
+  "eras": [
+   "大庆",
+   "人庆",
+   "天盛",
+   "乾祐"
+  ],
+  "aliases": [],
+  "deeds": "兴学校、尊孔子为文宣帝；颁西夏文法典；平定任得敬分国之事。",
+  "exam": 1
+ },
+ {
+  "id": "xixia.huanzong",
+  "name": "李纯佑",
+  "title": "夏桓宗",
+  "temple": "桓宗",
+  "posthumous": "昭简皇帝",
+  "eras": [
+   "天庆"
+  ],
+  "aliases": [],
+  "deeds": "在位时与金和好，被李安全废黜。",
+  "exam": 1
+ },
+ {
+  "id": "xixia.xiangzong",
+  "name": "李安全",
+  "title": "夏襄宗",
+  "temple": "襄宗",
+  "posthumous": "敬穆皇帝",
+  "eras": [
+   "应天",
+   "皇建"
+  ],
+  "aliases": [],
+  "deeds": "篡位后蒙古三次攻夏，被迫纳女请和。",
+  "exam": 1
+ },
+ {
+  "id": "xixia.shenzong",
+  "name": "李遵顼",
+  "title": "夏神宗",
+  "temple": "神宗",
+  "posthumous": "英文皇帝",
+  "eras": [
+   "光定"
+  ],
+  "aliases": [],
+  "deeds": "状元出身；附蒙攻金，1223年传位献宗。",
+  "exam": 1
+ },
+ {
+  "id": "xixia.xianzong",
+  "name": "李德旺",
+  "title": "夏献宗",
+  "temple": "献宗",
+  "posthumous": null,
+  "eras": [
+   "乾定"
+  ],
+  "aliases": [],
+  "deeds": "改行联金抗蒙，蒙古大军压境时病卒。",
+  "exam": 1
+ },
+ {
+  "id": "xixia.modi",
+  "name": "李睍",
+  "title": "西夏末帝",
+  "temple": null,
+  "posthumous": null,
+  "eras": [
+   "宝义"
+  ],
+  "aliases": [],
+  "deeds": "蒙古军围中兴府，李睍出降，西夏灭亡。",
+  "exam": 1
+ },
+ {
+  "id": "jin.taizu",
+  "name": "完颜阿骨打",
+  "title": "金太祖",
+  "temple": "太祖",
+  "posthumous": "武元皇帝（终谥简称）",
+  "eras": [
+   "收国",
+   "天辅"
+  ],
+  "aliases": [
+   "汉名完颜旻"
+  ],
+  "deeds": "统一女真诸部势力，建立金；创整猛安谋克，联合北宋攻辽。",
+  "exam": 3
+ },
+ {
+  "id": "jin.taizong",
+  "name": "完颜晟",
+  "title": "金太宗",
+  "temple": "太宗",
+  "posthumous": "文烈皇帝（终谥简称）",
+  "eras": [
+   "天会"
+  ],
+  "aliases": [
+   "女真名吴乞买"
+  ],
+  "deeds": "1125年灭辽、1127年灭北宋；金军继续南下征宋。",
+  "exam": 2
+ },
+ {
+  "id": "jin.xizong",
+  "name": "完颜亶",
+  "title": "金熙宗",
+  "temple": "熙宗",
+  "posthumous": "弘基缵武庄靖孝成皇帝（终谥）",
+  "eras": [
+   "天会",
+   "天眷",
+   "皇统"
+  ],
+  "aliases": [
+   "女真名合剌"
+  ],
+  "deeds": "厘定官制，改革勃极烈制度；与南宋订绍兴和议；被完颜亮杀死。",
+  "exam": 1
+ },
+ {
+  "id": "jin.hailing",
+  "name": "完颜亮",
+  "title": "海陵王",
+  "temple": null,
+  "posthumous": null,
+  "eras": [
+   "天德",
+   "贞元",
+   "正隆"
+  ],
+  "aliases": [
+   "女真名迪古乃"
+  ],
+  "deeds": "1153年迁都燕京，改为中都；1161年伐宋失败，兵变中被杀。",
+  "exam": 2
+ },
+ {
+  "id": "jin.shizong",
+  "name": "完颜雍",
+  "title": "金世宗",
+  "temple": "世宗",
+  "posthumous": "仁孝皇帝（终谥简称）",
+  "eras": [
+   "大定"
+  ],
+  "aliases": [
+   "女真名乌禄"
+  ],
+  "deeds": "休养生息，厉行节俭，保留女真旧俗；史称大定之治。",
+  "exam": 2
+ },
+ {
+  "id": "jin.zhangzong",
+  "name": "完颜璟",
+  "title": "金章宗",
+  "temple": "章宗",
+  "posthumous": "英孝皇帝（终谥简称）",
+  "eras": [
+   "明昌",
+   "承安",
+   "泰和"
+  ],
+  "aliases": [
+   "女真名麻达葛"
+  ],
+  "deeds": "修订典章；任内卢沟桥建成；击退南宋开禧北伐并议和。",
+  "exam": 1
+ },
+ {
+  "id": "jin.weishao",
+  "name": "完颜永济",
+  "title": "卫绍王",
+  "temple": null,
+  "posthumous": null,
+  "eras": [
+   "大安",
+   "崇庆",
+   "至宁"
+  ],
+  "aliases": [],
+  "deeds": "在位时蒙古南侵、野狐岭之战大败，被胡沙虎所弑。",
+  "exam": 1
+ },
+ {
+  "id": "jin.xuanzong",
+  "name": "完颜珣",
+  "title": "金宣宗",
+  "temple": "宣宗",
+  "posthumous": "圣孝皇帝（终谥简称）",
+  "eras": [
+   "贞祐",
+   "兴定",
+   "元光"
+  ],
+  "aliases": [
+   "女真名吾睹补"
+  ],
+  "deeds": "蒙古进攻下于1214年迁都开封，后出兵攻南宋。",
+  "exam": 1
+ },
+ {
+  "id": "jin.aizong",
+  "name": "完颜守绪",
+  "title": "金哀宗",
+  "temple": "哀宗",
+  "posthumous": "庄皇帝（《大金国志》所载异称）",
+  "eras": [
+   "正大",
+   "开兴",
+   "天兴"
+  ],
+  "aliases": [
+   "女真名宁甲速"
+  ],
+  "deeds": "蒙宋围蔡州，传位给完颜承麟；城破时自尽。",
+  "exam": 1
+ },
+ {
+  "id": "jin.modi",
+  "name": "完颜承麟",
+  "title": "金末帝",
+  "temple": null,
+  "posthumous": null,
+  "eras": [],
+  "aliases": [],
+  "deeds": "蔡州危急时受禅，城破被杀，金亡。",
+  "exam": 1
+ },
+ {
+  "id": "mongol.chinggis",
+  "name": "铁木真",
+  "title": "成吉思汗",
+  "temple": "太祖（元追尊）",
+  "posthumous": "法天启运圣武皇帝（元追谥）",
+  "eras": [],
+  "aliases": [
+   "成吉思汗"
+  ],
+  "deeds": "1206年统一蒙古诸部称成吉思汗，西征花剌子模；1227年灭西夏途中去世。",
+  "exam": 3
+ },
+ {
+  "id": "mongol.tolui",
+  "name": "拖雷",
+  "title": "拖雷",
+  "temple": "睿宗（元追尊）",
+  "posthumous": null,
+  "eras": [],
+  "aliases": [],
+  "deeds": "成吉思汗幼子，父死后监国两年；忽必烈之父。",
+  "exam": 1
+ },
+ {
+  "id": "mongol.ogedei",
+  "name": "窝阔台",
+  "title": "窝阔台汗",
+  "temple": "太宗（元追尊）",
+  "posthumous": null,
+  "eras": [],
+  "aliases": [],
+  "deeds": "1234年联宋灭金；建都哈剌和林；拔都西征。",
+  "exam": 2
+ },
+ {
+  "id": "mongol.toregene",
+  "name": "脱列哥那",
+  "title": "乃马真后",
+  "temple": null,
+  "posthumous": null,
+  "eras": [],
+  "aliases": [],
+  "deeds": "窝阔台皇后，夫死后称制近五年。",
+  "exam": 1
+ },
+ {
+  "id": "mongol.guyuk",
+  "name": "贵由",
+  "title": "贵由汗",
+  "temple": "定宗（元追尊）",
+  "posthumous": null,
+  "eras": [],
+  "aliases": [],
+  "deeds": "窝阔台之子，即位两年病卒。",
+  "exam": 1
+ },
+ {
+  "id": "mongol.oghul",
+  "name": "斡兀立·海迷失",
+  "title": "海迷失后",
+  "temple": null,
+  "posthumous": null,
+  "eras": [],
+  "aliases": [],
+  "deeds": "贵由皇后，夫死后称制。",
+  "exam": 1
+ },
+ {
+  "id": "mongol.mongke",
+  "name": "蒙哥",
+  "title": "蒙哥汗",
+  "temple": "宪宗（元追尊）",
+  "posthumous": null,
+  "eras": [],
+  "aliases": [],
+  "deeds": "命忽必烈经略漠南、旭烈兀西征；1259年死于合州钓鱼城下。",
+  "exam": 2
+ },
+ {
+  "id": "yuan.shizu",
+  "name": "忽必烈",
+  "title": "元世祖",
+  "temple": "世祖",
+  "posthumous": "圣德神功文武皇帝（全谥）",
+  "eras": [
+   "中统",
+   "至元"
+  ],
+  "aliases": [],
+  "deeds": "薛禅汗（Сэцэн хаан）；1271年建号大元，1279年灭南宋；推行行省制。",
+  "exam": 3
+ },
+ {
+  "id": "mongol.ariqboke",
+  "name": "阿里不哥",
+  "title": "阿里不哥",
+  "temple": null,
+  "posthumous": null,
+  "eras": [],
+  "aliases": [],
+  "deeds": "蒙哥死后在和林被拥立为大汗，与忽必烈争位四年，兵败归降。",
+  "exam": 1
+ },
+ {
+  "id": "yuan.chengzong",
+  "name": "铁穆耳",
+  "title": "元成宗",
+  "temple": "成宗",
+  "posthumous": "钦明广孝皇帝（全谥）",
+  "eras": [
+   "元贞",
+   "大德"
+  ],
+  "aliases": [],
+  "deeds": "完泽笃汗（Өлзийт хаан）；继承世祖旧制，调整征伐与赋役。",
+  "exam": 1
+ },
+ {
+  "id": "yuan.wuzong",
+  "name": "海山",
+  "title": "元武宗",
+  "temple": "武宗",
+  "posthumous": "仁惠宣孝皇帝（全谥）",
+  "eras": [
+   "至大"
+  ],
+  "aliases": [],
+  "deeds": "曲律汗（Хүлэг хаан）；曾设尚书省主财政，发行至大银钞。",
+  "exam": 1
+ },
+ {
+  "id": "yuan.renzong",
+  "name": "爱育黎拔力八达",
+  "title": "元仁宗",
+  "temple": "仁宗",
+  "posthumous": "圣文钦孝皇帝（全谥）",
+  "eras": [
+   "皇庆",
+   "延祐"
+  ],
+  "aliases": [],
+  "deeds": "普颜笃汗（Буянт хаан）；重行科举，1315年举行考试；尊崇儒学。",
+  "exam": 1
+ },
+ {
+  "id": "yuan.yingzong",
+  "name": "硕德八剌",
+  "title": "元英宗",
+  "temple": "英宗",
+  "posthumous": "睿圣文孝皇帝（全谥）",
+  "eras": [
+   "至治"
+  ],
+  "aliases": [],
+  "deeds": "格坚汗（Гэгээн хаан）；推行至治新政、颁《大元通制》，遇弑于南坡之变。",
+  "exam": 1
+ },
+ {
+  "id": "yuan.taiding",
+  "name": "也孙铁木儿",
+  "title": "泰定帝",
+  "temple": null,
+  "posthumous": null,
+  "eras": [
+   "泰定",
+   "致和"
+  ],
+  "aliases": [],
+  "deeds": "大汗名 Yesün Temür，未见专号；南坡之变后即位，卒于上都。",
+  "exam": 1
+ },
+ {
+  "id": "yuan.tianshun",
+  "name": "阿速吉八",
+  "title": "天顺帝",
+  "temple": null,
+  "posthumous": null,
+  "eras": [
+   "天顺"
+  ],
+  "aliases": [],
+  "deeds": "汗名常写 Ragibagh，未见专号；两都之战中上都失守，结局未详。",
+  "exam": 1
+ },
+ {
+  "id": "yuan.wenzong",
+  "name": "图帖睦尔",
+  "title": "元文宗",
+  "temple": "文宗",
+  "posthumous": "圣明元孝皇帝（全谥）",
+  "eras": [
+   "天历",
+   "至顺"
+  ],
+  "aliases": [],
+  "deeds": "札牙笃汗（Заяат хаан）；两次即位，设奎章阁学士院，组织编纂《经世大典》。",
+  "exam": 1
+ },
+ {
+  "id": "yuan.mingzong",
+  "name": "和世㻋",
+  "title": "元明宗",
+  "temple": "明宗",
+  "posthumous": "翼献景孝皇帝（全谥）",
+  "eras": [
+   "天历"
+  ],
+  "aliases": [],
+  "deeds": "忽都笃汗（Хутагт хаан）；即位后南返，与文宗会见后暴卒；沿用天历。",
+  "exam": 1
+ },
+ {
+  "id": "yuan.ningzong",
+  "name": "懿璘质班",
+  "title": "元宁宗",
+  "temple": "宁宗",
+  "posthumous": "冲圣嗣孝皇帝（全谥）",
+  "eras": [
+   "至顺"
+  ],
+  "aliases": [],
+  "deeds": "大汗名 Rinčinbal，未见专号；幼年即位，仍用至顺，在位仅数月。",
+  "exam": 1
+ },
+ {
+  "id": "yuan.huizong",
+  "name": "妥懽帖睦尔",
+  "title": "元顺帝（惠宗）",
+  "temple": "惠宗",
+  "posthumous": "顺帝（明廷所上谥号，通称）",
+  "eras": [
+   "元统",
+   "至元",
+   "至正"
+  ],
+  "aliases": [],
+  "deeds": "乌哈噶图汗（Ухаант хаан）；任内爆发红巾军起义，1368年离开大都北退。",
+  "exam": 2
+ },
+ {
+  "id": "ming.taizu",
+  "name": "朱元璋",
+  "title": "明太祖",
+  "temple": "太祖",
+  "posthumous": "高皇帝（简谥；全谥及嘉靖增谥见《明史》卷三）",
+  "eras": [
+   "洪武"
+  ],
+  "aliases": [],
+  "deeds": "建明定都应天府；北伐取元大都；废丞相，设锦衣卫。",
+  "exam": 3
+ },
+ {
+  "id": "ming.jianwen",
+  "name": "朱允炆",
+  "title": "建文帝",
+  "temple": "惠宗（南明弘光朝追尊）",
+  "posthumous": "惠皇帝（简谥；清追谥恭闵惠皇帝见《明史》卷四；南明所上长谥见《南明史》卷七）",
+  "eras": [
+   "建文"
+  ],
+  "aliases": [],
+  "deeds": "即位后削藩；靖难失败，南京失守后下落未明。",
+  "exam": 2
+ },
+ {
+  "id": "ming.chengzu",
+  "name": "朱棣",
+  "title": "明成祖",
+  "temple": "成祖（原为太宗，嘉靖时改）",
+  "posthumous": "文皇帝（简谥；全谥及嘉靖改谥见《明史》卷七）",
+  "eras": [
+   "永乐"
+  ],
+  "aliases": [],
+  "deeds": "靖难夺位；设内阁、东厂；遣郑和出海；修《永乐大典》、迁都北京。",
+  "exam": 3
+ },
+ {
+  "id": "ming.renzong",
+  "name": "朱高炽",
+  "title": "明仁宗",
+  "temple": "仁宗",
+  "posthumous": "昭皇帝（简谥；全谥见《明史》卷八）",
+  "eras": [
+   "洪熙"
+  ],
+  "aliases": [],
+  "deeds": "整饬政务，减轻部分赋役，开启仁宣之治。",
+  "exam": 1
+ },
+ {
+  "id": "ming.xuanzong",
+  "name": "朱瞻基",
+  "title": "明宣宗",
+  "temple": "宣宗",
+  "posthumous": "章皇帝（简谥；全谥见《明史》卷九）",
+  "eras": [
+   "宣德"
+  ],
+  "aliases": [],
+  "deeds": "延续仁宣之治；遣郑和第七次下西洋。",
+  "exam": 1
+ },
+ {
+  "id": "ming.yingzong",
+  "name": "朱祁镇",
+  "title": "明英宗",
+  "temple": "英宗",
+  "posthumous": "睿皇帝（简谥；全谥见《明史》卷十）",
+  "eras": [
+   "正统",
+   "天顺"
+  ],
+  "aliases": [],
+  "deeds": "初朝用正统，1449年土木堡被俘；1457年夺门之变复位，改元天顺。",
+  "exam": 2
+ },
+ {
+  "id": "ming.daizong",
+  "name": "朱祁钰",
+  "title": "景泰帝",
+  "temple": "代宗（南明弘光朝追尊）",
+  "posthumous": "景皇帝（简谥；宪宗复帝号所上全谥恭仁康定景皇帝见《明史》卷十一）",
+  "eras": [
+   "景泰"
+  ],
+  "aliases": [],
+  "deeds": "英宗被俘后即位，任用于谦守北京；夺门之变后被废，宪宗恢复其帝号。",
+  "exam": 1
+ },
+ {
+  "id": "ming.xianzong",
+  "name": "朱见深",
+  "title": "明宪宗",
+  "temple": "宪宗",
+  "posthumous": "纯皇帝（简谥；全谥见《明史》卷十三）",
+  "eras": [
+   "成化"
+  ],
+  "aliases": [],
+  "deeds": "恢复景泰帝皇帝称号；1477年设西厂，初以汪直掌管。",
+  "exam": 1
+ },
+ {
+  "id": "ming.xiaozong",
+  "name": "朱祐樘",
+  "title": "明孝宗",
+  "temple": "孝宗",
+  "posthumous": "敬皇帝（简谥；全谥见《明史》卷十五，参《明孝宗实录》）",
+  "eras": [
+   "弘治"
+  ],
+  "aliases": [],
+  "deeds": "任用刘健等，整顿吏治，史称弘治中兴。",
+  "exam": 1
+ },
+ {
+  "id": "ming.wuzong",
+  "name": "朱厚照",
+  "title": "明武宗",
+  "temple": "武宗",
+  "posthumous": "毅皇帝（简谥；全谥见《明史》卷十六）",
+  "eras": [
+   "正德"
+  ],
+  "aliases": [],
+  "deeds": "初宠信宦官刘瑾；王守仁在其朝平定宁王朱宸濠之乱。",
+  "exam": 1
+ },
+ {
+  "id": "ming.shizong",
+  "name": "朱厚熜",
+  "title": "嘉靖帝",
+  "temple": "世宗",
+  "posthumous": "肃皇帝（简谥；全谥见《明史》卷十七）",
+  "eras": [
+   "嘉靖"
+  ],
+  "aliases": [],
+  "deeds": "以藩王入继，引发大礼议；崇道；其朝戚继光等抗倭。",
+  "exam": 2
+ },
+ {
+  "id": "ming.muzong",
+  "name": "朱载垕",
+  "title": "隆庆帝",
+  "temple": "穆宗",
+  "posthumous": "庄皇帝（简谥；全谥见《明史》卷十九）",
+  "eras": [
+   "隆庆"
+  ],
+  "aliases": [],
+  "deeds": "在福建月港局部开放民间海外贸易；封俺答为顺义王并通贡互市。",
+  "exam": 1
+ },
+ {
+  "id": "ming.shenzong",
+  "name": "朱翊钧",
+  "title": "万历帝",
+  "temple": "神宗",
+  "posthumous": "显皇帝（简谥；全谥见《明史》卷二十）",
+  "eras": [
+   "万历"
+  ],
+  "aliases": [],
+  "deeds": "初由张居正辅政改革；万历三大征；末年萨尔浒战败。",
+  "exam": 2
+ },
+ {
+  "id": "ming.guangzong",
+  "name": "朱常洛",
+  "title": "泰昌帝",
+  "temple": "光宗",
+  "posthumous": "贞皇帝（简谥；全谥见《明史》卷二十一）",
+  "eras": [
+   "泰昌"
+  ],
+  "aliases": [],
+  "deeds": "即位约一月去世，牵涉红丸案；熹宗即位后将当年农历八月起追改为泰昌元年。",
+  "exam": 1
+ },
+ {
+  "id": "ming.xizong",
+  "name": "朱由校",
+  "title": "天启帝",
+  "temple": "熹宗",
+  "posthumous": "悊皇帝（简谥；全谥见《明史》卷二十二）",
+  "eras": [
+   "天启"
+  ],
+  "aliases": [],
+  "deeds": "魏忠贤掌权，东林人士受迫害；袁崇焕取得宁远大捷。",
+  "exam": 1
+ },
+ {
+  "id": "ming.sizong",
+  "name": "朱由检",
+  "title": "崇祯帝",
+  "temple": "思宗（南明初追尊，后有改号）",
+  "posthumous": "庄烈帝（简称；清追谥庄烈愍皇帝见《明史》卷二十三、二十四）",
+  "eras": [
+   "崇祯"
+  ],
+  "aliases": [],
+  "deeds": "即位后清除魏忠贤势力；1644年李自成入北京，在煤山自缢。",
+  "exam": 2
+ },
+ {
+  "id": "dashun.lizicheng",
+  "name": "李自成",
+  "title": "大顺李自成",
+  "temple": null,
+  "posthumous": null,
+  "eras": [
+   "永昌"
+  ],
+  "aliases": [
+   "闯王"
+  ],
+  "deeds": "明末起义军首领；1644年攻入北京，崇祯帝自缢；山海关之战败于清与吴三桂联军。",
+  "exam": 2
+ },
+ {
+  "id": "nanming.hongguang",
+  "name": "朱由崧",
+  "title": "弘光帝",
+  "temple": "安宗（南明追尊）",
+  "posthumous": null,
+  "eras": [
+   "弘光"
+  ],
+  "aliases": [],
+  "deeds": "在南京即位，次年清军破南京被俘。",
+  "exam": 1
+ },
+ {
+  "id": "nanming.longwu",
+  "name": "朱聿键",
+  "title": "隆武帝",
+  "temple": "绍宗（南明追尊）",
+  "posthumous": null,
+  "eras": [
+   "隆武"
+  ],
+  "aliases": [],
+  "deeds": "在福州即位，郑芝龙降清后被俘遇害。",
+  "exam": 1
+ },
+ {
+  "id": "nanming.luwang",
+  "name": "朱以海",
+  "title": "鲁王朱以海",
+  "temple": null,
+  "posthumous": null,
+  "eras": [],
+  "aliases": [],
+  "deeds": "在绍兴监国抗清，与隆武政权不相统属；1653年去监国号。",
+  "exam": 1
+ },
+ {
+  "id": "nanming.shaowu",
+  "name": "朱聿𨮁",
+  "title": "绍武帝",
+  "temple": null,
+  "posthumous": null,
+  "eras": [
+   "绍武"
+  ],
+  "aliases": [],
+  "deeds": "隆武帝之弟，在广州即位，四十余日后城破自缢。",
+  "exam": 1
+ },
+ {
+  "id": "nanming.yongli",
+  "name": "朱由榔",
+  "title": "永历帝",
+  "temple": "昭宗（南明追尊）",
+  "posthumous": null,
+  "eras": [
+   "永历"
+  ],
+  "aliases": [],
+  "deeds": "在肇庆即位，辗转西南并入缅；1662年被吴三桂所杀。",
+  "exam": 2
+ },
+ {
+  "id": "qing.nurhaci",
+  "name": "努尔哈赤",
+  "title": "努尔哈赤",
+  "temple": "太祖（清朝追尊）",
+  "posthumous": "高皇帝（简谥；终谥见《清史稿》卷一、《清皇室四谱》卷一）",
+  "eras": [
+   "天命"
+  ],
+  "aliases": [],
+  "deeds": "建立八旗并建后金；萨尔浒胜；迁都沈阳；未以大清皇帝身份在位。",
+  "exam": 3
+ },
+ {
+  "id": "qing.hongtaiji",
+  "name": "皇太极",
+  "title": "清太宗",
+  "temple": "太宗",
+  "posthumous": "文皇帝（简谥；终谥见《清史稿》卷三、卷十）",
+  "eras": [
+   "天聪",
+   "崇德"
+  ],
+  "aliases": [],
+  "deeds": "1626年继后金汗位，次年为天聪元年；1636年称帝，改国号大清、改元崇德。",
+  "exam": 3
+ },
+ {
+  "id": "qing.shunzhi",
+  "name": "福临",
+  "title": "顺治帝",
+  "temple": "世祖",
+  "posthumous": "章皇帝（简谥；全谥见《清史稿》卷五、卷十）",
+  "eras": [
+   "顺治"
+  ],
+  "aliases": [],
+  "deeds": "幼年即位，多尔衮摄政；1644年清军入关，清廷迁都北京。",
+  "exam": 2
+ },
+ {
+  "id": "qing.kangxi",
+  "name": "玄烨",
+  "title": "康熙帝",
+  "temple": "圣祖",
+  "posthumous": "仁皇帝（简谥；终谥见《清史稿》卷十）",
+  "eras": [
+   "康熙"
+  ],
+  "aliases": [],
+  "deeds": "擒鳌拜、平三藩、设台湾府；抗俄后签《尼布楚条约》；既定丁银总额不再因增丁加赋。",
+  "exam": 3
+ },
+ {
+  "id": "qing.yongzheng",
+  "name": "胤禛",
+  "title": "雍正帝",
+  "temple": "世宗",
+  "posthumous": "宪皇帝（简谥；终谥见《清史稿》卷九、《清皇室四谱》卷一）",
+  "eras": [
+   "雍正"
+  ],
+  "aliases": [],
+  "deeds": "推广摊丁入亩和密折，推行西南改土归流，设驻藏大臣、军机处。",
+  "exam": 3
+ },
+ {
+  "id": "qing.qianlong",
+  "name": "弘历",
+  "title": "乾隆帝",
+  "temple": "高宗",
+  "posthumous": "纯皇帝（简谥；终谥见《清皇室四谱》卷一）",
+  "eras": [
+   "乾隆"
+  ],
+  "aliases": [],
+  "deeds": "平定准噶尔和大小和卓叛乱；设伊犁将军；修《四库全书》；1796年禅位。",
+  "exam": 3
+ },
+ {
+  "id": "qing.jiaqing",
+  "name": "颙琰",
+  "title": "嘉庆帝",
+  "temple": "仁宗",
+  "posthumous": "睿皇帝（简谥；终谥见《清皇室四谱》卷一）",
+  "eras": [
+   "嘉庆"
+  ],
+  "aliases": [],
+  "deeds": "乾隆死后亲掌大政，惩办和珅；其朝镇压川楚陕白莲教起事。",
+  "exam": 1
+ },
+ {
+  "id": "qing.daoguang",
+  "name": "旻宁",
+  "title": "道光帝",
+  "temple": "宣宗",
+  "posthumous": "成皇帝（简谥；终谥见《清皇室四谱》卷一）",
+  "eras": [
+   "道光"
+  ],
+  "aliases": [],
+  "deeds": "遣林则徐赴广东禁烟；第一次鸦片战争战败后签《南京条约》。",
+  "exam": 2
+ },
+ {
+  "id": "qing.xianfeng",
+  "name": "奕詝",
+  "title": "咸丰帝",
+  "temple": "文宗",
+  "posthumous": "显皇帝（简谥；终谥见《清皇室四谱》卷一）",
+  "eras": [
+   "咸丰"
+  ],
+  "aliases": [],
+  "deeds": "其朝爆发太平天国运动与第二次鸦片战争，签《天津条约》《北京条约》等。",
+  "exam": 1
+ },
+ {
+  "id": "qing.tongzhi",
+  "name": "载淳",
+  "title": "同治帝",
+  "temple": "穆宗",
+  "posthumous": "毅皇帝（简谥；终谥见《清皇室四谱》卷一）",
+  "eras": [
+   "同治"
+  ],
+  "aliases": [],
+  "deeds": "祺祥拟定后未正式启用；辛酉政变后改定同治。其朝镇压太平天国，兴办洋务。",
+  "exam": 1
+ },
+ {
+  "id": "qing.guangxu",
+  "name": "载湉",
+  "title": "光绪帝",
+  "temple": "德宗",
+  "posthumous": "景皇帝（简谥；全谥见《清史稿》卷二十四）",
+  "eras": [
+   "光绪"
+  ],
+  "aliases": [],
+  "deeds": "其朝经历甲午战败、戊戌变法及八国联军之役；晚年清廷推行新政。",
+  "exam": 2
+ },
+ {
+  "id": "qing.xuantong",
+  "name": "溥仪",
+  "title": "宣统帝",
+  "temple": null,
+  "posthumous": null,
+  "eras": [
+   "宣统"
+  ],
+  "aliases": [],
+  "deeds": "幼年即位，载沣摄政；辛亥革命后，1912年2月12日清廷发布退位诏书。",
+  "exam": 2
+ }
+]

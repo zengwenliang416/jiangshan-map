@@ -1,0 +1,24 @@
+{
+ "xsz_duandai": {
+  "zh": "夏商周断代工程专家组《夏商周断代工程1996—2000年阶段成果报告（简本）》，世界图书出版公司2000年版",
+  "kind": "secondary"
+ },
+ "fang_jinianbiao": {
+  "zh": "方诗铭编著《中国历史纪年表》，上海辞书出版社",
+  "kind": "secondary"
+ },
+ "beishi": {
+  "zh": "李延寿《北史》",
+  "kind": "primary",
+  "url": "https://zh.wikisource.org/wiki/北史"
+ },
+ "jinshi": {
+  "zh": "脱脱等《金史》",
+  "kind": "primary",
+  "url": "https://zh.wikisource.org/wiki/金史"
+ },
+ "nanmingshi": {
+  "zh": "钱海岳《南明史》，中华书局2006年版",
+  "kind": "secondary"
+ }
+}
