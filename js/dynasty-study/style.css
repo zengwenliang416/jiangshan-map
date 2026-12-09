@@ -877,6 +877,12 @@ ul.ds-sources {
   font-size: 13px;
 }
 
+.ds-detail-foot {
+  margin: 16px 0 0;
+  padding-top: 10px;
+  border-top: 1px solid var(--ds-line);
+}
+
 .ds-action {
   margin: 6px 8px 6px 0;
   padding: 4px 14px;

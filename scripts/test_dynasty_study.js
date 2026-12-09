@@ -769,6 +769,27 @@ async function moduleChecks(page, base) {
     assert.deepStrictEqual(after, { open: true, focus: true, tag: 'BUTTON' });
   });
 
+  await check('keyboard: plain Tab from a detail title reaches 返回 at the end of the detail', async () => {
+    await mount(page, { initial: 'beisong' });
+    await page.eval(`document.querySelector('.ds-branch[data-branch="battle"] > summary').focus()`);
+    await page.key('Enter');
+    await page.waitFor(`document.querySelector('.ds-branch[data-branch="battle"]').open`);
+    const id = await page.eval(`[...document.querySelectorAll('.ds-branch[data-branch="battle"] .ds-item')].find(b => b.textContent.includes('乌台诗案')).dataset.item`);
+    await page.eval(`document.querySelector('[data-action="item"][data-item="${id}"]').focus()`);
+    await page.key('Enter');
+    await page.waitFor(`document.activeElement && document.activeElement.matches('.ds-detail[data-kind="item"][data-id="${id}"] .ds-detail-title')`);
+    let reached = false;
+    for (let i = 0; i < 12 && !reached; i++) {
+      await page.key('Tab');
+      assert(await page.eval(`Boolean(document.activeElement.closest('.ds-detail'))`), 'Tab left the detail before reaching 返回');
+      reached = await page.eval(`document.activeElement.matches('.ds-detail-foot .ds-back')`);
+    }
+    assert(reached, 'Tab never reached the closing 返回');
+    await page.key('Enter');
+    await page.waitFor(`document.querySelector('.ds-detail[data-kind="period"][data-id="beisong"]')`);
+    assert(await page.eval(`document.activeElement.matches('.ds-panel [data-action="item"][data-item="${id}"]')`));
+  });
+
   await check('侯景, 北辽 and 皇太极 show their own regime, titles and per-reign eras', async () => {
     await mount(page, { initial: 'nanbei' });
     for (const at of ['left', 'right']) await page.target('.ds-bar[data-regime="houjing-han"]', '.ds-bar-label', at);
