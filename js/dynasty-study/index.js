@@ -3,6 +3,9 @@
  *
  * Public contract:
  *   mountDynastyStudy({ container, onMapFocus?, onPractice?, canPractice?, initialDynastyId? }) → dispose()
+ *   dispose.ready     Promise that resolves once data.json and style.css have loaded and the view is
+ *                     drawn, and rejects when either fails (the view then shows the error), so a host
+ *                     can keep its current screen until the view is really usable.
  *
  *   container         Element the view fills; it switches to the stacked drawer layout at ≤900px width.
  *   onMapFocus        ({ year, refs: [{ kind, ref }] }) => void | Promise. Called only when the user
@@ -1179,12 +1182,12 @@ export function mountDynastyStudy(options) {
     }
   }
 
-  const styleReady = new Promise((resolve) => {
+  const styleReady = new Promise((resolve, reject) => {
     style.addEventListener('load', resolve, { once: true });
-    style.addEventListener('error', resolve, { once: true });
+    style.addEventListener('error', () => reject(new Error('style.css 载入失败')), { once: true });
   });
 
-  Promise.all([loadData(), styleReady]).then(
+  const ready = Promise.all([loadData(), styleReady]).then(
     ([d]) => {
       if (disposed) return;
       data = d;
@@ -1209,13 +1212,15 @@ export function mountDynastyStudy(options) {
       root.dataset.state = 'ready';
     },
     (error) => {
-      if (disposed) return;
-      root.dataset.state = 'error';
-      root.replaceChildren(h('p', { class: 'ds-error', role: 'alert', text: `朝代脉络载入失败：${error.message}` }));
+      if (!disposed) {
+        root.dataset.state = 'error';
+        root.replaceChildren(h('p', { class: 'ds-error', role: 'alert', text: `朝代脉络载入失败：${error.message}` }));
+      }
+      throw error;
     }
   );
 
-  return function dispose() {
+  function dispose() {
     if (disposed) return;
     disposed = true;
     if (resizeObserver) resizeObserver.disconnect();
@@ -1225,5 +1230,9 @@ export function mountDynastyStudy(options) {
     doc.removeEventListener('click', onDocClick);
     root.remove();
     style.remove();
-  };
+  }
+  // The view already shows a load failure; this keeps a host that ignores `ready` from logging it twice.
+  ready.catch(() => {});
+  dispose.ready = ready;
+  return dispose;
 }
