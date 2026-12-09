@@ -309,9 +309,11 @@ class Browser {
     return page;
   }
   async close() {
-    const exited = new Promise((resolve) => this.proc.once('exit', resolve));
-    this.proc.kill();
-    await exited;
+    if (this.proc.exitCode === null && this.proc.signalCode === null) {
+      const exited = new Promise((resolve) => this.proc.once('exit', resolve));
+      this.send('Browser.close');
+      await exited;
+    }
     fs.rmSync(this.profile, { recursive: true, force: true, maxRetries: 5, retryDelay: 100 });
   }
 }
@@ -372,7 +374,8 @@ class Page {
   }
   async tap(selector, part, at) {
     const { x, y } = await this.target(selector, part, at);
-    await this.send('Input.synthesizeTapGesture', { x, y, gestureSourceType: 'touch' });
+    await this.send('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: [{ x, y }] });
+    await this.send('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] });
   }
   async key(key, modifiers = 0) {
     const map = { Enter: { code: 'Enter', windowsVirtualKeyCode: 13, text: '\r' }, Tab: { code: 'Tab', windowsVirtualKeyCode: 9 }, Escape: { code: 'Escape', windowsVirtualKeyCode: 27 } };
@@ -701,38 +704,41 @@ async function moduleChecks(page, base) {
 
   await check('narrow container switches to the stacked layout and stays readable', async () => {
     await page.viewport(390, 844);
-    await mount(page, { initial: 'tang', width: 390, height: 844 });
-    const m = await page.eval(`(() => { const r = document.querySelector('.ds-root'); return { narrow: r.classList.contains('ds-narrow'), rootOverflow: r.scrollWidth - r.clientWidth, font: parseFloat(getComputedStyle(document.querySelector('.ds-succ-name')).fontSize), panelWidth: document.querySelector('.ds-panel').getBoundingClientRect().width }; })()`);
-    assert(m.narrow);
-    assert(m.rootOverflow <= 1, `root overflows horizontally by ${m.rootOverflow}px`);
-    assert.strictEqual(await page.eval(labelOverlaps()), 0, 'node labels overlap at narrow width');
-    assert(m.font >= 13);
-    assert(m.panelWidth >= 360);
-    assert.strictEqual((await page.eval(axisNodes('tang'))).length, 26);
-    for (let i = 1; i <= 26; i++) {
-      for (const at of ['left', 'right']) await page.target(`.ds-node[data-event="tang:${String(i).padStart(2, '0')}"]`, '.ds-node-label', at);
-    }
-    for (const [part, at] of [['.ds-within-fill', 'centre'], ['.ds-within-text', 'left'], ['.ds-within-text', 'right']]) {
-      await page.tap('.ds-bar[data-regime="wuzhou"]', part, at);
-      await page.waitFor(`document.querySelector('.ds-detail[data-kind="regime"][data-id="wuzhou"]')`);
+    try {
+      await mount(page, { initial: 'tang', width: 390, height: 844 });
+      const m = await page.eval(`(() => { const r = document.querySelector('.ds-root'); return { narrow: r.classList.contains('ds-narrow'), rootOverflow: r.scrollWidth - r.clientWidth, font: parseFloat(getComputedStyle(document.querySelector('.ds-succ-name')).fontSize), panelWidth: document.querySelector('.ds-panel').getBoundingClientRect().width }; })()`);
+      assert(m.narrow);
+      assert(m.rootOverflow <= 1, `root overflows horizontally by ${m.rootOverflow}px`);
+      assert.strictEqual(await page.eval(labelOverlaps()), 0, 'node labels overlap at narrow width');
+      assert(m.font >= 13);
+      assert(m.panelWidth >= 360);
+      assert.strictEqual((await page.eval(axisNodes('tang'))).length, 26);
+      for (let i = 1; i <= 26; i++) {
+        for (const at of ['left', 'right']) await page.target(`.ds-node[data-event="tang:${String(i).padStart(2, '0')}"]`, '.ds-node-label', at);
+      }
+      for (const [part, at] of [['.ds-within-fill', 'centre'], ['.ds-within-text', 'left'], ['.ds-within-text', 'right']]) {
+        await page.tap('.ds-bar[data-regime="wuzhou"]', part, at);
+        await page.waitFor(`document.querySelector('.ds-detail[data-kind="regime"][data-id="wuzhou"]')`);
+        await page.tap('[data-action="back"]');
+        await page.waitFor(`document.querySelector('.ds-detail[data-kind="period"][data-id="tang"]')`);
+      }
+      await page.shot('narrow-tang');
+      await mount(page, { initial: 'liao', width: 390, height: 844 });
+      for (const at of ['left', 'right']) await page.target('.ds-bar[data-regime="beiliao"]', '.ds-bar-label', at);
+      await page.tap('.ds-bar[data-regime="beiliao"]', '.ds-bar-label', 'right');
+      await page.waitFor(`document.querySelector('.ds-detail[data-kind="regime"][data-id="beiliao"]')`);
+      await page.shot('narrow-liao');
+      await mount(page, { initial: 'tang', width: 390, height: 844 });
+      await page.tap('.ds-node[data-event="tang:06"]', '.ds-node-label');
+      await page.waitFor(`document.querySelector('.ds-detail[data-id="tang:06"]')`);
       await page.tap('[data-action="back"]');
       await page.waitFor(`document.querySelector('.ds-detail[data-kind="period"][data-id="tang"]')`);
+      await page.tap('.ds-node[data-event="tang:24"]', '.ds-node-label');
+      await page.waitFor(`document.querySelector('.ds-detail[data-id="tang:24"]')`);
+      await page.shot('narrow-detail');
+    } finally {
+      await page.viewport(1280, 820);
     }
-    await page.shot('narrow-tang');
-    await mount(page, { initial: 'liao', width: 390, height: 844 });
-    for (const at of ['left', 'right']) await page.target('.ds-bar[data-regime="beiliao"]', '.ds-bar-label', at);
-    await page.tap('.ds-bar[data-regime="beiliao"]', '.ds-bar-label', 'right');
-    await page.waitFor(`document.querySelector('.ds-detail[data-kind="regime"][data-id="beiliao"]')`);
-    await page.shot('narrow-liao');
-    await mount(page, { initial: 'tang', width: 390, height: 844 });
-    await page.tap('.ds-node[data-event="tang:06"]', '.ds-node-label');
-    await page.waitFor(`document.querySelector('.ds-detail[data-id="tang:06"]')`);
-    await page.tap('[data-action="back"]');
-    await page.waitFor(`document.querySelector('.ds-detail[data-kind="period"][data-id="tang"]')`);
-    await page.tap('.ds-node[data-event="tang:24"]', '.ds-node-label');
-    await page.waitFor(`document.querySelector('.ds-detail[data-id="tang:24"]')`);
-    await page.shot('narrow-detail');
-    await page.viewport(1280, 820);
   });
 
   await check('keyboard: Enter keeps focus on the period, opens a node, and 返回 restores focus', async () => {
@@ -879,6 +885,8 @@ async function main() {
   const base = `http://127.0.0.1:${server.address().port}`;
   const browser = new Browser(bin);
   try {
+    const { product } = await browser.send('Browser.getVersion');
+    console.log(`browser ${product} (${bin})`);
     const page = await browser.page(1280, 820);
     await moduleChecks(page, base);
     await siteChecks(page, base);
