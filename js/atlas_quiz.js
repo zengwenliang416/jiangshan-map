@@ -271,6 +271,7 @@
     }
 
     stopChallenge(keepPaneState = false) {
+      const studySession = this.challenge && this.challenge.variant === 'study' ? this.challenge : null;
       this.challenge = null;
       syncShareControls(this, false);
       this._syncChallengeMobileDock();
@@ -316,6 +317,7 @@
         this._animateCameraTo(back.camera);
       }
       this._syncDocumentSeoMeta();
+      if (studySession) this._studyTeardown(studySession);
     }
 
     _renderChallengeQuestionText() {
@@ -430,6 +432,11 @@
 
     _syncChallengeMobileDock() {
       const dock = this._id('challenge-mobile-dock');
+      if (this.challenge && this.challenge.variant === 'study') {
+        if (dock) dock.classList.add('is-hidden');
+        this._studySyncPin();
+        return;
+      }
       const hint = this._id('challenge-mobile-hint');
       const cta = this._id('act-quiz-mobile-cta');
       const finishRow = this._id('challenge-mobile-finish-actions');
@@ -621,6 +628,7 @@
     _previewLocatePin(svgX, svgY) {
       const q = this.challenge;
       if (!q || q.answered) return;
+      if (q.variant === 'study' && !this._studyAcceptsPin()) return;
       q.pendingGuess = [svgX, svgY];
       this.grpChallenge.innerHTML = '';
       this._drawQuizMark(svgX, svgY, false);
@@ -767,6 +775,10 @@
     _evaluateLocateClick(svgX, svgY) {
       const q = this.challenge;
       if (!q || q.answered) return;
+      if (q.variant === 'study') {
+        this._studyConfirmPin(svgX, svgY);
+        return;
+      }
       q.answered = true;
       q.pendingGuess = null;
       this.grpChallenge.innerHTML = '';

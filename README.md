@@ -102,6 +102,19 @@ Think you know Chinese historical geography? Click **`Quiz`** in the top toolbar
 
 ---
 
+### Feature 5: Civil-Service Exam Practice (考公模式, Chinese only)
+
+Open **「考公模式」** from the **⋯** menu, or switch to it on the Map Pinpoint card. The chronicle sidebar becomes a question board and the map sets and explains the questions.
+- **Four modules, five question types**: modern geography, history, poetry & solar terms, and regional policy, played one module at a time or mixed, 10 / 20 / 40 questions per round. Types are single choice, blind-map pin drops (scored only by the card's judgement circle), chronological ordering (drag, or keyboard: Space to pick up, ↑ ↓ to move), matching, and flash cards.
+- **Nothing is revealed before you answer**: place names are hidden and the timeline is locked while you answer; afterwards the board shows the explanation, the common trap and sources, and the map marks the answer and comparison places. Comparison marks are never scored, and places from another period are labelled with their own year or dynasty.
+- **Progress stays on your device**: scores, the wrong-answer book, per-module accuracy and an unfinished round live in `localStorage` (`jiangshan.kaogong.v1`) and survive a reload. A redone question leaves the wrong-answer book after two correct answers in a row; records can be exported as JSON or cleared. No account and no upload.
+- On phones the board is a bottom drawer with collapsed, answering and explanation heights.
+- The question bank is in Chinese only, so the entry is hidden in the English interface.
+
+Cards are written in `data/study/`, which the site never reads. `node scripts/build_study_bundle.js` generates the lazily loaded `js/study-mode/study_bank.js` from them and CI checks it with `--check`; `node --test scripts/tests/study_mode.test.js` covers grading, local storage, map reference resolution, answer leaks before answering, and that no place marked as a distractor on a pin-drop card is scored correct.
+
+---
+
 ### Further Reading: Topic Guides
 
 Prefer reading to dragging the map? The [**Topic Guides**](https://deanchen.me/jiangshan-map/topics/) (in Chinese) turn the atlas into static pages you can read, search and share: major event storylines, poetic routes and famous battles, territory and administrative changes across the 18 eras, and chronicles of historical figures, cities and passes. Years, places and people on each page jump straight back to the matching view of the map.

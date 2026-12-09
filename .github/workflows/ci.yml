@@ -42,6 +42,12 @@ jobs:
       - name: Audit static topic guides integrity and historical invariants
         run: node scripts/audit_topics.js --check
 
+      - name: Verify the study-mode question bundle is up to date
+        run: node scripts/build_study_bundle.js --check
+
+      - name: Test study-mode grading, storage and map references
+        run: node --test scripts/tests/study_mode.test.js
+
       - name: Test the click-stats Worker
         run: node workers/stats/test.js
 

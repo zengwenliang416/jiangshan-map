@@ -2633,6 +2633,50 @@ html[lang="en"] #gesture-guide {
   font-weight: 600;
 }
 
+/* Study-mode entry points; the board itself is styled by js/study-mode/study_mode.css. */
+.mode-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 2px;
+  border-radius: 999px;
+  background: rgba(43, 38, 34, 0.06);
+}
+
+button.mode-pill {
+  cursor: pointer;
+  font: inherit;
+  font-size: 11.5px;
+}
+
+button.mode-pill:hover,
+button.mode-pill:focus-visible {
+  color: var(--vermilion);
+}
+
+.new-mark {
+  display: inline-block;
+  margin-left: 4px;
+  padding: 0 4px;
+  border-radius: 4px;
+  background: var(--amber-gold);
+  color: #fff;
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 15px;
+  vertical-align: 1px;
+}
+
+html[lang='en'] .study-entry {
+  display: none;
+}
+
+#study-board,
+#dynasty-study-host,
+#act-dynasty-return {
+  display: none;
+}
+
 .pill-badge {
   background: rgba(181, 69, 47, 0.12);
   color: var(--vermilion);

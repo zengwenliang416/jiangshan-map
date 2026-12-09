@@ -921,11 +921,28 @@
       return this._challengeReadyPromise;
     }
 
+    _openStudy(opts = {}) {
+      if (typeof this.closeAnnotateBar === 'function') this.closeAnnotateBar();
+      if (!this._studyPromise) {
+        this._studyPromise = Promise.all([
+          this._ensureQuiz(),
+          typeof this.openStudy === 'function' ||
+            this._loadScriptOnce(this._lazyAssetUrl('js/study-mode/study_mode.js', 'vStudy')),
+        ]).then(([quizOk]) => {
+          if (quizOk && typeof this.openStudy === 'function') return true;
+          this._studyPromise = null;
+          return false;
+        });
+      }
+      return this._studyPromise.then((ok) => ok && this.openStudy(opts));
+    }
+
     _syncChallengeTriggerUi() {
       const btn = this._id('act-challenge');
       const full = this._id('lbl-challenge-full');
       const shortLbl = this._id('lbl-challenge-short');
       const active = Boolean(this.challenge);
+      const study = active && this.challenge.variant === 'study';
       const isEn = this.locale === 'en';
       if (btn) {
         btn.classList.toggle('is-active', active);
@@ -933,16 +950,16 @@
         btn.title = active
           ? isEn
             ? 'Quiz active · Click to exit'
-            : this._zh('挑战进行中 · 点击退出')
+            : this._zh(study ? '考公模式 · 点击退出' : '挑战进行中 · 点击退出')
           : isEn
             ? 'Map Pinpoint · Ancient Place Quiz'
             : this._zh('舆图小试 · 古地名定位挑战');
       }
       if (full) {
-        full.textContent = isEn ? 'Quiz' : this._zh('舆图小试');
+        full.textContent = isEn ? 'Quiz' : this._zh(study ? '考公模式' : '舆图小试');
       }
       if (shortLbl) {
-        shortLbl.textContent = isEn ? 'Quiz' : this._zh('小试');
+        shortLbl.textContent = isEn ? 'Quiz' : this._zh(study ? '考公' : '小试');
       }
     }
 
@@ -2659,7 +2676,9 @@
           'is-hidden',
           !this.challenge.answered || Boolean(chkM && !chkM.checked)
         );
-        if (this.challenge.finished || this.challenge.index >= this.challenge.deck.length) {
+        if (this.challenge.variant === 'study') {
+          this._studyRefresh();
+        } else if (this.challenge.finished || this.challenge.index >= this.challenge.deck.length) {
           this._finishChallenge();
         } else if (this.challenge.answered) {
           this._renderChallengeQuestionText();
@@ -9326,7 +9345,7 @@
       // Scale static markers (milestones, journey waypoints, directional chevrons, challenge pins, genealogy overlays)
       this.svg
         .querySelectorAll(
-          '.milestone-pin, #grp-journey g[data-x], #grp-challenge g[data-x], #grp-genealogy g[data-x], #grp-annotations g[data-x]'
+          '.milestone-pin, #grp-journey g[data-x], #grp-challenge g[data-x], #grp-study g[data-x], #grp-genealogy g[data-x], #grp-annotations g[data-x]'
         )
         .forEach((node) => {
           if (this.activePerson && node.classList && node.classList.contains('journey-node')) {
@@ -10953,6 +10972,7 @@
     // Dismiss the topmost active popover, sheet, or mode one layer at a time.
     _dismissTopOverlay() {
       if (this._closeFeedbackModal && this._closeFeedbackModal()) return true;
+      if (this._dynastyHost && this.closeDynastyStudy()) return true;
       if (this._closeMobileYearEditor && this._closeMobileYearEditor()) return true;
       if (this._closeLocalePopover && this._closeLocalePopover()) return true;
       if (this._closeMorePopover && this._closeMorePopover()) return true;
@@ -11580,6 +11600,8 @@
         morePopover.addEventListener('click', () => {
           this._closeMorePopover();
         });
+        const studyBtn = this._id('act-more-study');
+        if (studyBtn) studyBtn.addEventListener('click', () => this._openStudy());
         const copyLinkBtn = this._id('act-more-copy-link');
         if (copyLinkBtn) {
           copyLinkBtn.addEventListener('click', (e) => {
@@ -11763,6 +11785,15 @@
       });
 
       this._id('act-close-challenge').addEventListener('click', () => this.stopChallenge());
+      const chalStudyBtn = this._id('act-challenge-study');
+      if (chalStudyBtn) chalStudyBtn.addEventListener('click', () => this._openStudy());
+      const dynastyBtn = this._id('act-dynasty-study');
+      if (dynastyBtn) {
+        dynastyBtn.addEventListener('click', () => {
+          if (this._dynastyHost) this.closeDynastyStudy();
+          else this._openStudy({ panel: 'dynasty' });
+        });
+      }
       this._id('act-next-round').addEventListener('click', () => {
         if (!this.challenge || this._id('act-next-round').onclick) return;
         if (this.challenge.pendingGuess && !this.challenge.answered) {
@@ -11947,7 +11978,8 @@
         }
         if (
           e.target &&
-          (e.target.tagName === 'TEXTAREA' || (e.target.closest && e.target.closest('#feedback-modal')))
+          (e.target.tagName === 'TEXTAREA' ||
+            (e.target.closest && e.target.closest('#feedback-modal, #study-board, #dynasty-study-host')))
         ) {
           return;
         }
