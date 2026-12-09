@@ -266,6 +266,16 @@ function startServer() {
   return new Promise((resolve) => server.listen(0, '127.0.0.1', () => resolve(server)));
 }
 
+const CHROME_EXIT_MS = 5000;
+
+function settleWithin(promise, ms) {
+  let timer;
+  const timeout = new Promise((resolve) => {
+    timer = setTimeout(resolve, ms, null);
+  });
+  return Promise.race([promise, timeout]).finally(() => clearTimeout(timer));
+}
+
 class Browser {
   constructor(bin) {
     this.profile = fs.mkdtempSync(path.join(os.tmpdir(), 'ds-chrome-'));
@@ -276,6 +286,16 @@ class Browser {
     this.out = this.proc.stdio[3];
     this.seq = 0;
     this.pending = new Map();
+    this.gone = null;
+    this.exited = new Promise((resolve) => {
+      this.proc.once('exit', (code, signal) => {
+        this.abandon(new Error(`Chrome exited (${signal || code})`));
+        resolve({ code, signal });
+      });
+    });
+    this.proc.once('error', (error) => this.abandon(error));
+    this.out.on('error', (error) => this.abandon(error));
+    this.proc.stdio[4].on('error', (error) => this.abandon(error));
     let buf = Buffer.alloc(0);
     this.proc.stdio[4].on('data', (chunk) => {
       buf = Buffer.concat([buf, chunk]);
@@ -292,12 +312,18 @@ class Browser {
       }
     });
   }
+  abandon(error) {
+    if (!this.gone) this.gone = error;
+    for (const { method, reject } of this.pending.values()) reject(new Error(`${method}: ${error.message}`));
+    this.pending.clear();
+  }
   send(method, params = {}, sessionId) {
+    if (this.gone) return Promise.reject(new Error(`${method}: ${this.gone.message}`));
     const id = ++this.seq;
     const msg = { id, method, params };
     if (sessionId) msg.sessionId = sessionId;
     this.out.write(`${JSON.stringify(msg)}\0`);
-    return new Promise((resolve, reject) => this.pending.set(id, { resolve, reject }));
+    return new Promise((resolve, reject) => this.pending.set(id, { method, resolve, reject }));
   }
   async page(width, height) {
     const { targetId } = await this.send('Target.createTarget', { url: 'about:blank' });
@@ -309,10 +335,14 @@ class Browser {
     return page;
   }
   async close() {
-    if (this.proc.exitCode === null && this.proc.signalCode === null) {
-      const exited = new Promise((resolve) => this.proc.once('exit', resolve));
-      this.send('Browser.close');
-      await exited;
+    const reply = this.send('Browser.close').then(() => 'acknowledged', (error) => error.message);
+    if (!(await settleWithin(this.exited, CHROME_EXIT_MS))) {
+      const answer = (await settleWithin(reply, 0)) || 'no reply';
+      console.warn(`Chrome pid ${this.proc.pid} did not exit within ${CHROME_EXIT_MS} ms of Browser.close (${answer}); sending SIGKILL`);
+      this.proc.kill('SIGKILL');
+      if (!(await settleWithin(this.exited, CHROME_EXIT_MS))) {
+        throw new Error(`Chrome pid ${this.proc.pid} still runs ${CHROME_EXIT_MS} ms after SIGKILL; profile ${this.profile} left in place`);
+      }
     }
     fs.rmSync(this.profile, { recursive: true, force: true, maxRetries: 5, retryDelay: 100 });
   }
@@ -703,8 +733,8 @@ async function moduleChecks(page, base) {
   });
 
   await check('narrow container switches to the stacked layout and stays readable', async () => {
-    await page.viewport(390, 844);
     try {
+      await page.viewport(390, 844);
       await mount(page, { initial: 'tang', width: 390, height: 844 });
       const m = await page.eval(`(() => { const r = document.querySelector('.ds-root'); return { narrow: r.classList.contains('ds-narrow'), rootOverflow: r.scrollWidth - r.clientWidth, font: parseFloat(getComputedStyle(document.querySelector('.ds-succ-name')).fontSize), panelWidth: document.querySelector('.ds-panel').getBoundingClientRect().width }; })()`);
       assert(m.narrow);
@@ -882,16 +912,19 @@ async function main() {
     process.exit(1);
   }
   const server = await startServer();
-  const base = `http://127.0.0.1:${server.address().port}`;
-  const browser = new Browser(bin);
   try {
-    const { product } = await browser.send('Browser.getVersion');
-    console.log(`browser ${product} (${bin})`);
-    const page = await browser.page(1280, 820);
-    await moduleChecks(page, base);
-    await siteChecks(page, base);
+    const base = `http://127.0.0.1:${server.address().port}`;
+    const browser = new Browser(bin);
+    try {
+      const { product } = await browser.send('Browser.getVersion');
+      console.log(`browser ${product} (${bin})`);
+      const page = await browser.page(1280, 820);
+      await moduleChecks(page, base);
+      await siteChecks(page, base);
+    } finally {
+      await browser.close();
+    }
   } finally {
-    await browser.close();
     server.close();
   }
   const failed = results.filter((r) => !r.ok);
