@@ -1083,7 +1083,8 @@
       this._svgNode('circle', { class: 'answer-ink', r: 7.5, transform: 'rotate(-35)' }, aPin);
       this._svgNode('circle', { class: 'answer-dot', r: 1.8 }, aPin);
       const label = this._svgNode('text', { class: 'answer-label study-answer-label', x: 10, y: 3.4 }, aPin);
-      label.textContent = this._mapText(card.answer.modern ? `${card.answer.label}（今${card.answer.modern}）` : card.answer.label);
+      const modern = card.answer.modern ? card.answer.modern.replace(/^今/, '') : '';
+      label.textContent = this._mapText(modern ? `${card.answer.label}（今${modern}）` : card.answer.label);
       this._drawQuizMark(guessSvg[0], guessSvg[1], true);
       const mark = this.grpChallenge.querySelector('.quiz-mark');
       if (mark) {
@@ -1873,6 +1874,7 @@
             numbered: true,
             lines: stops.length > 1 ? [stops.map((s) => s.coord)] : [],
             areas: [],
+            year: stops.length === 1 && Number.isFinite(stops[0].year) ? stops[0].year : undefined,
           };
         }
         case 'label': {
@@ -2073,7 +2075,8 @@
           this._svgNode('circle', { class: 'study-pin-dot', r: role === 'answer' ? 1.8 : 1.3 }, pin);
         }
         let text = '';
-        if (r.numbered) text = `${i + 1} ${r.pointLabels[i] || ''}`.trim();
+        if (r.numbered && h.label) text = i === 0 ? label : `${i + 1} ${r.pointLabels[i] || ''}`.trim();
+        else if (r.numbered) text = `${i + 1} ${r.pointLabels[i] || ''}`.trim();
         else if (i === 0) text = label || '';
         if (r.schematic && i === 0) text = `${text}（示意）`;
         if (text) {
