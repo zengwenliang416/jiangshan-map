@@ -61,6 +61,12 @@ const LAZY_ATTR_ASSETS = [
   { attr: 'data-v-pinyin', datasetKey: 'vPinyin', relPath: 'js/event_pinyin.js' },
   { attr: 'data-v-quiz', datasetKey: 'vQuiz', relPath: 'js/atlas_quiz.js' },
   { attr: 'data-v-api', datasetKey: 'vApi', relPath: 'js/atlas_api.js' },
+  { attr: 'data-v-study', datasetKey: 'vStudy', relPath: 'js/study-mode/study_mode.js' },
+  { attr: 'data-v-study-engine', datasetKey: 'vStudyEngine', relPath: 'js/study-mode/study_engine.js' },
+  { attr: 'data-v-study-bank', datasetKey: 'vStudyBank', relPath: 'js/study-mode/study_bank.js' },
+  { attr: 'data-v-study-css', datasetKey: 'vStudyCss', relPath: 'js/study-mode/study_mode.css' },
+  { attr: 'data-v-dynasty-study', datasetKey: 'vDynastyStudy', relPath: 'js/dynasty-study/index.js' },
+  { attr: 'data-v-study-geo', datasetKey: 'vStudyGeo', relPath: 'js/study-geo/index.js' },
 ];
 
 // Lazy bundles that index.html also preloads from an inline script (single-quoted URL).

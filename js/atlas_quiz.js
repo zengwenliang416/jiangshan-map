@@ -222,6 +222,7 @@
     }
 
     startChallenge(opts = {}) {
+      if (typeof this.closeDynastyStudy === 'function') this.closeDynastyStudy();
       this._recordGestureClick();
       this.stopAutoplay();
       if (typeof this._closeMobileYearEditor === 'function') this._closeMobileYearEditor();
@@ -251,6 +252,7 @@
         answered: false,
       };
       this._syncImmersivePaneState();
+      if (typeof this._syncStudyGeoOverlay === 'function') this._syncStudyGeoOverlay();
       this._id('challenge-card').classList.remove('is-hidden');
       if (typeof this._syncChallengeTriggerUi === 'function') {
         this._syncChallengeTriggerUi();
@@ -271,6 +273,7 @@
     }
 
     stopChallenge(keepPaneState = false) {
+      const studySession = this.challenge && this.challenge.variant === 'study' ? this.challenge : null;
       this.challenge = null;
       syncShareControls(this, false);
       this._syncChallengeMobileDock();
@@ -316,6 +319,8 @@
         this._animateCameraTo(back.camera);
       }
       this._syncDocumentSeoMeta();
+      if (studySession) this._studyTeardown(studySession);
+      if (typeof this._syncStudyGeoOverlay === 'function') this._syncStudyGeoOverlay();
     }
 
     _renderChallengeQuestionText() {
@@ -430,6 +435,11 @@
 
     _syncChallengeMobileDock() {
       const dock = this._id('challenge-mobile-dock');
+      if (this.challenge && this.challenge.variant === 'study') {
+        if (dock) dock.classList.add('is-hidden');
+        this._studySyncPin();
+        return;
+      }
       const hint = this._id('challenge-mobile-hint');
       const cta = this._id('act-quiz-mobile-cta');
       const finishRow = this._id('challenge-mobile-finish-actions');
@@ -621,6 +631,7 @@
     _previewLocatePin(svgX, svgY) {
       const q = this.challenge;
       if (!q || q.answered) return;
+      if (q.variant === 'study' && !this._studyAcceptsPin()) return;
       q.pendingGuess = [svgX, svgY];
       this.grpChallenge.innerHTML = '';
       this._drawQuizMark(svgX, svgY, false);
@@ -767,6 +778,10 @@
     _evaluateLocateClick(svgX, svgY) {
       const q = this.challenge;
       if (!q || q.answered) return;
+      if (q.variant === 'study') {
+        this._studyConfirmPin(svgX, svgY);
+        return;
+      }
       q.answered = true;
       q.pendingGuess = null;
       this.grpChallenge.innerHTML = '';

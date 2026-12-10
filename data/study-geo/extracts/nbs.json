@@ -1,0 +1,51 @@
+{
+  "crops": {
+    "cotton-2025": {
+      "page": "https://www.stats.gov.cn/sj/zxfb/202512/t20251226_1962156.html",
+      "table": "2025年全国及各省（区、市）棉花产量",
+      "tableSha256": "6171a998f1a52fe7db7660d2f97bf69d2e661cc24dfab69cab70db377c0a55c7",
+      "topProvinces": [
+        "新疆",
+        "山东",
+        "湖北"
+      ]
+    },
+    "early-rice-2025": {
+      "page": "https://www.stats.gov.cn/sj/zxfb/202508/t20250822_1960862.html",
+      "table": "2025年全国及各省（区、市）早稻产量",
+      "tableSha256": "4ce6faf258c4f3e0cf385834a49fbd4625fd030e29b3ed595b7a4b5c38689b4a",
+      "topProvinces": [
+        "湖南",
+        "江西",
+        "广东",
+        "广西",
+        "安徽"
+      ]
+    },
+    "grain-2025": {
+      "page": "https://www.stats.gov.cn/sj/zxfb/202512/t20251212_1962049.html",
+      "table": "表2 2025年全国及各省（区、市）粮食产量",
+      "tableSha256": "7f4c6ec61c6fae36ec37b191c00edadae0d025c3d8122280842a7ed972e4c833",
+      "topProvinces": [
+        "黑龙江",
+        "河南",
+        "山东",
+        "吉林",
+        "内蒙古"
+      ]
+    },
+    "summer-grain-2025": {
+      "page": "https://www.stats.gov.cn/sj/zxfb/202507/t20250710_1960379.html",
+      "table": "2025年全国及各省（区、市）夏粮产量",
+      "tableSha256": "86df5544aa8a58a20a6ee19c8878bdfa1364763f1d1c22c15bb47ef4d40183f9",
+      "topProvinces": [
+        "河南",
+        "山东",
+        "安徽",
+        "河北",
+        "江苏"
+      ]
+    }
+  },
+  "retrieved": "2026-12-09"
+}

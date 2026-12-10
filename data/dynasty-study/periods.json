@@ -1,0 +1,1589 @@
+[
+ {
+  "id": "xia",
+  "name": "夏",
+  "primary": "xia",
+  "regimes": [
+   "xia"
+  ],
+  "span": {
+   "start": -2070,
+   "end": -1600,
+   "label": "约前2070—约前1600（常用约数）"
+  },
+  "aliases": [
+   "夏朝",
+   "夏后氏"
+  ],
+  "summary": "传统史书中的首个世袭王朝",
+  "significance": "禹、启的传说体现早期王权与世袭的形成；二里头遗址为研究夏商之际的早期国家提供实物证据。",
+  "sources": [
+   {
+    "title": "《史记·夏本纪》",
+    "url": "https://zh.wikisource.org/wiki/史記_(維基文庫點校本)/卷002"
+   },
+   {
+    "title": "《尚书》（含《禹贡》《甘誓》）",
+    "url": "https://zh.wikisource.org/wiki/尚書"
+   },
+   {
+    "title": "《孟子·离娄下》",
+    "url": "https://zh.wikisource.org/wiki/孟子/離婁下"
+   },
+   {
+    "title": "《庄子·天下》",
+    "url": "https://zh.wikisource.org/wiki/莊子/天下"
+   },
+   {
+    "title": "《左传·宣公》《左传·哀公》",
+    "url": "https://zh.wikisource.org/wiki/左傳"
+   },
+   {
+    "title": "朱乃诚：二里头绿松石龙形器考古资料（中国社会科学网，2024-06-21）",
+    "url": "https://www.cssn.cn/skgz/bwyc/202406/t20240621_5760334.shtml"
+   },
+   {
+    "title": "盐田区档案馆转载：2000年《夏商周年表》发布资料",
+    "url": "https://www.yantian.gov.cn/ytdayszxxw/lsjt/content/post_11734666.html"
+   }
+  ],
+  "verify": [
+   "夏的起止年为传统断代约数；诸王在位确年无可靠同时代纪年。",
+   "阳城、斟鄩及鸣条的古地望有异说；二里头未有可确认王朝或都名的同时代文字。",
+   "禹、启、后羿、少康等史事主要据后出文献；《禹贡》成篇年代和《夏小正》材料年代有争议。"
+  ]
+ },
+ {
+  "id": "shang",
+  "name": "商",
+  "primary": "shang",
+  "regimes": [
+   "shang"
+  ],
+  "span": {
+   "start": -1600,
+   "end": -1046,
+   "label": "约前1600—约前1046（夏商周断代工程拟定）"
+  },
+  "aliases": [
+   "殷",
+   "殷商"
+  ],
+  "summary": "以甲骨文和青铜礼器著称的早期王朝",
+  "significance": "殷墟甲骨文与考古遗存可互证商晚期历史；商代留下规模宏大的都邑和成熟的青铜礼器体系。",
+  "sources": [
+   {
+    "title": "《史记·殷本纪》",
+    "url": "https://zh.wikisource.org/wiki/史記_(維基文庫點校本)/卷003"
+   },
+   {
+    "title": "《史记·周本纪》",
+    "url": "https://zh.wikisource.org/wiki/史記_(維基文庫點校本)/卷004"
+   },
+   {
+    "title": "《尚书》",
+    "url": "https://zh.wikisource.org/wiki/尚書"
+   },
+   {
+    "title": "《孟子·离娄下》",
+    "url": "https://zh.wikisource.org/wiki/孟子/離婁下"
+   },
+   {
+    "title": "中国国家博物馆：青铜之王——后母戊鼎",
+    "url": "https://www.chnmuseum.cn/Portals/0/web/zt/100n/guobao_content-4.html?id=26"
+   },
+   {
+    "title": "中国国家博物馆：中华史诗美术大展（殷墟与甲骨文）",
+    "url": "https://en.chnmuseum.cn/Portals/0/web/exhibition/exhibitions/161120Chines-Epic/"
+   }
+  ],
+  "verify": [
+   "商初亳及隞、相、邢古地望未定；盘庚迁都经过在《史记》等文献之间及考古城址对应上有分歧。",
+   "商王盘庚、武丁的精确公元纪年有分歧；商王生名、日名与后世庙谥体系不宜直接对应。",
+   "前1046采用夏商周断代工程通行口径；克商确年及牧野倒戈细节仍有讨论。"
+  ]
+ },
+ {
+  "id": "xizhou",
+  "name": "西周",
+  "primary": "xizhou",
+  "regimes": [
+   "xizhou"
+  ],
+  "span": {
+   "start": -1046,
+   "end": -771,
+   "label": "约前1046（夏商周断代工程拟定）—前771"
+  },
+  "aliases": [
+   "西周王朝"
+  ],
+  "summary": "以分封、宗法和礼乐为特色的王朝",
+  "significance": "分封与宗法将周王室和诸侯联系起来；西周青铜铭文是研究早期国家、典章与文字的重要史料。",
+  "sources": [
+   {
+    "title": "《史记·周本纪》",
+    "url": "https://zh.wikisource.org/wiki/史記_(維基文庫點校本)/卷004"
+   },
+   {
+    "title": "《史记·鲁周公世家》",
+    "url": "https://zh.wikisource.org/wiki/史記_(維基文庫點校本)/卷033"
+   },
+   {
+    "title": "《国语·周语上》",
+    "url": "https://zh.wikisource.org/wiki/國語/卷01"
+   },
+   {
+    "title": "《尚书》",
+    "url": "https://zh.wikisource.org/wiki/尚書"
+   },
+   {
+    "title": "《诗经》",
+    "url": "https://zh.wikisource.org/wiki/詩經"
+   },
+   {
+    "title": "人民日报：早期中国与何尊等考古文物（2025-10-02）",
+    "url": "https://paper.people.com.cn/rmrb/pc/attachement/202510/02/7af746e8-ecd0-4f4a-be7e-2d38165d9542.pdf"
+   }
+  ],
+  "verify": [
+   "克商及西周早、中期若干王的绝对纪年有不同方案，前1046取通行断代。",
+   "共和执政者：《史记》称召公、周公二相行政，其他古籍有共伯和说。",
+   "烽火戏诸侯的真实性及井田制的实际推行范围有争议。"
+  ]
+ },
+ {
+  "id": "chunqiu",
+  "name": "春秋",
+  "primary": "dongzhou",
+  "regimes": [
+   "dongzhou",
+   "cq-qi",
+   "cq-jin",
+   "chu",
+   "qinguo",
+   "cq-song",
+   "cq-wu",
+   "cq-yue"
+  ],
+  "span": {
+   "start": -770,
+   "end": -476,
+   "label": "前770—前476（通行教材口径）"
+  },
+  "aliases": [
+   "春秋时期",
+   "东周前期"
+  ],
+  "summary": "周王室衰微、诸侯争当霸主的东周前期",
+  "significance": "诸侯争霸与兼并改变了分封秩序，礼制和政治发生变化，孔子及早期儒学兴起。",
+  "sources": [
+   {
+    "title": "《史记·十二诸侯年表》",
+    "url": "https://zh.wikisource.org/wiki/史記_(維基文庫點校本)/卷014"
+   },
+   {
+    "title": "《左传》",
+    "url": "https://zh.wikisource.org/wiki/左傳"
+   },
+   {
+    "title": "《史记索隐》卷五（四库全书本）",
+    "url": "https://zh.wikisource.org/zh-hans/史記索隱_(四庫全書本)/卷05"
+   },
+   {
+    "title": "《荀子·王霸》",
+    "url": "https://zh.wikisource.org/wiki/荀子/王霸篇"
+   },
+   {
+    "title": "《史记·越王勾践世家》",
+    "url": "https://zh.wikisource.org/wiki/史記_(維基文庫點校本)/卷041"
+   },
+   {
+    "title": "《史记·管晏列传》",
+    "url": "https://zh.wikisource.org/wiki/史記_(維基文庫點校本)/卷062"
+   },
+   {
+    "title": "《韩非子·说林上》",
+    "url": "https://zh.wikisource.org/wiki/韓非子/說林上"
+   }
+  ],
+  "verify": [
+   "春秋、战国分界有前476/475、前453、前403等口径；本数据按前476/475分段，越灭吴因此跨段。",
+   "春秋五霸并非固定名次；此处仅并列《史记索隐》《荀子·王霸》两种名单。",
+   "晋早期绛的地望、《左传》及《孙子兵法》的作者或成书过程存在争论。",
+   "越王勾践起止年有异说；卧薪细节不据《史记》确证。"
+  ]
+ },
+ {
+  "id": "zhanguo",
+  "name": "战国",
+  "primary": "dongzhou",
+  "regimes": [
+   "dongzhou",
+   "qinguo",
+   "chu",
+   "zg-wei",
+   "zg-han",
+   "zg-zhao",
+   "zg-tianqi",
+   "zg-yan"
+  ],
+  "span": {
+   "start": -475,
+   "end": -221,
+   "label": "前475—前221（通行教材口径）"
+  },
+  "mapKey": "zhanguo",
+  "aliases": [
+   "战国时期",
+   "东周后期"
+  ],
+  "summary": "七雄兼并、各国变法与诸子争鸣的时期",
+  "significance": "兼并战争与变法促成领土国家和官僚治理；百家争鸣奠定后世诸多思想传统，最终由秦完成统一。",
+  "sources": [
+   {
+    "title": "《史记·六国年表》",
+    "url": "https://zh.wikisource.org/wiki/史記_(維基文庫點校本)/卷015"
+   },
+   {
+    "title": "《史记·商君列传》",
+    "url": "https://zh.wikisource.org/wiki/史記_(維基文庫點校本)/卷068"
+   },
+   {
+    "title": "《史记·孙子吴起列传》",
+    "url": "https://zh.wikisource.org/wiki/史記_(維基文庫點校本)/卷065"
+   },
+   {
+    "title": "《史记·廉颇蔺相如列传》",
+    "url": "https://zh.wikisource.org/wiki/史記_(維基文庫點校本)/卷081"
+   },
+   {
+    "title": "《资治通鉴·周纪一》",
+    "url": "https://zh.wikisource.org/wiki/資治通鑑/卷001"
+   },
+   {
+    "title": "《战国策》传本入口",
+    "url": "https://zh.wikisource.org/wiki/戰國策"
+   },
+   {
+    "title": "《史记·秦始皇本纪》",
+    "url": "https://zh.wikisource.org/wiki/史記_(維基文庫點校本)/卷006"
+   }
+  ],
+  "verify": [
+   "战国上限有前475/476、前453、前403等口径；前475是本数据教材分段，非唯一公认年。",
+   "魏文侯、魏惠王、齐威王、燕昭王起止年及魏迁大梁确年有异说；马陵之战纪年及在位齐王有不同系年。",
+   "《法经》原本不存；李悝归属为后世文献记载，具体内容及文本关系不能直接核实。"
+  ]
+ },
+ {
+  "id": "qin",
+  "name": "秦",
+  "primary": "qin",
+  "regimes": [
+   "qin"
+  ],
+  "span": {
+   "start": -221,
+   "end": -207,
+   "label": "前221—前207（通行教材口径；亦见前206）"
+  },
+  "mapKey": "qin",
+  "aliases": [
+   "秦朝",
+   "秦帝国"
+  ],
+  "summary": "中国首个统一的多民族封建国家",
+  "significance": "秦统一六国，以皇帝、中央官制和郡县制组织帝国，推行文字及度量衡等统一，为后世国家制度奠基。",
+  "sources": [
+   {
+    "title": "《史记·秦始皇本纪》",
+    "url": "https://zh.wikisource.org/wiki/史記_(維基文庫點校本)/卷006"
+   },
+   {
+    "title": "《史记·项羽本纪》",
+    "url": "https://zh.wikisource.org/wiki/史記_(維基文庫點校本)/卷007"
+   },
+   {
+    "title": "《史记·高祖本纪》",
+    "url": "https://zh.wikisource.org/wiki/史記_(維基文庫點校本)/卷008"
+   },
+   {
+    "title": "《史记·陈涉世家》",
+    "url": "https://zh.wikisource.org/wiki/史記_(維基文庫點校本)/卷048"
+   },
+   {
+    "title": "国家税务总局：睡虎地秦简资料",
+    "url": "https://www.chinatax.gov.cn/chinatax/c103143/c5251315/content.html"
+   },
+   {
+    "title": "新华社：秦俑彩绘等考古资料（2024-12-04）",
+    "url": "https://www.xinhuanet.com/20241204/097825f7fdec4699aa4e04391fa26a04/c.html"
+   },
+   {
+    "title": "中公教育：国考行测常识判断历史知识与练习（2025-06-06，非真题）",
+    "url": "https://sa.offcn.com/html/2025/06/365189.html"
+   }
+  ],
+  "verify": [
+   "秦末纪年常标前207或前206；《史记》有秦二世三年与汉元年十月相接的记法，注意秦汉以十月为岁首及换算口径。",
+   "子婴父系身份在传世材料与注家中不一致；只用子婴通称。",
+   "《史记》所说被坑杀者身份、规模及细节仍有争论，不将人数和职业写作定论。"
+  ]
+ },
+ {
+  "id": "xihan",
+  "name": "西汉",
+  "primary": "xihan",
+  "regimes": [
+   "xihan",
+   "xichu",
+   "xin",
+   "gengshi"
+  ],
+  "span": {
+   "start": -202,
+   "end": 9,
+   "label": "前202—公元9（称帝口径；亦从前206年汉王纪年起算）"
+  },
+  "mapKey": "xihan",
+  "aliases": [
+   "前汉"
+  ],
+  "summary": "承秦制而调整、开拓丝绸之路的汉帝国",
+  "significance": "西汉形成长久影响后世的帝国制度与文化传统；文景之治、汉武帝开拓及张骞通西域是关键节点。",
+  "sources": [
+   {
+    "title": "《史记·高祖本纪》及相关列传",
+    "url": "https://zh.wikisource.org/wiki/史記"
+   },
+   {
+    "title": "《汉书》帝纪、列传总目录",
+    "url": "https://zh.wikisource.org/wiki/漢書"
+   },
+   {
+    "title": "《汉书·高帝纪下》",
+    "url": "https://zh.wikisource.org/wiki/漢書/卷001",
+    "chapter": "高帝纪"
+   },
+   {
+    "title": "《汉书·武帝纪》",
+    "url": "https://zh.wikisource.org/wiki/漢書/卷006"
+   },
+   {
+    "title": "《汉书·百官公卿表》",
+    "url": "https://zh.wikisource.org/wiki/漢書/卷019"
+   },
+   {
+    "title": "《汉书·王莽传上》",
+    "url": "https://zh.wikisource.org/wiki/漢書/卷099上",
+    "chapter": "王莽传第六十九上"
+   },
+   {
+    "title": "《后汉书·祭祀志下》（四库本卷十九）",
+    "url": "https://zh.wikisource.org/wiki/後漢書_(四庫全書本)/卷019"
+   },
+   {
+    "title": "《汉朝君主列表》（用于对照帝王字段）",
+    "url": "https://zh.wikipedia.org/wiki/汉朝君主列表"
+   },
+   {
+    "title": "湖南博物院：《长沙马王堆汉墓帛书概述》",
+    "url": "https://www.hnmuseum.com/sites/default/files/statics/zhutishoucang/03%E9%A9%AC%E7%8E%8B%E5%A0%86%E6%B1%89%E5%A2%93%E5%B8%9B%E4%B9%A6%E9%9B%86%E7%B2%B9/BookOnSilk/001.pdf"
+   },
+   {
+    "title": "新华社：湖南博物院马王堆汉墓陈列及T形帛画（2024-05-18）",
+    "url": "https://www.xinhuanet.com/ci/20240518/3bd8e958d28e400baea1a30664f69bd5/c.html"
+   },
+   {
+    "title": "故宫博物院：湖南省博物馆古琴藏品实物考察报告（2019-05-18）",
+    "url": "https://www.dpm.org.cn/learing_detail/249406.html"
+   }
+  ],
+  "verify": [
+   "西汉开端有从前206年汉王立国或前202年刘邦称帝起算两种口径；王莽代汉在传统纪年岁末，公元纪年常列9年。",
+   "《汉书》所载武帝早期年号的名称何时确定、哪些为后来追记，学界有异说。",
+   "西汉前少帝姓名刘恭取通称，主要纪传正文常仅称少帝；汉昭帝改名刘弗的传本依据可另核。",
+   "庙号按最终保留口径；元帝高宗、成帝统宗、平帝元宗为史料或通行君主表所见曾用名。"
+  ]
+ },
+ {
+  "id": "donghan",
+  "name": "东汉",
+  "primary": "donghan",
+  "regimes": [
+   "donghan"
+  ],
+  "span": {
+   "start": 25,
+   "end": 220,
+   "label": "公元25—220"
+  },
+  "mapKey": "donghan",
+  "aliases": [
+   "后汉（两汉语境）"
+  ],
+  "summary": "刘秀中兴、都洛阳的汉朝后段",
+  "significance": "东汉恢复并重建汉朝统治，推动史学、文字学、造纸及天文发展；晚期州郡割据，最终进入三国。",
+  "sources": [
+   {
+    "title": "《后汉书》帝纪、列传总目录",
+    "url": "https://zh.wikisource.org/wiki/後漢書"
+   },
+   {
+    "title": "《后汉书·孝和孝殇帝纪》",
+    "url": "https://zh.wikisource.org/wiki/後漢書/卷4",
+    "chapter": "孝和孝殇皇帝"
+   },
+   {
+    "title": "《后汉书·孝灵帝纪》",
+    "url": "https://zh.wikisource.org/wiki/後漢書/卷8",
+    "chapter": "孝灵皇帝"
+   },
+   {
+    "title": "《后汉书·孝献帝纪》",
+    "url": "https://zh.wikisource.org/wiki/後漢書/卷9",
+    "chapter": "孝献帝"
+   },
+   {
+    "title": "《后汉书·皇后纪下》",
+    "url": "https://zh.wikisource.org/wiki/後漢書/卷10下",
+    "chapter": "皇后纪第十下"
+   },
+   {
+    "title": "《后汉书·宦者列传》（蔡伦传）",
+    "url": "https://zh.wikisource.org/wiki/後漢書/卷78"
+   },
+   {
+    "title": "《三国志》相关纪传",
+    "url": "https://zh.wikisource.org/wiki/三國志"
+   },
+   {
+    "title": "《世说新语·雅量》（嵇康与广陵散）",
+    "url": "https://zh.wikisource.org/wiki/世說新語/雅量"
+   },
+   {
+    "title": "故宫博物院：《古章草书与〈出师颂〉》",
+    "url": "https://www.dpm.org.cn/study_detail/98489.html"
+   },
+   {
+    "title": "《故宫学刊》关于钟繇《宣示表》的资料",
+    "url": "https://img.dpm.org.cn/Uploads/File/2023/11/14/u6553200bb65a8.pdf#page=4"
+   },
+   {
+    "title": "《汉朝君主列表》（年号与公元纪年对照）",
+    "url": "https://zh.wikipedia.org/wiki/汉朝君主列表"
+   }
+  ],
+  "verify": [
+   "庙号按最终保留口径；和帝穆宗、安帝恭宗、顺帝敬宗、桓帝威宗在190年被撤。",
+   "和帝、桓帝去世于当年汉历岁末，对应次一折算年份；刘辩年号光熹也见光喜，献帝即位后撤光熹、昭宁、永汉而复称中平六年。",
+   "汉明帝遣使求法、白马寺始建年份属后世传统；佛教初传的具体路径、时间未定。",
+   "《九章算术》确切成书年、铜奔马鸟种及其题名、《广陵散》曲源与形成时代有争议。"
+  ]
+ },
+ {
+  "id": "sanguo",
+  "name": "三国",
+  "primary": "caowei",
+  "regimes": [
+   "caowei",
+   "shuhan",
+   "sunwu"
+  ],
+  "span": {
+   "start": 220,
+   "end": 280,
+   "label": "220—280"
+  },
+  "mapKey": "sanguo",
+  "aliases": [
+   "魏蜀吴",
+   "曹魏、蜀汉、孙吴"
+  ],
+  "summary": "东汉之后魏、蜀、吴鼎立的分裂时期。",
+  "significance": "地方割据重组为三个政权，各地恢复生产，九品中正制兴起，后由西晋统一。",
+  "sources": [
+   {
+    "title": "陈寿《三国志》（含裴松之注，维基文库）",
+    "url": "https://zh.wikisource.org/wiki/三國志"
+   },
+   {
+    "title": "刘义庆《世说新语》（维基文库）",
+    "url": "https://zh.wikisource.org/wiki/世說新語"
+   },
+   {
+    "title": "中国历史纪年简表（中央政府驻港联络办，2014-01-04）",
+    "url": "https://www.locpg.gov.cn/zggq/2014-01/04/c_125956418.htm"
+   }
+  ],
+  "verify": [
+   "《后出师表》相传为诸葛亮作，真伪有争；裴松之注所见为‘鞠躬尽力’，不把今成语字样当作其原文。",
+   "刘备‘烈祖’见《晋书·王弥传》引刘渊言；是否为蜀汉正式庙号未见确证，不列为蜀汉所上庙号。"
+  ]
+ },
+ {
+  "id": "xijin",
+  "name": "西晋",
+  "primary": "xijin",
+  "regimes": [
+   "xijin"
+  ],
+  "span": {
+   "start": 265,
+   "end": 316,
+   "label": "265—316（传统纪年）"
+  },
+  "mapKey": "xijin",
+  "aliases": [
+   "晋（西晋阶段）"
+  ],
+  "summary": "司马氏代魏、灭吴后短暂统一的王朝。",
+  "significance": "结束三国鼎立，但宗室内战与北方政权崛起使统一迅速瓦解，北方大乱促使人口南迁。",
+  "sources": [
+   {
+    "title": "《晋书》帝纪、食货志及相关列传（维基文库）",
+    "url": "https://zh.wikisource.org/wiki/晉書"
+   },
+   {
+    "title": "《晋书》卷四：惠帝（维基文库）",
+    "url": "https://zh.wikisource.org/wiki/晉書/卷004"
+   },
+   {
+    "title": "《晋书》卷五：怀帝、愍帝（维基文库）",
+    "url": "https://zh.wikisource.org/wiki/晉書/卷005"
+   },
+   {
+    "title": "故宫博物院：陆机《平复帖》卷藏品说明",
+    "url": "https://www.dpm.org.cn/collection/handwriting/234553.html"
+   },
+   {
+    "title": "中国历史纪年简表（中央政府驻港联络办，2014-01-04）",
+    "url": "https://www.locpg.gov.cn/zggq/2014-01/04/c_125956418.htm"
+   }
+  ],
+  "verify": []
+ },
+ {
+  "id": "dongjin",
+  "name": "东晋十六国",
+  "primary": "dongjin",
+  "regimes": [
+   "dongjin",
+   "sl-chenghan",
+   "sl-qianzhao",
+   "sl-houzhao",
+   "sl-qianliang",
+   "sl-qianyan",
+   "sl-qianqin",
+   "sl-houyan",
+   "sl-houqin",
+   "sl-xiqin",
+   "sl-houliang",
+   "sl-nanliang",
+   "sl-beiliang",
+   "sl-nanyan",
+   "sl-xiliang",
+   "sl-xia",
+   "sl-beiyan"
+  ],
+  "span": {
+   "start": 317,
+   "end": 420,
+   "label": "317—420"
+  },
+  "mapKey": "dongjin",
+  "aliases": [
+   "晋（东晋阶段）"
+  ],
+  "summary": "西晋灭亡后司马氏在江南延续的政权。",
+  "significance": "与北方十六国长期并立；北方移民、江南开发、门阀政治与士人文化是本期主线。",
+  "sources": [
+   {
+    "title": "《晋书》卷六至十及列传、载记（维基文库）",
+    "url": "https://zh.wikisource.org/wiki/晉書"
+   },
+   {
+    "title": "《晋书》卷六：元帝与明帝（维基文库）",
+    "url": "https://zh.wikisource.org/wiki/晉書/卷006"
+   },
+   {
+    "title": "《世说新语》（维基文库）",
+    "url": "https://zh.wikisource.org/wiki/世說新語"
+   },
+   {
+    "title": "《宋书·隐逸传》（维基文库）",
+    "url": "https://zh.wikisource.org/wiki/宋書/卷93",
+    "chapter": "隐逸"
+   },
+   {
+    "title": "故宫博物院：冯承素摹《兰亭序》等藏品",
+    "url": "https://www.dpm.org.cn/subject_600/collection.html"
+   },
+   {
+    "title": "故宫博物院：《女史箴图》宋摹本",
+    "url": "https://www.dpm.org.cn/collection/paint/231643.html"
+   },
+   {
+    "title": "大英博物馆：《女史箴图》藏本（馆方在 Google Arts & Culture 的藏品页）",
+    "url": "https://artsandculture.google.com/asset/admonitions-scroll/nwE-8S72ewLhIA?hl=en"
+   },
+   {
+    "title": "2023年天津市考《行测》答案解析（第三方转载）",
+    "url": "https://www.yeyulingfeng.com/wendang/91717847.html"
+   },
+   {
+    "title": "2025年天津市考《行测》题（第三方转载）",
+    "url": "https://www.yeyulingfeng.com/wendang/91719860.html"
+   }
+  ],
+  "verify": [
+   "顾恺之《女史箴图》原作不存，大英博物馆藏早期摹本的具体年代断定不一，不定为某一年或断言为顾恺之真迹。"
+  ]
+ },
+ {
+  "id": "nanbei",
+  "name": "南北朝",
+  "primary": "liusong",
+  "regimes": [
+   "liusong",
+   "nanqi",
+   "liang",
+   "houjing-han",
+   "chen",
+   "beiwei",
+   "dongwei",
+   "xiwei",
+   "beiqi",
+   "beizhou",
+   "xiliang"
+  ],
+  "span": {
+   "start": 420,
+   "end": 589,
+   "label": "420—589（沿南朝起点，北魏始于386）"
+  },
+  "mapKey": "nanbei",
+  "aliases": [
+   "南朝宋齐梁陈与北朝诸政权"
+  ],
+  "summary": "南朝宋齐梁陈与北方诸朝对峙的时期。",
+  "significance": "南北持续交流与交战，均田、府兵与官制影响隋唐；民族交融、江南发展与佛教艺术是主线。",
+  "sources": [
+   {
+    "title": "《宋书》（维基文库）",
+    "url": "https://zh.wikisource.org/wiki/宋書"
+   },
+   {
+    "title": "《魏书》卷一百一十·食货志（维基文库）",
+    "url": "https://zh.wikisource.org/wiki/魏書/卷110"
+   },
+   {
+    "title": "《魏书》帝纪、列传（维基文库）",
+    "url": "https://zh.wikisource.org/wiki/魏書"
+   },
+   {
+    "title": "《南齐书》（维基文库）",
+    "url": "https://zh.wikisource.org/wiki/南齊書"
+   },
+   {
+    "title": "《南史》（维基文库）",
+    "url": "https://zh.wikisource.org/wiki/南史"
+   },
+   {
+    "title": "《北史》（维基文库）",
+    "url": "https://zh.wikisource.org/wiki/北史"
+   },
+   {
+    "title": "《北齐书》（维基文库）",
+    "url": "https://zh.wikisource.org/wiki/北齊書"
+   },
+   {
+    "title": "《周书》（维基文库）",
+    "url": "https://zh.wikisource.org/wiki/周書"
+   },
+   {
+    "title": "《陈书》（维基文库）",
+    "url": "https://zh.wikisource.org/wiki/陳書"
+   },
+   {
+    "title": "山西大学云冈学：北朝历史纪年",
+    "url": "https://ygx.sxu.edu.cn/portals/12nbc"
+   },
+   {
+    "title": "香港教育局：中国历史学习资料《青山寺》所附年代资料",
+    "url": "https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/pshe/references-and-resources/chinese-history/three_kingdoms/11%20Tsing%20Shan%20Monastery.pdf"
+   }
+  ],
+  "verify": [
+   "三长制采用《魏书·食货志》太和十年（486）纪年；《南齐书·魏虏传》系于485年，不把两书纪年混用。",
+   "《木兰诗》按通行教学口径归北朝乐府；具体成诗过程及传本文字形成时间未定，不指定作年。"
+  ]
+ },
+ {
+  "id": "sui",
+  "name": "隋",
+  "primary": "sui",
+  "regimes": [
+   "sui"
+  ],
+  "span": {
+   "start": 581,
+   "end": 618,
+   "label": "581—618（洛阳隋廷续至619）"
+  },
+  "mapKey": "sui",
+  "aliases": [
+   "杨隋"
+  ],
+  "summary": "结束南北分裂、为唐代制度奠基的短祚王朝。",
+  "significance": "统一南北，调整中央与地方官制，开创科举，整合大运河水运网络，为唐提供制度与工程基础。",
+  "sources": [
+   {
+    "title": "《隋书》帝纪、百官志、刑法志与列传（维基文库）",
+    "url": "https://zh.wikisource.org/wiki/隋書"
+   },
+   {
+    "title": "《隋书》卷五十九：越王杨侗与杨广庙谥（维基文库）",
+    "url": "https://zh.wikisource.org/wiki/隋書/卷59",
+    "chapter": "炀帝三男"
+   },
+   {
+    "title": "《南史·陈本纪下》（维基文库）",
+    "url": "https://zh.wikisource.org/wiki/南史"
+   },
+   {
+    "title": "孟棨《本事诗》（维基文库）",
+    "url": "https://zh.wikisource.org/wiki/本事詩"
+   },
+   {
+    "title": "《旧唐书·李密传》（维基文库）",
+    "url": "https://zh.wikisource.org/wiki/舊唐書/卷53",
+    "chapter": "李密"
+   },
+   {
+    "title": "《新唐书》（维基文库；李密传、选举志）",
+    "url": "https://zh.wikisource.org/wiki/新唐書"
+   },
+   {
+    "title": "《通典》卷十四·选举二（维基文库）",
+    "url": "https://zh.wikisource.org/wiki/通典/卷014"
+   },
+   {
+    "title": "故宫博物院：《游春图》卷藏品说明",
+    "url": "https://www.dpm.org.cn/collection/paint/234623.html"
+   },
+   {
+    "title": "2020年国考《行测》副省级卷解析（第三方转载）",
+    "url": "https://www.yeyulingfeng.com/wendang/91692906.html"
+   }
+  ],
+  "verify": [
+   "隋炀帝设进士科的精确起年有605、606等说；相关史籍多不明载具体年份，仅记大业年间传统说法。",
+   "《游春图》题签传统归展子虔；现存卷作者及是否为后世摹本存在争议。"
+  ]
+ },
+ {
+  "id": "tang",
+  "name": "唐",
+  "primary": "tang",
+  "regimes": [
+   "tang",
+   "wuzhou"
+  ],
+  "span": {
+   "start": 618,
+   "end": 907,
+   "label": "618—907（690—705为武周）"
+  },
+  "mapKey": "tang",
+  "aliases": [
+   "李唐",
+   "唐朝（内含武周间期）"
+  ],
+  "summary": "鼎盛后经安史之乱转衰的大一统王朝。",
+  "significance": "三省六部、科举和律令趋于成熟，多民族与中外交流活跃，唐诗、书画和乐舞影响深远。",
+  "sources": [
+   {
+    "title": "《旧唐书》本纪、职官志及列传（维基文库）",
+    "url": "https://zh.wikisource.org/wiki/舊唐書"
+   },
+   {
+    "title": "《新唐书》本纪及选举志（维基文库）",
+    "url": "https://zh.wikisource.org/wiki/新唐書"
+   },
+   {
+    "title": "《新唐书》卷五十二·食货二（维基文库）",
+    "url": "https://zh.wikisource.org/wiki/新唐書/卷052"
+   },
+   {
+    "title": "《旧五代史》卷四十·明宗纪（维基文库，唐哀帝庙谥议）",
+    "url": "https://zh.wikisource.org/wiki/舊五代史/卷40",
+    "chapter": "天成四年"
+   },
+   {
+    "title": "《资治通鉴》（维基文库）",
+    "url": "https://zh.wikisource.org/wiki/資治通鑑"
+   },
+   {
+    "title": "唐朝君主列表（中文维基百科，版本86926550，对照年号）",
+    "url": "https://zh.wikipedia.org/w/index.php?title=唐朝君主列表&oldid=86926550"
+   },
+   {
+    "title": "故宫博物院：绘画藏品目录",
+    "url": "https://www.dpm.org.cn/collection/paints/p/13.html"
+   },
+   {
+    "title": "故宫博物院：‘九霄环佩’琴",
+    "url": "https://www.dpm.org.cn/collection/music/231962.html"
+   },
+   {
+    "title": "台北故宫博物院：古代围棋展览资料",
+    "url": "https://www.npm.gov.tw/NewChineseArtDownload.ashx?bid=5303#page=3"
+   },
+   {
+    "title": "白居易《霓裳羽衣歌（和微之）》（中国哲学书电子化计划）",
+    "url": "https://ctext.org/wiki.pl?chapter=162788&if=gb"
+   },
+   {
+    "title": "2024年湖南省考《行测》考生回忆版（第三方）",
+    "url": "https://www.yeyulingfeng.com/wendang/91530214.html"
+   }
+  ],
+  "verify": [
+   "《霓裳羽衣曲》的成曲、改编者有异说；可确认为唐代宫廷乐舞，不把唐玄宗独作或游月宫得曲写成史实。",
+   "唐德宗谥号据《旧唐书·德宗纪》作‘神武孝文皇帝’，《新唐书·德宗纪》有‘神武圣文’异文。"
+  ]
+ },
+ {
+  "id": "wudai",
+  "name": "五代十国",
+  "primary": "houliang",
+  "regimes": [
+   "houliang",
+   "houtang",
+   "houjin",
+   "houhan",
+   "houzhou",
+   "sg-wu",
+   "sg-nantang",
+   "sg-wuyue",
+   "sg-min",
+   "sg-chu",
+   "sg-nanhan",
+   "sg-qianshu",
+   "sg-houshu",
+   "sg-jingnan",
+   "sg-beihan"
+  ],
+  "span": {
+   "start": 907,
+   "end": 979,
+   "label": "907—979（五代止于960）"
+  },
+  "mapKey": "wudai",
+  "aliases": [
+   "五代与十国"
+  ],
+  "summary": "唐亡后中原五代更替与各地割据的时期。",
+  "significance": "延续唐末藩镇割据，南方区域经济文化发展；后周改革与北宋统一先后承接。",
+  "sources": [
+   {
+    "title": "《旧五代史》（维基文库）",
+    "url": "https://zh.wikisource.org/wiki/舊五代史"
+   },
+   {
+    "title": "《新五代史》（维基文库，含伶官传、南唐世家等）",
+    "url": "https://zh.wikisource.org/wiki/新五代史"
+   },
+   {
+    "title": "王溥《五代会要》卷八（维基文库四库本，校刻九经）",
+    "url": "https://zh.wikisource.org/wiki/五代㑹要_(四庫全書本)/卷08"
+   },
+   {
+    "title": "《资治通鉴》（维基文库）",
+    "url": "https://zh.wikisource.org/wiki/資治通鑑"
+   },
+   {
+    "title": "《宋史》卷一·太祖纪上（维基文库）",
+    "url": "https://zh.wikisource.org/wiki/宋史/卷001",
+    "chapter": "太祖一"
+   },
+   {
+    "title": "山西大学云冈学：五代十国历史纪年",
+    "url": "https://ygx.sxu.edu.cn/portals/15wdsg"
+   },
+   {
+    "title": "故宫博物院：《考古学视野下的燕云十六州》",
+    "url": "https://www.dpm.org.cn/Uploads/File/2023/07/19/u64b7500e18409.pdf"
+   },
+   {
+    "title": "故宫博物院：《韩熙载夜宴图》卷藏品说明",
+    "url": "https://www.dpm.org.cn/collection/paint/228200.html"
+   },
+   {
+    "title": "陆游《南唐书》卷三：后主本纪（维基文库）",
+    "url": "https://zh.wikisource.org/wiki/陸氏南唐書/卷03"
+   }
+  ],
+  "verify": [
+   "《新五代史·伶官传序》以‘世言’开头记李克用授三矢，作文学典故收录，不把细节当作已证实史实。"
+  ]
+ },
+ {
+  "id": "liao",
+  "name": "辽",
+  "primary": "liao",
+  "regimes": [
+   "liao",
+   "beiliao",
+   "xiliao"
+  ],
+  "span": {
+   "start": 907,
+   "end": 1125,
+   "label": "907／916—1125（《辽史》太祖元年即皇帝位，神册元年建元）"
+  },
+  "aliases": [
+   "契丹",
+   "大辽"
+  ],
+  "summary": "契丹建立的北方王朝，与五代及北宋先后并立。",
+  "significance": "以南北面官分治不同社会群体，形成五京与四时捺钵并存的统治格局。",
+  "sources": [
+   {
+    "title": "统编《中国历史》七年级下册：辽、西夏与北宋的并立",
+    "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets_document/d5b610a4-f7ff-4212-9749-6bebac05ee0f.pkg/pdf.pdf#page=38"
+   },
+   {
+    "title": "《辽史》四库全书本·本纪",
+    "url": "https://zh.wikisource.org/zh-hans/遼史_(四庫全書本)/全覽1"
+   },
+   {
+    "title": "《辽史》卷71·后妃传",
+    "url": "https://zh.wikisource.org/wiki/遼史/卷71"
+   },
+   {
+    "title": "《资治通鉴》卷280·后晋借兵与割地",
+    "url": "https://zh.wikisource.org/zh-hans/資治通鑑_(四庫全書本)/卷280",
+    "chapter": "后晋纪一"
+   },
+   {
+    "title": "辽朝君主列表（固定版本）",
+    "url": "https://zh.wikipedia.org/wiki/Special:PermanentLink/93036532"
+   },
+   {
+    "title": "北京市文物局：辽五京与辽代墓葬玉器",
+    "url": "https://wwj.beijing.gov.cn/bjww/wwjzzcslm/1737418/1738090/wwgs/326075177/index.html"
+   },
+   {
+    "title": "《辽史》卷58·仪卫志",
+    "url": "https://zh.wikisource.org/zh-hans/遼史_(四庫全書本)/卷058"
+   },
+   {
+    "title": "《辽史》卷89·耶律和尚传（四库本译名华善）",
+    "url": "https://zh.wikisource.org/zh-hans/遼史_(四庫全書本)/卷089",
+    "chapter": "耶律华善"
+   },
+   {
+    "title": "《辽史》卷27·天祚皇帝纪",
+    "url": "https://zh.wikisource.org/zh-hans/遼史_(四庫全書本)/卷027",
+    "chapter": "天祚皇帝一"
+   }
+  ],
+  "verify": [
+   "辽初改国号有938年、947年等说，另有双国号解释；本表只据《辽史》记947年入汴建号大辽，不断言为最早用名。",
+   "燕云割让的纪年有936与938之别；本表分列936年援立后晋、以936—938涵盖割让过程。"
+  ]
+ },
+ {
+  "id": "beisong",
+  "name": "北宋",
+  "primary": "beisong",
+  "regimes": [
+   "beisong"
+  ],
+  "span": {
+   "start": 960,
+   "end": 1127,
+   "label": "960—1127"
+  },
+  "mapKey": "beisong",
+  "aliases": [
+   "赵宋前期"
+  ],
+  "summary": "结束五代分裂局面的政权，国都在东京开封。",
+  "significance": "强化中央集权，商品经济与城市文化发展；变法、史学、科技和书画影响深远。",
+  "sources": [
+   {
+    "title": "《宋史》本纪、食货志、职官志及列传",
+    "url": "https://zh.wikisource.org/wiki/宋史"
+   },
+   {
+    "title": "《续资治通鉴长编》",
+    "url": "https://zh.wikisource.org/wiki/續資治通鑑長編"
+   },
+   {
+    "title": "宋朝君主列表：年号、谥号与在位",
+    "url": "https://zh.wikipedia.org/wiki/宋朝君主列表"
+   },
+   {
+    "title": "故宫博物院：张择端《清明上河图》卷",
+    "url": "https://www.dpm.org.cn/collection/paint/228226.html"
+   },
+   {
+    "title": "故宫博物院：王希孟《千里江山图》卷",
+    "url": "https://www.dpm.org.cn/collection/paint/228354.html"
+   },
+   {
+    "title": "沈括《梦溪笔谈》：活字、磁针、石油等",
+    "url": "https://zh.wikisource.org/zh-hans/梦溪笔谈"
+   },
+   {
+    "title": "华图行测常识题：沈括与石油（备考题例，不作真题卷别依据）",
+    "url": "https://gd.huatu.com/2023/1030/5489398.html"
+   },
+   {
+    "title": "《续资治通鉴长编》卷2·释兵权",
+    "url": "https://zh.wikisource.org/zh-hans/續資治通鑑長編/卷002",
+    "chapter": "石守信"
+   },
+   {
+    "title": "上海博物馆：赵佶《楷书千字文》卷",
+    "url": "https://www.shanghaimuseum.net/mu/frontend/pg/m/article/id/CI00000521"
+   },
+   {
+    "title": "故宫博物院·故宫博物院院刊：宋代五大名窑",
+    "url": "https://www.dpm.org.cn/journal_detail/113486.html"
+   },
+   {
+    "title": "2025年浙江省考《行测》A卷考生回忆版：故宫馆藏题",
+    "url": "https://upload.xingguanggongkao.com/pdf/2025%E5%B9%B4%E6%B5%99%E6%B1%9F%E7%9C%81%E5%85%AC%E5%8A%A1%E5%91%98%E5%BD%95%E7%94%A8%E8%80%83%E8%AF%95%E3%80%8A%E8%A1%8C%E6%B5%8B%E3%80%8B%E7%9C%9F%E9%A2%98%EF%BC%88A%E5%8D%B7-%E8%80%83%E7%94%9F%E5%9B%9E%E5%BF%86%E7%89%88%EF%BC%89---%E4%BC%B0%E5%88%86.pdf?time=1733730511#page=4"
+   }
+  ],
+  "verify": [
+   "‘杯酒释兵权’的宴饮细节和记年在宋人记载中并不一致；不把戏剧化对话当逐字实录。",
+   "《清明上河图》北宋本的确切绘制年份未能核定；《千里江山图》以1113年题跋为凭，不写确切完画日。"
+  ]
+ },
+ {
+  "id": "xixia",
+  "name": "西夏",
+  "primary": "xixia",
+  "regimes": [
+   "xixia"
+  ],
+  "span": {
+   "start": 1038,
+   "end": 1227,
+   "label": "1038—1227"
+  },
+  "aliases": [
+   "大夏",
+   "夏国"
+  ],
+  "summary": "党项建立的西北王朝，以兴庆府为国都。",
+  "significance": "扼守河西走廊，兼采党项与中原制度；西夏文、法典、佛经与陵墓保存其历史。",
+  "sources": [
+   {
+    "title": "《宋史》卷485·夏国上",
+    "url": "https://zh.wikisource.org/wiki/宋史/卷485"
+   },
+   {
+    "title": "《宋史》卷486·夏国下",
+    "url": "https://zh.wikisource.org/wiki/宋史/卷486"
+   },
+   {
+    "title": "《西夏纪》卷7·宋夏边事",
+    "url": "https://zh.wikisource.org/zh-hans/西夏紀/07",
+    "chapter": "宝元二年"
+   },
+   {
+    "title": "西夏君主列表：庙号、谥号、年号",
+    "url": "https://zh.wikipedia.org/wiki/西夏君主列表"
+   },
+   {
+    "title": "全国哲学社会科学工作办公室：史金波论西夏文字、典籍与印本",
+    "url": "https://www.nopss.gov.cn/n1/2023/0814/c219544-40056066.html"
+   },
+   {
+    "title": "国家民委：西夏文汉文对照字书《番汉合时掌中珠》",
+    "url": "https://www.neac.gov.cn/seac/c103391/202301/1160242.shtml"
+   },
+   {
+    "title": "故宫博物院《故宫学刊》：西夏历史与西夏陵研究",
+    "url": "https://img.dpm.org.cn/Uploads/File/2020/02/13/u5e4520737cee3.pdf"
+   }
+  ],
+  "verify": [
+   "《宋史·夏国传上》对李继迁的追尊庙号有太祖、武宗两种记载；按通行称法称追尊太祖，不计入在位皇帝。"
+  ]
+ },
+ {
+  "id": "jin",
+  "name": "金",
+  "primary": "jin",
+  "regimes": [
+   "jin"
+  ],
+  "span": {
+   "start": 1115,
+   "end": 1234,
+   "label": "1115—1234"
+  },
+  "aliases": [
+   "大金",
+   "女真金朝"
+  ],
+  "summary": "女真建立的北方王朝，灭辽、北宋后与南宋并立。",
+  "significance": "从女真部族政权发展为统治北方的大国，兼用猛安谋克与中原官制。",
+  "sources": [
+   {
+    "title": "《金史》本纪、百官志、兵志",
+    "url": "https://zh.wikisource.org/wiki/金史"
+   },
+   {
+    "title": "《辽史》·天祚皇帝纪",
+    "url": "https://zh.wikisource.org/wiki/遼史"
+   },
+   {
+    "title": "金朝君主列表：庙号、谥号、年号",
+    "url": "https://zh.wikipedia.org/wiki/金朝君主列表"
+   },
+   {
+    "title": "《中国通史》：金代史料",
+    "url": "https://szzy.7lue.cn/read/fae1cf09d14af1ce3943c3c21912fd06/46a23a7eef207620410027aecdda3d3c.md"
+   },
+   {
+    "title": "《金史》卷1·世纪",
+    "url": "https://zh.wikisource.org/zh-hans/金史_(四庫全書本)/卷001"
+   },
+   {
+    "title": "《金史》卷6·世宗纪上",
+    "url": "https://zh.wikisource.org/zh-hans/金史_(四庫全書本)/卷006",
+    "chapter": "世宗上"
+   },
+   {
+    "title": "《金史》卷75·左企弓传",
+    "url": "https://zh.wikisource.org/zh-hans/金史_(四庫全書本)/卷075",
+    "chapter": "左企弓"
+   },
+   {
+    "title": "商务印书馆《元好问词评析》",
+    "url": "https://www.cp.com.cn/book/e9a7a3fe-e.html"
+   }
+  ],
+  "verify": [
+   "金哀宗《金史》有‘谥曰哀宗’，另有习用庙称及《大金国志》庄皇帝等异称；未将异称合成为全谥。"
+  ]
+ },
+ {
+  "id": "nansong",
+  "name": "南宋",
+  "primary": "nansong",
+  "regimes": [
+   "nansong"
+  ],
+  "span": {
+   "start": 1127,
+   "end": 1279,
+   "label": "1127—1279"
+  },
+  "mapKey": "nansong",
+  "aliases": [
+   "赵宋后期"
+  ],
+  "summary": "赵构重建宋廷，定驻临安，与金、蒙古先后对峙。",
+  "significance": "江南经济与海贸兴盛，理学、宋词、院体山水和法医学影响深远。",
+  "sources": [
+   {
+    "title": "《宋史》本纪、列传、食货志",
+    "url": "https://zh.wikisource.org/wiki/宋史"
+   },
+   {
+    "title": "《宋史》卷29·高宗本纪",
+    "url": "https://zh.wikisource.org/zh-hans/宋史_(四庫全書本)/卷029",
+    "chapter": "高宗六"
+   },
+   {
+    "title": "宋朝君主列表：赵㬎、赵昰、赵昺及宋帝名号",
+    "url": "https://zh.wikipedia.org/wiki/宋朝君主列表"
+   },
+   {
+    "title": "李裕民《新视野下的“莫须有”故事》（2018年第3期）",
+    "url": "https://jfzx.nwpu.edu.cn/xbwz/xb_pdf/2018_3/8.pdf"
+   },
+   {
+    "title": "《宋史》卷365·岳飞传",
+    "url": "https://zh.wikisource.org/zh-hans/宋史/卷365"
+   },
+   {
+    "title": "《宋史》卷383·虞允文传",
+    "url": "https://zh.wikisource.org/zh-hans/宋史/卷383",
+    "chapter": "虞允文"
+   },
+   {
+    "title": "熊燕军《战略错位与宋蒙（元）襄樊之战》（2013）",
+    "url": "https://soyj.cbpt.cnki.net/portal/journal/portal/client/paper/e6965f81f0bbd1b0d9ebbf1b5b486588"
+   }
+  ],
+  "verify": [
+   "‘莫须有’是《宋史·岳飞传》的记载，早期材料异同使对话真实性和词义都有争论，不将其视为可逐字核实的庭审记录。",
+   "《满江红·怒发冲冠》传统署岳飞，作者归属有争议，本表未作为无争议著作收录。",
+   "襄樊之战起点有1267年进攻、1268年持续围困两种口径；终点都是1273年。"
+  ]
+ },
+ {
+  "id": "yuan",
+  "name": "元",
+  "primary": "yuan",
+  "regimes": [
+   "yuan",
+   "mongol"
+  ],
+  "span": {
+   "start": 1271,
+   "end": 1368,
+   "label": "1271—1368"
+  },
+  "mapKey": "yuan",
+  "aliases": [
+   "大元",
+   "元朝"
+  ],
+  "summary": "忽必烈建立的统一王朝，以大都为都。",
+  "significance": "推行行省制度，强化对边疆的行政管辖；交通、海贸、元曲与文人画发展。",
+  "sources": [
+   {
+    "title": "《元史》本纪、百官志、历志及列传",
+    "url": "https://zh.wikisource.org/wiki/元史"
+   },
+   {
+    "title": "《元史》卷146·耶律楚材传",
+    "url": "https://zh.wikisource.org/zh-hans/元史_(四庫全書本)/卷146"
+   },
+   {
+    "title": "元朝君主列表（固定版本）",
+    "url": "https://zh.wikipedia.org/wiki/Special:PermanentLink/95326735"
+   },
+   {
+    "title": "蒙古大汗：汗号与追尊名号对照",
+    "url": "https://zh.wikipedia.org/wiki/蒙古大汗"
+   },
+   {
+    "title": "关汉卿《窦娥冤》",
+    "url": "https://zh.wikisource.org/wiki/竇娥冤"
+   },
+   {
+    "title": "《西厢记》",
+    "url": "https://zh.wikisource.org/wiki/西廂記"
+   },
+   {
+    "title": "故宫博物院：赵孟頫《秋郊饮马图》",
+    "url": "https://www.dpm.org.cn/collection/paint/228261.html"
+   },
+   {
+    "title": "故宫博物院：黄公望《富春山居图》原卷与沈周仿本",
+    "url": "https://www.dpm.org.cn/collection/paint/234367.html"
+   },
+   {
+    "title": "《元代澎湖巡检司考证》",
+    "url": "https://www.researchgate.net/publication/351435879_yuandaipenghuxunjiansikaozheng"
+   },
+   {
+    "title": "《元史》卷52·历志：授时历",
+    "url": "https://zh.wikisource.org/zh-hans/元史/卷052"
+   },
+   {
+    "title": "《元史》卷87·百官志：宣政院",
+    "url": "https://zh.wikisource.org/zh-hans/元史/卷087",
+    "chapter": "宣政院"
+   },
+   {
+    "title": "《元史》卷127·伯颜传：临安出降",
+    "url": "https://zh.wikisource.org/zh-hans/元史/卷127",
+    "chapter": "伯颜"
+   },
+   {
+    "title": "古文岛：《西厢记》第五本第四折",
+    "url": "https://m.guwendao.net/shiwenv_ac5b298c682e.aspx"
+   }
+  ],
+  "verify": [
+   "泰定帝、天顺帝、宁宗未在查到的汗号对照表中见独立汗号，条目只列通行拉丁转写人名，不把汗头衔自造为专号。",
+   "天顺帝阿速吉八的名称异写及上都陷落后结局有歧说，不写确切卒年。",
+   "澎湖巡检司始设年份有不同考证；仅写元代设立，不把1281年作为唯一答案。",
+   "马可·波罗在元廷担任何种职务、在华个别行程有争论；不以游记自述确定具体官衔。"
+  ]
+ },
+ {
+  "id": "ming",
+  "name": "明",
+  "primary": "ming",
+  "regimes": [
+   "ming",
+   "dashun",
+   "nanming"
+  ],
+  "span": {
+   "start": 1368,
+   "end": 1644,
+   "label": "1368—1644"
+  },
+  "mapKey": "ming",
+  "aliases": [
+   "大明",
+   "朱明"
+  ],
+  "summary": "由南京起家、永乐迁都北京的大一统王朝。",
+  "significance": "废丞相后中央集权进一步加强，郑和远航、工商业与章回小说发展；晚期内忧外患交织，北京朝廷于1644年覆亡。",
+  "sources": [
+   {
+    "title": "《明史》本纪、职官志、食货志及列传（维基文库校点电子版）",
+    "url": "https://zh.wikisource.org/wiki/明史"
+   },
+   {
+    "title": "故宫博物院《宫廷世系》：明代帝系与年号",
+    "url": "https://www.dpm.org.cn/court/lineages.html"
+   },
+   {
+    "title": "《明朝君主列表》：核对即位年份、南明追尊及异文（维基百科，含《南明史》引文）",
+    "url": "https://zh.wikipedia.org/wiki/明朝君主列表"
+   },
+   {
+    "title": "国家图书馆《〈永乐大典〉史话》",
+    "url": "https://www.nlc.cn/migrated/www.nlc.cn/newhxjy/wjsy/wjls/wjqcsy/wjdsq/201011/P020101123502766205500.pdf"
+   },
+   {
+    "title": "故宫博物院：紫禁城始建与竣工",
+    "url": "https://www.dpm.org.cn/subject_600/buildingdetails/253789.html"
+   },
+   {
+    "title": "中国非物质文化遗产网：国家典籍博物馆古琴展与《神奇秘谱》",
+    "url": "https://www.ihchina.cn/art/detail/id/10168.html"
+   },
+   {
+    "title": "《三国演义》章回原文（维基文库）",
+    "url": "https://zh.wikisource.org/wiki/三國演義"
+   },
+   {
+    "title": "《水浒传》第四十四回原文（汉语国学）",
+    "url": "https://www.hanyuguoxue.com/book/shuihuzhuan/44"
+   },
+   {
+    "title": "《传习录》卷上原文（维基文库）",
+    "url": "https://zh.wikisource.org/wiki/傳習錄/卷上"
+   },
+   {
+    "title": "故宫博物院《明四家》",
+    "url": "https://www.dpm.org.cn/lemmas/242268.html"
+   },
+   {
+    "title": "福建省人民政府：福建博物院海丝展及隆庆开海碑拓片",
+    "url": "https://www.fujian.gov.cn/zwgk/ztzl/sxzygwzxsgzx/sdjj/wvjj/202411/t20241121_6569777.htm"
+   },
+   {
+    "title": "《中国税务报》：一条鞭法及归户由帖",
+    "url": "https://www.ctaxnews.net.cn/paper/pc/con/202305/08/content_200050.html"
+   },
+   {
+    "title": "《西游记》章回原文（维基文库）",
+    "url": "https://zh.wikisource.org/wiki/西遊記"
+   },
+   {
+    "title": "《牡丹亭》情节及第十出唱词（维基百科）",
+    "url": "https://zh.wikipedia.org/wiki/牡丹亭"
+   },
+   {
+    "title": "国家档案局：《本草纲目》世界记忆名录申报材料",
+    "url": "https://www.saac.gov.cn/mowcn/cn/c100513/202104/156cc3110b0147a3bc6b426a7f7683d4/files/f6d2857b2caa4e629c2572c61cf41cfa.pdf#page=5"
+   },
+   {
+    "title": "《天津中医药》：《本草纲目》明清版本述要（2017）",
+    "url": "https://tjzhongyiyao.tjutcm.edu.cn/html/tjzyy/2017/7/20170709.htm"
+   },
+   {
+    "title": "中国非物质文化遗产网：昆曲",
+    "url": "https://www.ihchina.cn/project_details/13138.html"
+   },
+   {
+    "title": "江阴市徐霞客研究会：游记首刻版本资料",
+    "url": "https://cnxxk.com.cn/list_24/1457.html"
+   },
+   {
+    "title": "人教版《中外历史纲要（上）》2019年第1版（云南民大附中转载）",
+    "url": "https://www.ynmdfz.net/temp/1689239715677.pdf"
+   },
+   {
+    "title": "2022年甘肃省考行测·考生回忆版第6题（星光公考）",
+    "url": "https://upload.xingguanggongkao.com/pdf/2022%E5%B9%B4%E7%94%98%E8%82%83%E7%9C%81%E5%85%AC%E5%8A%A1%E5%91%98%E5%BD%95%E7%94%A8%E8%80%83%E8%AF%95%E3%80%8A%E8%A1%8C%E6%B5%8B%E3%80%8B%E7%9C%9F%E9%A2%98%EF%BC%88%E8%80%83%E7%94%9F%E5%9B%9E%E5%BF%86%E7%89%88%EF%BC%89.pdf?time=1733730435#page=2"
+   }
+  ],
+  "verify": [
+   "建文帝在1402年南京失守后的结局：死于宫火与出亡等说并存，未断言。",
+   "明穆宗名讳：《明史》作朱载垕，故宫博物院不同条目亦见载垕、载坖；此处从《明史》。",
+   "《水浒传》《西游记》的实际作者与成书过程仍有争论；按常用署名并注明口径，不将署名当作定论。",
+   "《本草纲目》金陵本有1593年初刻著录和1596年正式刊成说，正文只列万历间刊行。"
+  ]
+ },
+ {
+  "id": "qing",
+  "name": "清",
+  "primary": "qing",
+  "regimes": [
+   "qing",
+   "houjin-qing"
+  ],
+  "span": {
+   "start": 1636,
+   "end": 1912,
+   "label": "1636—1912（1616年后金；1644年入关）"
+  },
+  "mapKey": "qing",
+  "aliases": [
+   "大清",
+   "满清（习称）"
+  ],
+  "summary": "由后金发展而来、中国最后一个帝制王朝。",
+  "significance": "前期巩固和发展统一多民族国家；晚期在列强侵略和国内危机中尝试改革，辛亥革命后于1912年清帝退位。",
+  "sources": [
+   {
+    "title": "《清史稿》本纪、诸志及列传（维基文库）",
+    "url": "https://zh.wikisource.org/wiki/清史稿"
+   },
+   {
+    "title": "《清皇室四谱》卷一：清帝全谥、累谥（维基文库）",
+    "url": "https://zh.wikisource.org/wiki/清皇室四譜/卷一",
+    "chapter": "肇祖原皇帝"
+   },
+   {
+    "title": "沈阳故宫博物院《清朝皇帝简表》：正式年号与简谥",
+    "url": "https://www.sypm.org.cn/shjy_4/6.html"
+   },
+   {
+    "title": "《清朝君主列表》：即位、去世与退位纪年（维基百科）",
+    "url": "https://zh.wikipedia.org/wiki/清朝君主列表"
+   },
+   {
+    "title": "故宫博物院：努尔哈赤年表、迁都辽沈",
+    "url": "https://www.dpm.org.cn/court/lineage/226250.html"
+   },
+   {
+    "title": "外交部：《台湾问题与中国的统一》之历史沿革",
+    "url": "https://www.mfa.gov.cn/ziliao_674904/zcwj_674915/200011/t20001107_9868788.shtml"
+   },
+   {
+    "title": "故宫博物院《施琅》",
+    "url": "https://www.dpm.org.cn/court/figure/104030.html"
+   },
+   {
+    "title": "《聊斋志异·促织》原文（识典古籍）",
+    "url": "https://www.shidianguji.com/book/XYXLZZY/chapter/1l6394h00buo0"
+   },
+   {
+    "title": "故宫博物院：雍正皇帝年表与改革",
+    "url": "https://www.dpm.org.cn/court/lineage/226259.html"
+   },
+   {
+    "title": "故宫博物院《军机处》",
+    "url": "https://www.dpm.org.cn/court/system/236360.html"
+   },
+   {
+    "title": "《儒林外史》章回原文（维基文库）",
+    "url": "https://zh.wikisource.org/wiki/儒林外史"
+   },
+   {
+    "title": "《红楼梦》章回原文（维基文库）",
+    "url": "https://zh.wikisource.org/wiki/紅樓夢"
+   },
+   {
+    "title": "上海博物馆：扬州画派展览资料",
+    "url": "https://www.shanghaimuseum.cn/mu/frontend/pg/m/article/id/RI00004035"
+   },
+   {
+    "title": "故宫博物院《四库全书》",
+    "url": "https://www.dpm.org.cn/lemmas/241812.html"
+   },
+   {
+    "title": "故宫博物院《四大徽班》及京剧形成",
+    "url": "https://www.dpm.org.cn/lemmas/239866.html"
+   },
+   {
+    "title": "《弈人传》卷十六（维基文库）",
+    "url": "https://zh.wikisource.org/wiki/弈人傳/卷16"
+   },
+   {
+    "title": "《己亥杂诗》原文（维基文库）",
+    "url": "https://zh.wikisource.org/wiki/己亥雜詩"
+   },
+   {
+    "title": "《海国图志》原文（维基文库）",
+    "url": "https://zh.wikisource.org/wiki/海國圖志"
+   },
+   {
+    "title": "中国国家博物馆舆图研讨会：《〈海国图志〉之“地球正背面图”研究》摘要",
+    "url": "https://www.chnmuseum.cn/yj/yjxshjl/hy/ytyjyth_1/ytyjzk/202607/t20260717_280927.shtml"
+   },
+   {
+    "title": "《南京条约》原文（维基文库）",
+    "url": "https://zh.wikisource.org/wiki/南京條約"
+   },
+   {
+    "title": "中国社会科学院大学法学院：晚清领事裁判权与《五口通商章程》",
+    "url": "https://law.ucass.edu.cn/info/1985/6567.htm"
+   },
+   {
+    "title": "《伊犁条约》原文（维基文库）",
+    "url": "https://zh.wikisource.org/wiki/伊犁條約"
+   },
+   {
+    "title": "《马关条约》原文（维基文库）",
+    "url": "https://zh.wikisource.org/wiki/馬關條約"
+   },
+   {
+    "title": "《辛丑条约》原文（维基文库）",
+    "url": "https://zh.wikisource.org/wiki/辛丑條約"
+   },
+   {
+    "title": "故宫博物院：咸丰皇帝年表及晚清条约",
+    "url": "https://www.dpm.org.cn/court/lineage/226247.html"
+   },
+   {
+    "title": "故宫博物院：同治皇帝年表及辛酉政变",
+    "url": "https://www.dpm.org.cn/court/lineage/226248.html"
+   },
+   {
+    "title": "《二十年目睹之怪现状》第十五回原文（维基文库）",
+    "url": "https://zh.wikisource.org/wiki/二十年目睹之怪現狀/第015回"
+   },
+   {
+    "title": "《清帝退位诏书》原文（维基文库）",
+    "url": "https://zh.wikisource.org/wiki/清帝遜位詔書"
+   },
+   {
+    "title": "辛亥革命博物院：《共和之基》",
+    "url": "https://www.1911museum.cn/view_59.html"
+   },
+   {
+    "title": "中国人民大学清史研究所：中法战争断代讨论",
+    "url": "https://iqh.ruc.edu.cn/old/qdzzsyj/jshd/5a0ef49d36ac48e9a9f4e8642a69c630.htm"
+   },
+   {
+    "title": "人教版《中外历史纲要（上）》2019年第1版（云南民大附中转载）",
+    "url": "https://www.ynmdfz.net/temp/1689239715677.pdf"
+   },
+   {
+    "title": "2017年江西省考行测·考生回忆版第53题（星光公考）",
+    "url": "https://upload.xingguanggongkao.com/pdf/2017%E5%B9%B4%E6%B1%9F%E8%A5%BF%E7%9C%81%E5%85%AC%E5%8A%A1%E5%91%98%E5%BD%95%E7%94%A8%E8%80%83%E8%AF%95%E3%80%8A%E8%A1%8C%E6%B5%8B%E3%80%8B%E7%9C%9F%E9%A2%98%EF%BC%88%E8%80%83%E7%94%9F%E5%9B%9E%E5%BF%86%E7%89%88%EF%BC%89.pdf?time=1733728556"
+   }
+  ],
+  "verify": [
+   "后金自赫图阿拉迁治辽阳前，界藩、萨尔浒的先后与正式都城口径不一；都城主表只列主要节点。",
+   "军机处始设年份有不同口径：常以1729年计其前身、1732年计正式定名；早期机构称谓及确立节点仍有辨析。",
+   "《红楼梦》后四十回的作者及修订分工仍有争议；程伟元、高鹗整理刊行不等于已经证实高鹗独撰。",
+   "扬州八怪成员历来有多种列法，仅列常见八人，不把名单当成固定建制。",
+   "《海国图志》五十卷本以1842年成书；初刊年有1842与1843两种记载，不以成书年替代刊年。",
+   "中法战争起点有1883年底与1884年两种口径；正文从人教版，正式宣战在1884年。"
+  ]
+ }
+]

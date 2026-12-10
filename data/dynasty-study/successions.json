@@ -1,0 +1,9377 @@
+[
+ {
+  "id": "xia:01",
+  "regime": "xia",
+  "line": "xia",
+  "person": "xia.yu",
+  "kind": "accession",
+  "role": "夏后",
+  "start": {
+   "year": null,
+   "precision": "traditional"
+  },
+  "end": {
+   "year": null,
+   "precision": "traditional"
+  },
+  "note": "传说受舜禅让，建立夏。",
+  "cite": [
+   {
+    "w": "shiji",
+    "loc": "卷2 夏本纪"
+   }
+  ],
+  "order": 1,
+  "exam": 3
+ },
+ {
+  "id": "xia:02",
+  "regime": "xia",
+  "line": "xia",
+  "person": "xia.qi",
+  "kind": "accession",
+  "role": "夏后",
+  "start": {
+   "year": null,
+   "precision": "traditional"
+  },
+  "end": {
+   "year": null,
+   "precision": "traditional"
+  },
+  "note": "禹之子；“家天下”世袭之始。",
+  "cite": [
+   {
+    "w": "shiji",
+    "loc": "卷2 夏本纪"
+   }
+  ],
+  "order": 2,
+  "exam": 3
+ },
+ {
+  "id": "xia:03",
+  "regime": "xia",
+  "line": "xia",
+  "person": "xia.taikang",
+  "kind": "accession",
+  "role": "夏后",
+  "start": {
+   "year": null,
+   "precision": "traditional"
+  },
+  "end": {
+   "year": null,
+   "precision": "traditional"
+  },
+  "note": "启之子；传说“太康失国”。",
+  "cite": [
+   {
+    "w": "shiji",
+    "loc": "卷2 夏本纪"
+   }
+  ],
+  "order": 3,
+  "exam": 1
+ },
+ {
+  "id": "xia:04",
+  "regime": "xia",
+  "line": "xia",
+  "person": "xia.shaokang",
+  "kind": "accession",
+  "role": "夏后",
+  "start": {
+   "year": null,
+   "precision": "traditional"
+  },
+  "end": {
+   "year": null,
+   "precision": "traditional"
+  },
+  "note": "太康之后中间诸王未收；传说“少康中兴”。",
+  "cite": [
+   {
+    "w": "shiji",
+    "loc": "卷2 夏本纪"
+   }
+  ],
+  "order": 4,
+  "exam": 1
+ },
+ {
+  "id": "xia:05",
+  "regime": "xia",
+  "line": "xia",
+  "person": "xia.jie",
+  "kind": "accession",
+  "role": "夏后",
+  "start": {
+   "year": null,
+   "precision": "traditional"
+  },
+  "end": {
+   "year": null,
+   "precision": "traditional"
+  },
+  "note": "少康之后中间诸王未收；夏末代君主，为商汤所败。",
+  "cite": [
+   {
+    "w": "shiji",
+    "loc": "卷2 夏本纪"
+   }
+  ],
+  "order": 5,
+  "exam": 2
+ },
+ {
+  "id": "shang:01",
+  "regime": "shang",
+  "line": "shang",
+  "person": "shang.tang",
+  "kind": "accession",
+  "role": "商王",
+  "start": {
+   "year": null,
+   "precision": "traditional"
+  },
+  "end": {
+   "year": null,
+   "precision": "traditional"
+  },
+  "note": "灭夏建商。",
+  "cite": [
+   {
+    "w": "shiji",
+    "loc": "卷3 殷本纪"
+   }
+  ],
+  "order": 1,
+  "exam": 3
+ },
+ {
+  "id": "shang:02",
+  "regime": "shang",
+  "line": "shang",
+  "person": "shang.pangeng",
+  "kind": "accession",
+  "role": "商王",
+  "start": {
+   "year": null,
+   "precision": "traditional"
+  },
+  "end": {
+   "year": null,
+   "precision": "traditional"
+  },
+  "note": "汤之后中间诸王未收；迁都于殷。",
+  "cite": [
+   {
+    "w": "shiji",
+    "loc": "卷3 殷本纪"
+   }
+  ],
+  "order": 2,
+  "exam": 2
+ },
+ {
+  "id": "shang:03",
+  "regime": "shang",
+  "line": "shang",
+  "person": "shang.wuding",
+  "kind": "accession",
+  "role": "商王",
+  "start": {
+   "year": null,
+   "precision": "traditional"
+  },
+  "end": {
+   "year": null,
+   "precision": "traditional"
+  },
+  "note": "盘庚之后中间诸王未收；断代工程拟定在位约前1250—前1192。",
+  "cite": [
+   {
+    "w": "shiji",
+    "loc": "卷3 殷本纪"
+   }
+  ],
+  "order": 3,
+  "exam": 2
+ },
+ {
+  "id": "shang:04",
+  "regime": "shang",
+  "line": "shang",
+  "person": "shang.dixin",
+  "kind": "accession",
+  "role": "商王",
+  "start": {
+   "year": null,
+   "precision": "traditional"
+  },
+  "end": {
+   "year": null,
+   "precision": "traditional"
+  },
+  "note": "武丁之后中间诸王未收；牧野之战败于周武王。",
+  "cite": [
+   {
+    "w": "shiji",
+    "loc": "卷3 殷本纪"
+   }
+  ],
+  "order": 4,
+  "exam": 2
+ },
+ {
+  "id": "xizhou:01",
+  "regime": "xizhou",
+  "line": "xizhou",
+  "person": "zhou.wuwang",
+  "kind": "accession",
+  "role": "周王",
+  "start": {
+   "year": -1046,
+   "precision": "proposed"
+  },
+  "end": {
+   "year": -1043,
+   "precision": "proposed"
+  },
+  "note": "克商之年取断代工程前1046年。",
+  "cite": [
+   {
+    "w": "xsz_duandai",
+    "loc": "夏商周年表"
+   },
+   {
+    "w": "shiji",
+    "loc": "卷4 周本纪"
+   }
+  ],
+  "order": 1,
+  "exam": 3
+ },
+ {
+  "id": "xizhou:02",
+  "regime": "xizhou",
+  "line": "xizhou",
+  "person": "zhou.chengwang",
+  "kind": "accession",
+  "role": "周王",
+  "start": {
+   "year": -1042,
+   "precision": "proposed"
+  },
+  "end": {
+   "year": -1021,
+   "precision": "proposed"
+  },
+  "note": "初由周公摄政。",
+  "cite": [
+   {
+    "w": "xsz_duandai",
+    "loc": "夏商周年表"
+   },
+   {
+    "w": "shiji",
+    "loc": "卷4 周本纪"
+   }
+  ],
+  "order": 2,
+  "exam": 2
+ },
+ {
+  "id": "xizhou:03",
+  "regime": "xizhou",
+  "line": "xizhou",
+  "person": "zhou.kangwang",
+  "kind": "accession",
+  "role": "周王",
+  "start": {
+   "year": -1020,
+   "precision": "proposed"
+  },
+  "end": {
+   "year": -996,
+   "precision": "proposed"
+  },
+  "cite": [
+   {
+    "w": "xsz_duandai",
+    "loc": "夏商周年表"
+   },
+   {
+    "w": "shiji",
+    "loc": "卷4 周本纪"
+   }
+  ],
+  "order": 3,
+  "exam": 1
+ },
+ {
+  "id": "xizhou:04",
+  "regime": "xizhou",
+  "line": "xizhou",
+  "person": "zhou.zhaowang",
+  "kind": "accession",
+  "role": "周王",
+  "start": {
+   "year": -995,
+   "precision": "proposed"
+  },
+  "end": {
+   "year": -977,
+   "precision": "proposed"
+  },
+  "cite": [
+   {
+    "w": "xsz_duandai",
+    "loc": "夏商周年表"
+   },
+   {
+    "w": "shiji",
+    "loc": "卷4 周本纪"
+   }
+  ],
+  "order": 4,
+  "exam": 1
+ },
+ {
+  "id": "xizhou:05",
+  "regime": "xizhou",
+  "line": "xizhou",
+  "person": "zhou.muwang",
+  "kind": "accession",
+  "role": "周王",
+  "start": {
+   "year": -976,
+   "precision": "proposed"
+  },
+  "end": {
+   "year": -922,
+   "precision": "proposed"
+  },
+  "cite": [
+   {
+    "w": "xsz_duandai",
+    "loc": "夏商周年表"
+   },
+   {
+    "w": "shiji",
+    "loc": "卷4 周本纪"
+   }
+  ],
+  "order": 5,
+  "exam": 1
+ },
+ {
+  "id": "xizhou:06",
+  "regime": "xizhou",
+  "line": "xizhou",
+  "person": "zhou.gongwang",
+  "kind": "accession",
+  "role": "周王",
+  "start": {
+   "year": -922,
+   "precision": "proposed"
+  },
+  "end": {
+   "year": -900,
+   "precision": "proposed"
+  },
+  "note": "断代工程以共王元年与穆王卒年同在前922年。",
+  "cite": [
+   {
+    "w": "xsz_duandai",
+    "loc": "夏商周年表"
+   },
+   {
+    "w": "shiji",
+    "loc": "卷4 周本纪"
+   }
+  ],
+  "order": 6,
+  "exam": 1
+ },
+ {
+  "id": "xizhou:07",
+  "regime": "xizhou",
+  "line": "xizhou",
+  "person": "zhou.yiwang",
+  "kind": "accession",
+  "role": "周王",
+  "start": {
+   "year": -899,
+   "precision": "proposed"
+  },
+  "end": {
+   "year": -892,
+   "precision": "proposed"
+  },
+  "cite": [
+   {
+    "w": "xsz_duandai",
+    "loc": "夏商周年表"
+   },
+   {
+    "w": "shiji",
+    "loc": "卷4 周本纪"
+   }
+  ],
+  "order": 7,
+  "exam": 1
+ },
+ {
+  "id": "xizhou:08",
+  "regime": "xizhou",
+  "line": "xizhou",
+  "person": "zhou.xiaowang",
+  "kind": "accession",
+  "role": "周王",
+  "start": {
+   "year": -891,
+   "precision": "proposed"
+  },
+  "end": {
+   "year": -886,
+   "precision": "proposed"
+  },
+  "note": "懿王之叔，兄终弟及之外的旁支继位。",
+  "cite": [
+   {
+    "w": "xsz_duandai",
+    "loc": "夏商周年表"
+   },
+   {
+    "w": "shiji",
+    "loc": "卷4 周本纪"
+   }
+  ],
+  "order": 8,
+  "exam": 1
+ },
+ {
+  "id": "xizhou:09",
+  "regime": "xizhou",
+  "line": "xizhou",
+  "person": "zhou.yiwang2",
+  "kind": "accession",
+  "role": "周王",
+  "start": {
+   "year": -885,
+   "precision": "proposed"
+  },
+  "end": {
+   "year": -878,
+   "precision": "proposed"
+  },
+  "cite": [
+   {
+    "w": "xsz_duandai",
+    "loc": "夏商周年表"
+   },
+   {
+    "w": "shiji",
+    "loc": "卷4 周本纪"
+   }
+  ],
+  "order": 9,
+  "exam": 1
+ },
+ {
+  "id": "xizhou:10",
+  "regime": "xizhou",
+  "line": "xizhou",
+  "person": "zhou.liwang",
+  "kind": "accession",
+  "role": "周王",
+  "start": {
+   "year": -877,
+   "precision": "proposed"
+  },
+  "end": {
+   "year": -841,
+   "precision": "proposed"
+  },
+  "note": "前841年国人暴动，出奔于彘，前828年死于彘。",
+  "cite": [
+   {
+    "w": "xsz_duandai",
+    "loc": "夏商周年表"
+   },
+   {
+    "w": "shiji",
+    "loc": "卷4 周本纪"
+   }
+  ],
+  "order": 10,
+  "exam": 2
+ },
+ {
+  "id": "xizhou:11",
+  "regime": "xizhou",
+  "line": "xizhou",
+  "person": "zhou.gonghe",
+  "kind": "regency",
+  "role": "摄政（周公、召公或共伯和）",
+  "start": {
+   "year": -841,
+   "precision": "exact"
+  },
+  "end": {
+   "year": -828,
+   "precision": "exact"
+  },
+  "note": "前841年为共和元年，中国历史有确切纪年自此开始。",
+  "verify": "共和是周、召二公共同执政还是共伯和摄行王政，《史记》与《竹书纪年》说法不同。",
+  "cite": [
+   {
+    "w": "xsz_duandai",
+    "loc": "夏商周年表"
+   },
+   {
+    "w": "shiji",
+    "loc": "卷4 周本纪"
+   }
+  ],
+  "order": 11,
+  "exam": 3
+ },
+ {
+  "id": "xizhou:12",
+  "regime": "xizhou",
+  "line": "xizhou",
+  "person": "zhou.xuanwang",
+  "kind": "accession",
+  "role": "周王",
+  "start": {
+   "year": -827,
+   "precision": "exact"
+  },
+  "end": {
+   "year": -782,
+   "precision": "exact"
+  },
+  "note": "号称宣王中兴。",
+  "cite": [
+   {
+    "w": "xsz_duandai",
+    "loc": "夏商周年表"
+   },
+   {
+    "w": "shiji",
+    "loc": "卷4 周本纪"
+   }
+  ],
+  "order": 12,
+  "exam": 1
+ },
+ {
+  "id": "xizhou:13",
+  "regime": "xizhou",
+  "line": "xizhou",
+  "person": "zhou.youwang",
+  "kind": "accession",
+  "role": "周王",
+  "start": {
+   "year": -781,
+   "precision": "exact"
+  },
+  "end": {
+   "year": -771,
+   "precision": "exact"
+  },
+  "note": "前771年犬戎攻破镐京，幽王被杀，西周亡。",
+  "cite": [
+   {
+    "w": "xsz_duandai",
+    "loc": "夏商周年表"
+   },
+   {
+    "w": "shiji",
+    "loc": "卷4 周本纪"
+   }
+  ],
+  "order": 13,
+  "exam": 2
+ },
+ {
+  "id": "dongzhou:01",
+  "regime": "dongzhou",
+  "line": "dongzhou",
+  "person": "zhou.pingwang",
+  "kind": "accession",
+  "role": "周王",
+  "start": {
+   "year": -770,
+   "precision": "exact"
+  },
+  "end": {
+   "year": -720,
+   "precision": "exact"
+  },
+  "note": "东迁洛邑，东周开始。",
+  "cite": [
+   {
+    "w": "shiji",
+    "loc": "卷4 周本纪"
+   },
+   {
+    "w": "shiji",
+    "loc": "卷14 十二诸侯年表、卷15 六国年表"
+   }
+  ],
+  "order": 1,
+  "exam": 2
+ },
+ {
+  "id": "dongzhou:02",
+  "regime": "dongzhou",
+  "line": "dongzhou",
+  "person": "zhou.huanwang",
+  "kind": "accession",
+  "role": "周王",
+  "start": {
+   "year": -719,
+   "precision": "exact"
+  },
+  "end": {
+   "year": -697,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "shiji",
+    "loc": "卷4 周本纪"
+   },
+   {
+    "w": "shiji",
+    "loc": "卷14 十二诸侯年表、卷15 六国年表"
+   }
+  ],
+  "order": 2,
+  "exam": 1
+ },
+ {
+  "id": "dongzhou:03",
+  "regime": "dongzhou",
+  "line": "dongzhou",
+  "person": "zhou.zhuangwang",
+  "kind": "accession",
+  "role": "周王",
+  "start": {
+   "year": -696,
+   "precision": "exact"
+  },
+  "end": {
+   "year": -682,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "shiji",
+    "loc": "卷4 周本纪"
+   },
+   {
+    "w": "shiji",
+    "loc": "卷14 十二诸侯年表、卷15 六国年表"
+   }
+  ],
+  "order": 3,
+  "exam": 1
+ },
+ {
+  "id": "dongzhou:04",
+  "regime": "dongzhou",
+  "line": "dongzhou",
+  "person": "zhou.xiwang",
+  "kind": "accession",
+  "role": "周王",
+  "start": {
+   "year": -681,
+   "precision": "exact"
+  },
+  "end": {
+   "year": -677,
+   "precision": "exact"
+  },
+  "note": "亦作僖王。",
+  "cite": [
+   {
+    "w": "shiji",
+    "loc": "卷4 周本纪"
+   },
+   {
+    "w": "shiji",
+    "loc": "卷14 十二诸侯年表、卷15 六国年表"
+   }
+  ],
+  "order": 4,
+  "exam": 1
+ },
+ {
+  "id": "dongzhou:05",
+  "regime": "dongzhou",
+  "line": "dongzhou",
+  "person": "zhou.huiwang",
+  "kind": "accession",
+  "role": "周王",
+  "start": {
+   "year": -676,
+   "precision": "exact"
+  },
+  "end": {
+   "year": -652,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "shiji",
+    "loc": "卷4 周本纪"
+   },
+   {
+    "w": "shiji",
+    "loc": "卷14 十二诸侯年表、卷15 六国年表"
+   }
+  ],
+  "order": 5,
+  "exam": 1
+ },
+ {
+  "id": "dongzhou:06",
+  "regime": "dongzhou",
+  "line": "dongzhou",
+  "person": "zhou.xiangwang",
+  "kind": "accession",
+  "role": "周王",
+  "start": {
+   "year": -651,
+   "precision": "exact"
+  },
+  "end": {
+   "year": -619,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "shiji",
+    "loc": "卷4 周本纪"
+   },
+   {
+    "w": "shiji",
+    "loc": "卷14 十二诸侯年表、卷15 六国年表"
+   }
+  ],
+  "order": 6,
+  "exam": 1
+ },
+ {
+  "id": "dongzhou:07",
+  "regime": "dongzhou",
+  "line": "dongzhou",
+  "person": "zhou.qingwang",
+  "kind": "accession",
+  "role": "周王",
+  "start": {
+   "year": -618,
+   "precision": "exact"
+  },
+  "end": {
+   "year": -613,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "shiji",
+    "loc": "卷4 周本纪"
+   },
+   {
+    "w": "shiji",
+    "loc": "卷14 十二诸侯年表、卷15 六国年表"
+   }
+  ],
+  "order": 7,
+  "exam": 1
+ },
+ {
+  "id": "dongzhou:08",
+  "regime": "dongzhou",
+  "line": "dongzhou",
+  "person": "zhou.kuangwang",
+  "kind": "accession",
+  "role": "周王",
+  "start": {
+   "year": -612,
+   "precision": "exact"
+  },
+  "end": {
+   "year": -607,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "shiji",
+    "loc": "卷4 周本纪"
+   },
+   {
+    "w": "shiji",
+    "loc": "卷14 十二诸侯年表、卷15 六国年表"
+   }
+  ],
+  "order": 8,
+  "exam": 1
+ },
+ {
+  "id": "dongzhou:09",
+  "regime": "dongzhou",
+  "line": "dongzhou",
+  "person": "zhou.dingwang",
+  "kind": "accession",
+  "role": "周王",
+  "start": {
+   "year": -606,
+   "precision": "exact"
+  },
+  "end": {
+   "year": -586,
+   "precision": "exact"
+  },
+  "note": "楚庄王“问鼎”在其元年。",
+  "cite": [
+   {
+    "w": "shiji",
+    "loc": "卷4 周本纪"
+   },
+   {
+    "w": "shiji",
+    "loc": "卷14 十二诸侯年表、卷15 六国年表"
+   }
+  ],
+  "order": 9,
+  "exam": 2
+ },
+ {
+  "id": "dongzhou:10",
+  "regime": "dongzhou",
+  "line": "dongzhou",
+  "person": "zhou.jianwang",
+  "kind": "accession",
+  "role": "周王",
+  "start": {
+   "year": -585,
+   "precision": "exact"
+  },
+  "end": {
+   "year": -572,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "shiji",
+    "loc": "卷4 周本纪"
+   },
+   {
+    "w": "shiji",
+    "loc": "卷14 十二诸侯年表、卷15 六国年表"
+   }
+  ],
+  "order": 10,
+  "exam": 1
+ },
+ {
+  "id": "dongzhou:11",
+  "regime": "dongzhou",
+  "line": "dongzhou",
+  "person": "zhou.lingwang",
+  "kind": "accession",
+  "role": "周王",
+  "start": {
+   "year": -571,
+   "precision": "exact"
+  },
+  "end": {
+   "year": -545,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "shiji",
+    "loc": "卷4 周本纪"
+   },
+   {
+    "w": "shiji",
+    "loc": "卷14 十二诸侯年表、卷15 六国年表"
+   }
+  ],
+  "order": 11,
+  "exam": 1
+ },
+ {
+  "id": "dongzhou:12",
+  "regime": "dongzhou",
+  "line": "dongzhou",
+  "person": "zhou.jingwang",
+  "kind": "accession",
+  "role": "周王",
+  "start": {
+   "year": -544,
+   "precision": "exact"
+  },
+  "end": {
+   "year": -520,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "shiji",
+    "loc": "卷4 周本纪"
+   },
+   {
+    "w": "shiji",
+    "loc": "卷14 十二诸侯年表、卷15 六国年表"
+   }
+  ],
+  "order": 12,
+  "exam": 1
+ },
+ {
+  "id": "dongzhou:13",
+  "regime": "dongzhou",
+  "line": "dongzhou",
+  "person": "zhou.daowang",
+  "kind": "accession",
+  "role": "周王",
+  "start": {
+   "year": -520,
+   "precision": "exact"
+  },
+  "end": {
+   "year": -520,
+   "precision": "exact"
+  },
+  "note": "景王卒后即位，同年被王子朝所杀。",
+  "cite": [
+   {
+    "w": "shiji",
+    "loc": "卷4 周本纪"
+   },
+   {
+    "w": "shiji",
+    "loc": "卷14 十二诸侯年表、卷15 六国年表"
+   }
+  ],
+  "order": 13,
+  "exam": 1
+ },
+ {
+  "id": "dongzhou:14",
+  "regime": "dongzhou",
+  "line": "dongzhou",
+  "person": "zhou.jingwang2",
+  "kind": "accession",
+  "role": "周王",
+  "start": {
+   "year": -519,
+   "precision": "exact"
+  },
+  "end": {
+   "year": -476,
+   "precision": "exact"
+  },
+  "verify": "敬王卒年有前477、前476两说。",
+  "cite": [
+   {
+    "w": "shiji",
+    "loc": "卷4 周本纪"
+   },
+   {
+    "w": "shiji",
+    "loc": "卷14 十二诸侯年表、卷15 六国年表"
+   }
+  ],
+  "order": 14,
+  "exam": 1
+ },
+ {
+  "id": "dongzhou:15",
+  "regime": "dongzhou",
+  "line": "dongzhou",
+  "person": "zhou.yuanwang",
+  "kind": "accession",
+  "role": "周王",
+  "start": {
+   "year": -475,
+   "precision": "exact"
+  },
+  "end": {
+   "year": -469,
+   "precision": "exact"
+  },
+  "verify": "元王元年有前476、前475两说；本表取《史记·六国年表》前475。",
+  "cite": [
+   {
+    "w": "shiji",
+    "loc": "卷4 周本纪"
+   },
+   {
+    "w": "shiji",
+    "loc": "卷14 十二诸侯年表、卷15 六国年表"
+   }
+  ],
+  "order": 15,
+  "exam": 1
+ },
+ {
+  "id": "dongzhou:16",
+  "regime": "dongzhou",
+  "line": "dongzhou",
+  "person": "zhou.zhendingwang",
+  "kind": "accession",
+  "role": "周王",
+  "start": {
+   "year": -468,
+   "precision": "exact"
+  },
+  "end": {
+   "year": -441,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "shiji",
+    "loc": "卷4 周本纪"
+   },
+   {
+    "w": "shiji",
+    "loc": "卷14 十二诸侯年表、卷15 六国年表"
+   }
+  ],
+  "order": 16,
+  "exam": 1
+ },
+ {
+  "id": "dongzhou:17",
+  "regime": "dongzhou",
+  "line": "dongzhou",
+  "person": "zhou.aiwang",
+  "kind": "accession",
+  "role": "周王",
+  "start": {
+   "year": -441,
+   "precision": "exact"
+  },
+  "end": {
+   "year": -441,
+   "precision": "exact"
+  },
+  "note": "即位三月被弟叔袭所杀。",
+  "cite": [
+   {
+    "w": "shiji",
+    "loc": "卷4 周本纪"
+   },
+   {
+    "w": "shiji",
+    "loc": "卷14 十二诸侯年表、卷15 六国年表"
+   }
+  ],
+  "order": 17,
+  "exam": 1
+ },
+ {
+  "id": "dongzhou:18",
+  "regime": "dongzhou",
+  "line": "dongzhou",
+  "person": "zhou.siwang",
+  "kind": "accession",
+  "role": "周王",
+  "start": {
+   "year": -441,
+   "precision": "exact"
+  },
+  "end": {
+   "year": -441,
+   "precision": "exact"
+  },
+  "note": "弑兄自立，五月后被弟嵬所杀。",
+  "cite": [
+   {
+    "w": "shiji",
+    "loc": "卷4 周本纪"
+   },
+   {
+    "w": "shiji",
+    "loc": "卷14 十二诸侯年表、卷15 六国年表"
+   }
+  ],
+  "order": 18,
+  "exam": 1
+ },
+ {
+  "id": "dongzhou:19",
+  "regime": "dongzhou",
+  "line": "dongzhou",
+  "person": "zhou.kaowang",
+  "kind": "accession",
+  "role": "周王",
+  "start": {
+   "year": -440,
+   "precision": "exact"
+  },
+  "end": {
+   "year": -426,
+   "precision": "exact"
+  },
+  "note": "封其弟于河南，为西周桓公。",
+  "cite": [
+   {
+    "w": "shiji",
+    "loc": "卷4 周本纪"
+   },
+   {
+    "w": "shiji",
+    "loc": "卷14 十二诸侯年表、卷15 六国年表"
+   }
+  ],
+  "order": 19,
+  "exam": 1
+ },
+ {
+  "id": "dongzhou:20",
+  "regime": "dongzhou",
+  "line": "dongzhou",
+  "person": "zhou.weiliewang",
+  "kind": "accession",
+  "role": "周王",
+  "start": {
+   "year": -425,
+   "precision": "exact"
+  },
+  "end": {
+   "year": -402,
+   "precision": "exact"
+  },
+  "note": "前403年命韩、赵、魏为诸侯。",
+  "cite": [
+   {
+    "w": "shiji",
+    "loc": "卷4 周本纪"
+   },
+   {
+    "w": "shiji",
+    "loc": "卷14 十二诸侯年表、卷15 六国年表"
+   }
+  ],
+  "order": 20,
+  "exam": 3
+ },
+ {
+  "id": "dongzhou:21",
+  "regime": "dongzhou",
+  "line": "dongzhou",
+  "person": "zhou.anwang",
+  "kind": "accession",
+  "role": "周王",
+  "start": {
+   "year": -401,
+   "precision": "exact"
+  },
+  "end": {
+   "year": -376,
+   "precision": "exact"
+  },
+  "note": "前386年命田和为诸侯。",
+  "cite": [
+   {
+    "w": "shiji",
+    "loc": "卷4 周本纪"
+   },
+   {
+    "w": "shiji",
+    "loc": "卷14 十二诸侯年表、卷15 六国年表"
+   }
+  ],
+  "order": 21,
+  "exam": 2
+ },
+ {
+  "id": "dongzhou:22",
+  "regime": "dongzhou",
+  "line": "dongzhou",
+  "person": "zhou.liewang",
+  "kind": "accession",
+  "role": "周王",
+  "start": {
+   "year": -375,
+   "precision": "exact"
+  },
+  "end": {
+   "year": -369,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "shiji",
+    "loc": "卷4 周本纪"
+   },
+   {
+    "w": "shiji",
+    "loc": "卷14 十二诸侯年表、卷15 六国年表"
+   }
+  ],
+  "order": 22,
+  "exam": 1
+ },
+ {
+  "id": "dongzhou:23",
+  "regime": "dongzhou",
+  "line": "dongzhou",
+  "person": "zhou.xianwang",
+  "kind": "accession",
+  "role": "周王",
+  "start": {
+   "year": -368,
+   "precision": "exact"
+  },
+  "end": {
+   "year": -321,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "shiji",
+    "loc": "卷4 周本纪"
+   },
+   {
+    "w": "shiji",
+    "loc": "卷14 十二诸侯年表、卷15 六国年表"
+   }
+  ],
+  "order": 23,
+  "exam": 1
+ },
+ {
+  "id": "dongzhou:24",
+  "regime": "dongzhou",
+  "line": "dongzhou",
+  "person": "zhou.shenjingwang",
+  "kind": "accession",
+  "role": "周王",
+  "start": {
+   "year": -320,
+   "precision": "exact"
+  },
+  "end": {
+   "year": -315,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "shiji",
+    "loc": "卷4 周本纪"
+   },
+   {
+    "w": "shiji",
+    "loc": "卷14 十二诸侯年表、卷15 六国年表"
+   }
+  ],
+  "order": 24,
+  "exam": 1
+ },
+ {
+  "id": "dongzhou:25",
+  "regime": "dongzhou",
+  "line": "dongzhou",
+  "person": "zhou.nanwang",
+  "kind": "accession",
+  "role": "周王",
+  "start": {
+   "year": -314,
+   "precision": "exact"
+  },
+  "end": {
+   "year": -256,
+   "precision": "exact"
+  },
+  "note": "前256年秦灭西周君，赧王卒，周亡。",
+  "cite": [
+   {
+    "w": "shiji",
+    "loc": "卷4 周本纪"
+   },
+   {
+    "w": "shiji",
+    "loc": "卷14 十二诸侯年表、卷15 六国年表"
+   }
+  ],
+  "order": 25,
+  "exam": 2
+ },
+ {
+  "id": "cq-qi:01",
+  "regime": "cq-qi",
+  "line": "cq-qi",
+  "person": "cq.qihuangong",
+  "kind": "accession",
+  "role": "齐侯",
+  "start": {
+   "year": -685,
+   "precision": "exact"
+  },
+  "end": {
+   "year": -643,
+   "precision": "exact"
+  },
+  "note": "任管仲，尊王攘夷，葵丘会盟。",
+  "cite": [
+   {
+    "w": "shiji",
+    "loc": "卷32 齐太公世家"
+   }
+  ],
+  "order": 1,
+  "exam": 3
+ },
+ {
+  "id": "cq-song:01",
+  "regime": "cq-song",
+  "line": "cq-song",
+  "person": "cq.songxianggong",
+  "kind": "accession",
+  "role": "宋公",
+  "start": {
+   "year": -650,
+   "precision": "exact"
+  },
+  "end": {
+   "year": -637,
+   "precision": "exact"
+  },
+  "note": "泓水之战败于楚。",
+  "cite": [
+   {
+    "w": "shiji",
+    "loc": "卷38 宋微子世家"
+   }
+  ],
+  "order": 1,
+  "exam": 1
+ },
+ {
+  "id": "cq-jin:01",
+  "regime": "cq-jin",
+  "line": "cq-jin",
+  "person": "cq.jinwengong",
+  "kind": "accession",
+  "role": "晋侯",
+  "start": {
+   "year": -636,
+   "precision": "exact"
+  },
+  "end": {
+   "year": -628,
+   "precision": "exact"
+  },
+  "note": "城濮之战败楚，践土会盟。",
+  "cite": [
+   {
+    "w": "shiji",
+    "loc": "卷39 晋世家"
+   }
+  ],
+  "order": 1,
+  "exam": 3
+ },
+ {
+  "id": "chu:01",
+  "regime": "chu",
+  "line": "chu",
+  "person": "cq.chuzhuangwang",
+  "kind": "accession",
+  "role": "楚王",
+  "start": {
+   "year": -613,
+   "precision": "exact"
+  },
+  "end": {
+   "year": -591,
+   "precision": "exact"
+  },
+  "note": "问鼎周室，邲之战败晋；《史记》作熊侣。",
+  "cite": [
+   {
+    "w": "shiji",
+    "loc": "卷40 楚世家"
+   }
+  ],
+  "order": 1,
+  "exam": 3
+ },
+ {
+  "id": "chu:02",
+  "regime": "chu",
+  "line": "chu",
+  "person": "zg.chuhuaiwang",
+  "kind": "accession",
+  "role": "楚王",
+  "start": {
+   "year": -328,
+   "precision": "exact"
+  },
+  "end": {
+   "year": -299,
+   "precision": "exact"
+  },
+  "note": "前299年入秦被扣，前296年死于秦。",
+  "cite": [
+   {
+    "w": "shiji",
+    "loc": "卷40 楚世家"
+   }
+  ],
+  "order": 2,
+  "exam": 2
+ },
+ {
+  "id": "cq-wu:01",
+  "regime": "cq-wu",
+  "line": "cq-wu",
+  "person": "cq.helv",
+  "kind": "accession",
+  "role": "吴王",
+  "start": {
+   "year": -514,
+   "precision": "exact"
+  },
+  "end": {
+   "year": -496,
+   "precision": "exact"
+  },
+  "note": "任伍子胥、孙武，柏举之战破楚。",
+  "cite": [
+   {
+    "w": "shiji",
+    "loc": "卷31 吴太伯世家"
+   }
+  ],
+  "order": 1,
+  "exam": 1
+ },
+ {
+  "id": "cq-wu:02",
+  "regime": "cq-wu",
+  "line": "cq-wu",
+  "person": "cq.fuchai",
+  "kind": "accession",
+  "role": "吴王",
+  "start": {
+   "year": -495,
+   "precision": "exact"
+  },
+  "end": {
+   "year": -473,
+   "precision": "exact"
+  },
+  "note": "黄池会盟；前473年为越所灭。",
+  "cite": [
+   {
+    "w": "shiji",
+    "loc": "卷31 吴太伯世家"
+   }
+  ],
+  "order": 2,
+  "exam": 2
+ },
+ {
+  "id": "cq-yue:01",
+  "regime": "cq-yue",
+  "line": "cq-yue",
+  "person": "cq.goujian",
+  "kind": "accession",
+  "role": "越王",
+  "start": {
+   "year": -496,
+   "precision": "approx"
+  },
+  "end": {
+   "year": -465,
+   "precision": "approx"
+  },
+  "note": "卧薪尝胆，前473年灭吴。",
+  "verify": "卒年有前465、前464等说。",
+  "cite": [
+   {
+    "w": "shiji",
+    "loc": "卷41 越王句践世家"
+   }
+  ],
+  "order": 1,
+  "exam": 3
+ },
+ {
+  "id": "qinguo:01",
+  "regime": "qinguo",
+  "line": "qinguo",
+  "person": "qinguo.mugong",
+  "kind": "accession",
+  "role": "秦伯",
+  "start": {
+   "year": -659,
+   "precision": "exact"
+  },
+  "end": {
+   "year": -621,
+   "precision": "exact"
+  },
+  "note": "任用百里奚，称霸西戎。孝公以前只收此一位。",
+  "cite": [
+   {
+    "w": "shiji",
+    "loc": "卷5 秦本纪"
+   },
+   {
+    "w": "shiji",
+    "loc": "卷6 秦始皇本纪"
+   }
+  ],
+  "order": 1,
+  "exam": 2
+ },
+ {
+  "id": "qinguo:02",
+  "regime": "qinguo",
+  "line": "qinguo",
+  "person": "qinguo.xiaogong",
+  "kind": "accession",
+  "role": "秦公",
+  "start": {
+   "year": -361,
+   "precision": "exact"
+  },
+  "end": {
+   "year": -338,
+   "precision": "exact"
+  },
+  "note": "任商鞅变法，前350年迁都咸阳。自孝公起为完整世系。",
+  "cite": [
+   {
+    "w": "shiji",
+    "loc": "卷5 秦本纪"
+   },
+   {
+    "w": "shiji",
+    "loc": "卷6 秦始皇本纪"
+   }
+  ],
+  "order": 2,
+  "exam": 3
+ },
+ {
+  "id": "qinguo:03",
+  "regime": "qinguo",
+  "line": "qinguo",
+  "person": "qinguo.huiwen",
+  "kind": "accession",
+  "role": "秦君（前324称王）",
+  "start": {
+   "year": -337,
+   "precision": "exact"
+  },
+  "end": {
+   "year": -311,
+   "precision": "exact"
+  },
+  "note": "车裂商鞅而沿用新法；前324年称王。",
+  "cite": [
+   {
+    "w": "shiji",
+    "loc": "卷5 秦本纪"
+   },
+   {
+    "w": "shiji",
+    "loc": "卷6 秦始皇本纪"
+   }
+  ],
+  "order": 3,
+  "exam": 2
+ },
+ {
+  "id": "qinguo:04",
+  "regime": "qinguo",
+  "line": "qinguo",
+  "person": "qinguo.wuwang",
+  "kind": "accession",
+  "role": "秦王",
+  "start": {
+   "year": -310,
+   "precision": "exact"
+  },
+  "end": {
+   "year": -307,
+   "precision": "exact"
+  },
+  "note": "举鼎绝膑而卒。",
+  "cite": [
+   {
+    "w": "shiji",
+    "loc": "卷5 秦本纪"
+   },
+   {
+    "w": "shiji",
+    "loc": "卷6 秦始皇本纪"
+   }
+  ],
+  "order": 4,
+  "exam": 1
+ },
+ {
+  "id": "qinguo:05",
+  "regime": "qinguo",
+  "line": "qinguo",
+  "person": "qinguo.zhaoxiang",
+  "kind": "accession",
+  "role": "秦王",
+  "start": {
+   "year": -306,
+   "precision": "exact"
+  },
+  "end": {
+   "year": -251,
+   "precision": "exact"
+  },
+  "note": "用范雎远交近攻；长平之战。",
+  "cite": [
+   {
+    "w": "shiji",
+    "loc": "卷5 秦本纪"
+   },
+   {
+    "w": "shiji",
+    "loc": "卷6 秦始皇本纪"
+   }
+  ],
+  "order": 5,
+  "exam": 2
+ },
+ {
+  "id": "qinguo:06",
+  "regime": "qinguo",
+  "line": "qinguo",
+  "person": "qinguo.xiaowen",
+  "kind": "accession",
+  "role": "秦王",
+  "start": {
+   "year": -250,
+   "precision": "exact"
+  },
+  "end": {
+   "year": -250,
+   "precision": "exact"
+  },
+  "note": "服丧期满正式即位三日而卒。",
+  "cite": [
+   {
+    "w": "shiji",
+    "loc": "卷5 秦本纪"
+   },
+   {
+    "w": "shiji",
+    "loc": "卷6 秦始皇本纪"
+   }
+  ],
+  "order": 6,
+  "exam": 1
+ },
+ {
+  "id": "qinguo:07",
+  "regime": "qinguo",
+  "line": "qinguo",
+  "person": "qinguo.zhuangxiang",
+  "kind": "accession",
+  "role": "秦王",
+  "start": {
+   "year": -249,
+   "precision": "exact"
+  },
+  "end": {
+   "year": -247,
+   "precision": "exact"
+  },
+  "note": "吕不韦为相。",
+  "cite": [
+   {
+    "w": "shiji",
+    "loc": "卷5 秦本纪"
+   },
+   {
+    "w": "shiji",
+    "loc": "卷6 秦始皇本纪"
+   }
+  ],
+  "order": 7,
+  "exam": 1
+ },
+ {
+  "id": "qinguo:08",
+  "regime": "qinguo",
+  "line": "qinguo",
+  "person": "qin.shihuang",
+  "label": "秦王政",
+  "kind": "accession",
+  "role": "秦王",
+  "start": {
+   "year": -246,
+   "precision": "exact"
+  },
+  "end": {
+   "year": -221,
+   "precision": "exact"
+  },
+  "note": "前230—前221年灭六国。",
+  "cite": [
+   {
+    "w": "shiji",
+    "loc": "卷5 秦本纪"
+   },
+   {
+    "w": "shiji",
+    "loc": "卷6 秦始皇本纪"
+   }
+  ],
+  "order": 8,
+  "exam": 3
+ },
+ {
+  "id": "zg-wei:01",
+  "regime": "zg-wei",
+  "line": "zg-wei",
+  "person": "zg.weiwenhou",
+  "kind": "accession",
+  "role": "魏君（前403列为诸侯）",
+  "start": {
+   "year": -445,
+   "precision": "approx"
+  },
+  "end": {
+   "year": -396,
+   "precision": "approx"
+  },
+  "note": "用李悝变法、吴起治军。",
+  "verify": "即位年有前445、前424等说。",
+  "cite": [
+   {
+    "w": "shiji",
+    "loc": "卷44 魏世家"
+   }
+  ],
+  "order": 1,
+  "exam": 2
+ },
+ {
+  "id": "zg-wei:02",
+  "regime": "zg-wei",
+  "line": "zg-wei",
+  "person": "zg.weihuiwang",
+  "kind": "accession",
+  "role": "魏侯（后称王）",
+  "start": {
+   "year": -369,
+   "precision": "exact"
+  },
+  "end": {
+   "year": -319,
+   "precision": "exact"
+  },
+  "note": "迁都大梁，亦称梁惠王。",
+  "verify": "《史记》旧系年与《竹书纪年》校正年不同，本表取校正年。",
+  "cite": [
+   {
+    "w": "shiji",
+    "loc": "卷44 魏世家"
+   }
+  ],
+  "order": 2,
+  "exam": 1
+ },
+ {
+  "id": "zg-han:01",
+  "regime": "zg-han",
+  "line": "zg-han",
+  "person": "zg.hanzhaohou",
+  "kind": "accession",
+  "role": "韩侯",
+  "start": {
+   "year": -362,
+   "precision": "exact"
+  },
+  "end": {
+   "year": -333,
+   "precision": "exact"
+  },
+  "note": "任申不害为相。",
+  "verify": "即位年有前362、前358两说。",
+  "cite": [
+   {
+    "w": "shiji",
+    "loc": "卷45 韩世家"
+   }
+  ],
+  "order": 1,
+  "exam": 1
+ },
+ {
+  "id": "zg-zhao:01",
+  "regime": "zg-zhao",
+  "line": "zg-zhao",
+  "person": "zg.zhaowulingwang",
+  "kind": "accession",
+  "role": "赵君",
+  "start": {
+   "year": -325,
+   "precision": "exact"
+  },
+  "end": {
+   "year": -299,
+   "precision": "exact"
+  },
+  "note": "胡服骑射；前299年传位后称主父。",
+  "cite": [
+   {
+    "w": "shiji",
+    "loc": "卷43 赵世家"
+   }
+  ],
+  "order": 1,
+  "exam": 3
+ },
+ {
+  "id": "zg-tianqi:01",
+  "regime": "zg-tianqi",
+  "line": "zg-tianqi",
+  "person": "zg.qiweiwang",
+  "kind": "accession",
+  "role": "齐王",
+  "start": {
+   "year": -356,
+   "precision": "exact"
+  },
+  "end": {
+   "year": -320,
+   "precision": "exact"
+  },
+  "note": "用邹忌改革，任田忌、孙膑。",
+  "verify": "《史记》旧系年不同，本表取校正年。",
+  "cite": [
+   {
+    "w": "shiji",
+    "loc": "卷46 田敬仲完世家"
+   }
+  ],
+  "order": 1,
+  "exam": 2
+ },
+ {
+  "id": "zg-yan:01",
+  "regime": "zg-yan",
+  "line": "zg-yan",
+  "person": "zg.yanzhaowang",
+  "kind": "accession",
+  "role": "燕王",
+  "start": {
+   "year": -311,
+   "precision": "exact"
+  },
+  "end": {
+   "year": -279,
+   "precision": "exact"
+  },
+  "note": "筑黄金台招贤，乐毅破齐。",
+  "verify": "即位年有前312、前311两说。",
+  "cite": [
+   {
+    "w": "shiji",
+    "loc": "卷34 燕召公世家"
+   }
+  ],
+  "order": 1,
+  "exam": 1
+ },
+ {
+  "id": "qin:01",
+  "regime": "qin",
+  "line": "qin",
+  "person": "qin.shihuang",
+  "kind": "proclaim",
+  "role": "皇帝（称始皇帝）",
+  "start": {
+   "year": -221,
+   "precision": "exact",
+   "calendar": "秦王政二十六年"
+  },
+  "end": {
+   "year": -210,
+   "precision": "exact"
+  },
+  "note": "灭六国后称始皇帝；前246年已即秦王位。",
+  "exam": 3,
+  "cite": [
+   {
+    "w": "shiji",
+    "loc": "卷6 秦始皇本纪"
+   }
+  ],
+  "order": 1
+ },
+ {
+  "id": "qin:02",
+  "regime": "qin",
+  "line": "qin",
+  "person": "qin.ershi",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": -210,
+   "precision": "exact"
+  },
+  "end": {
+   "year": -207,
+   "precision": "exact"
+  },
+  "note": "沙丘之谋后即位；被赵高逼杀。",
+  "cite": [
+   {
+    "w": "shiji",
+    "loc": "卷6 秦始皇本纪"
+   }
+  ],
+  "order": 2,
+  "exam": 2
+ },
+ {
+  "id": "qin:03",
+  "regime": "qin",
+  "line": "qin",
+  "person": "qin.ziying",
+  "kind": "accession",
+  "role": "秦王（去帝号）",
+  "start": {
+   "year": -207,
+   "precision": "exact"
+  },
+  "end": {
+   "year": -207,
+   "precision": "exact"
+  },
+  "note": "在位46日，降刘邦；按儒略历已近前206年初。",
+  "cite": [
+   {
+    "w": "shiji",
+    "loc": "卷6 秦始皇本纪"
+   }
+  ],
+  "order": 3,
+  "exam": 1
+ },
+ {
+  "id": "xichu:01",
+  "regime": "xichu",
+  "line": "xichu",
+  "person": "xichu.xiangyu",
+  "kind": "accession",
+  "role": "西楚霸王",
+  "start": {
+   "year": -206,
+   "precision": "exact"
+  },
+  "end": {
+   "year": -202,
+   "precision": "exact"
+  },
+  "note": "分封十八路诸侯；垓下之战败亡。",
+  "cite": [
+   {
+    "w": "shiji",
+    "loc": "卷7 项羽本纪"
+   }
+  ],
+  "order": 1,
+  "exam": 3
+ },
+ {
+  "id": "xihan:01",
+  "regime": "xihan",
+  "line": "xihan",
+  "person": "xihan.gaozu",
+  "kind": "accession",
+  "role": "皇帝（前206年为汉王）",
+  "start": {
+   "year": -202,
+   "precision": "exact",
+   "calendar": "汉五年二月"
+  },
+  "end": {
+   "year": -195,
+   "precision": "exact"
+  },
+  "exam": 3,
+  "cite": [
+   {
+    "w": "hanshu",
+    "loc": "本纪"
+   },
+   {
+    "w": "shiji",
+    "loc": "卷9 吕太后本纪"
+   }
+  ],
+  "order": 1
+ },
+ {
+  "id": "xihan:02",
+  "regime": "xihan",
+  "line": "xihan",
+  "person": "xihan.huidi",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": -195,
+   "precision": "exact"
+  },
+  "end": {
+   "year": -188,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "hanshu",
+    "loc": "本纪"
+   },
+   {
+    "w": "shiji",
+    "loc": "卷9 吕太后本纪"
+   }
+  ],
+  "order": 2,
+  "exam": 1
+ },
+ {
+  "id": "xihan:03",
+  "regime": "xihan",
+  "line": "xihan",
+  "person": "xihan.lvhou",
+  "label": "吕后临朝称制",
+  "kind": "regency",
+  "role": "皇太后临朝称制",
+  "start": {
+   "year": -188,
+   "precision": "exact"
+  },
+  "end": {
+   "year": -180,
+   "precision": "exact"
+  },
+  "note": "高后元年为前187年；以高后纪年，不是年号。",
+  "cite": [
+   {
+    "w": "hanshu",
+    "loc": "本纪"
+   },
+   {
+    "w": "shiji",
+    "loc": "卷9 吕太后本纪"
+   }
+  ],
+  "order": 3,
+  "exam": 2
+ },
+ {
+  "id": "xihan:04",
+  "regime": "xihan",
+  "line": "xihan",
+  "person": "xihan.qianshaodi",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": -188,
+   "precision": "exact"
+  },
+  "end": {
+   "year": -184,
+   "precision": "exact"
+  },
+  "note": "吕后所立，后被废杀。",
+  "cite": [
+   {
+    "w": "hanshu",
+    "loc": "本纪"
+   },
+   {
+    "w": "shiji",
+    "loc": "卷9 吕太后本纪"
+   }
+  ],
+  "order": 4,
+  "exam": 1
+ },
+ {
+  "id": "xihan:05",
+  "regime": "xihan",
+  "line": "xihan",
+  "person": "xihan.houshaodi",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": -184,
+   "precision": "exact"
+  },
+  "end": {
+   "year": -180,
+   "precision": "exact"
+  },
+  "note": "吕氏败后被废杀。",
+  "cite": [
+   {
+    "w": "hanshu",
+    "loc": "本纪"
+   },
+   {
+    "w": "shiji",
+    "loc": "卷9 吕太后本纪"
+   }
+  ],
+  "order": 5,
+  "exam": 1
+ },
+ {
+  "id": "xihan:06",
+  "regime": "xihan",
+  "line": "xihan",
+  "person": "xihan.wendi",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": -180,
+   "precision": "exact",
+   "calendar": "高后八年闰九月"
+  },
+  "end": {
+   "year": -157,
+   "precision": "exact"
+  },
+  "exam": 3,
+  "cite": [
+   {
+    "w": "hanshu",
+    "loc": "本纪"
+   },
+   {
+    "w": "shiji",
+    "loc": "卷9 吕太后本纪"
+   }
+  ],
+  "order": 6
+ },
+ {
+  "id": "xihan:07",
+  "regime": "xihan",
+  "line": "xihan",
+  "person": "xihan.jingdi",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": -157,
+   "precision": "exact"
+  },
+  "end": {
+   "year": -141,
+   "precision": "exact"
+  },
+  "exam": 3,
+  "cite": [
+   {
+    "w": "hanshu",
+    "loc": "本纪"
+   },
+   {
+    "w": "shiji",
+    "loc": "卷9 吕太后本纪"
+   }
+  ],
+  "order": 7
+ },
+ {
+  "id": "xihan:08",
+  "regime": "xihan",
+  "line": "xihan",
+  "person": "xihan.wudi",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": -141,
+   "precision": "exact"
+  },
+  "end": {
+   "year": -87,
+   "precision": "exact"
+  },
+  "exam": 3,
+  "cite": [
+   {
+    "w": "hanshu",
+    "loc": "本纪"
+   },
+   {
+    "w": "shiji",
+    "loc": "卷9 吕太后本纪"
+   }
+  ],
+  "order": 8
+ },
+ {
+  "id": "xihan:09",
+  "regime": "xihan",
+  "line": "xihan",
+  "person": "xihan.zhaodi",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": -87,
+   "precision": "exact"
+  },
+  "end": {
+   "year": -74,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "hanshu",
+    "loc": "本纪"
+   },
+   {
+    "w": "shiji",
+    "loc": "卷9 吕太后本纪"
+   }
+  ],
+  "order": 9,
+  "exam": 1
+ },
+ {
+  "id": "xihan:10",
+  "regime": "xihan",
+  "line": "xihan",
+  "person": "xihan.liuhe",
+  "kind": "accession",
+  "role": "皇帝（在位27日被废）",
+  "start": {
+   "year": -74,
+   "precision": "exact",
+   "calendar": "元平元年六月"
+  },
+  "end": {
+   "year": -74,
+   "precision": "exact"
+  },
+  "note": "霍光以“行淫乱”奏废，后封海昏侯。",
+  "cite": [
+   {
+    "w": "hanshu",
+    "loc": "本纪"
+   },
+   {
+    "w": "shiji",
+    "loc": "卷9 吕太后本纪"
+   }
+  ],
+  "order": 10,
+  "exam": 1
+ },
+ {
+  "id": "xihan:11",
+  "regime": "xihan",
+  "line": "xihan",
+  "person": "xihan.xuandi",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": -74,
+   "precision": "exact",
+   "calendar": "元平元年七月"
+  },
+  "end": {
+   "year": -48,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "hanshu",
+    "loc": "本纪"
+   },
+   {
+    "w": "shiji",
+    "loc": "卷9 吕太后本纪"
+   }
+  ],
+  "order": 11,
+  "exam": 2
+ },
+ {
+  "id": "xihan:12",
+  "regime": "xihan",
+  "line": "xihan",
+  "person": "xihan.yuandi",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": -48,
+   "precision": "exact",
+   "calendar": "黄龙元年十二月",
+   "shifted": true
+  },
+  "end": {
+   "year": -33,
+   "precision": "exact"
+  },
+  "verify": "宣帝卒于黄龙元年十二月，按儒略历为前48年1月；通行年表多作前49年。",
+  "cite": [
+   {
+    "w": "hanshu",
+    "loc": "本纪"
+   },
+   {
+    "w": "shiji",
+    "loc": "卷9 吕太后本纪"
+   }
+  ],
+  "order": 12,
+  "exam": 1
+ },
+ {
+  "id": "xihan:13",
+  "regime": "xihan",
+  "line": "xihan",
+  "person": "xihan.chengdi",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": -33,
+   "precision": "exact"
+  },
+  "end": {
+   "year": -7,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "hanshu",
+    "loc": "本纪"
+   },
+   {
+    "w": "shiji",
+    "loc": "卷9 吕太后本纪"
+   }
+  ],
+  "order": 13,
+  "exam": 1
+ },
+ {
+  "id": "xihan:14",
+  "regime": "xihan",
+  "line": "xihan",
+  "person": "xihan.aidi",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": -7,
+   "precision": "exact"
+  },
+  "end": {
+   "year": -1,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "hanshu",
+    "loc": "本纪"
+   },
+   {
+    "w": "shiji",
+    "loc": "卷9 吕太后本纪"
+   }
+  ],
+  "order": 14,
+  "exam": 1
+ },
+ {
+  "id": "xihan:15",
+  "regime": "xihan",
+  "line": "xihan",
+  "person": "xihan.pingdi",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": -1,
+   "precision": "exact",
+   "calendar": "元寿二年九月"
+  },
+  "end": {
+   "year": 6,
+   "precision": "exact"
+  },
+  "note": "卒于元始五年十二月，按儒略历为公元6年初。",
+  "cite": [
+   {
+    "w": "hanshu",
+    "loc": "本纪"
+   },
+   {
+    "w": "shiji",
+    "loc": "卷9 吕太后本纪"
+   }
+  ],
+  "order": 15,
+  "exam": 1
+ },
+ {
+  "id": "xihan:16",
+  "regime": "xihan",
+  "line": "xihan",
+  "person": "xin.wangmang",
+  "label": "王莽居摄",
+  "kind": "regency",
+  "role": "居摄（假皇帝）",
+  "start": {
+   "year": 6,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 8,
+   "precision": "exact"
+  },
+  "note": "居摄、初始是王莽摄政的纪年。",
+  "cite": [
+   {
+    "w": "hanshu",
+    "loc": "本纪"
+   },
+   {
+    "w": "shiji",
+    "loc": "卷9 吕太后本纪"
+   }
+  ],
+  "order": 16,
+  "exam": 2,
+  "eras": [
+   "居摄",
+   "初始"
+  ]
+ },
+ {
+  "id": "xihan:17",
+  "regime": "xihan",
+  "line": "xihan",
+  "person": "xihan.ruziying",
+  "kind": "irregular",
+  "role": "皇太子（未即帝位）",
+  "start": {
+   "year": 6,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 9,
+   "precision": "exact"
+  },
+  "note": "王莽居摄时立为皇太子，始终未即位；新朝建立后废为定安公。",
+  "cite": [
+   {
+    "w": "hanshu",
+    "loc": "本纪"
+   },
+   {
+    "w": "shiji",
+    "loc": "卷9 吕太后本纪"
+   }
+  ],
+  "order": 17,
+  "exam": 1
+ },
+ {
+  "id": "xin:01",
+  "regime": "xin",
+  "line": "xin",
+  "person": "xin.wangmang",
+  "label": "新帝王莽",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 9,
+   "precision": "exact",
+   "calendar": "初始元年十二月",
+   "shifted": true
+  },
+  "end": {
+   "year": 23,
+   "precision": "exact"
+  },
+  "note": "受禅改国号新；23年长安城破被杀。",
+  "exam": 2,
+  "cite": [
+   {
+    "w": "hanshu",
+    "loc": "卷99 王莽传"
+   }
+  ],
+  "order": 1,
+  "eras": [
+   "始建国",
+   "天凤",
+   "地皇"
+  ]
+ },
+ {
+  "id": "gengshi:01",
+  "regime": "gengshi",
+  "line": "gengshi",
+  "person": "gengshi.liuxuan",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 23,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 25,
+   "precision": "exact"
+  },
+  "note": "绿林军所立；25年降赤眉，旋被杀。",
+  "cite": [
+   {
+    "w": "houhanshu",
+    "loc": "卷11 刘玄传"
+   }
+  ],
+  "order": 1,
+  "exam": 1
+ },
+ {
+  "id": "donghan:01",
+  "regime": "donghan",
+  "line": "donghan",
+  "person": "donghan.guangwu",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 25,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 57,
+   "precision": "exact"
+  },
+  "exam": 3,
+  "cite": [
+   {
+    "w": "houhanshu",
+    "loc": "本纪"
+   }
+  ],
+  "order": 1
+ },
+ {
+  "id": "donghan:02",
+  "regime": "donghan",
+  "line": "donghan",
+  "person": "donghan.mingdi",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 57,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 75,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "houhanshu",
+    "loc": "本纪"
+   }
+  ],
+  "order": 2,
+  "exam": 2
+ },
+ {
+  "id": "donghan:03",
+  "regime": "donghan",
+  "line": "donghan",
+  "person": "donghan.zhangdi",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 75,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 88,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "houhanshu",
+    "loc": "本纪"
+   }
+  ],
+  "order": 3,
+  "exam": 1
+ },
+ {
+  "id": "donghan:04",
+  "regime": "donghan",
+  "line": "donghan",
+  "person": "donghan.hedi",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 88,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 106,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "houhanshu",
+    "loc": "本纪"
+   }
+  ],
+  "order": 4,
+  "exam": 1
+ },
+ {
+  "id": "donghan:05",
+  "regime": "donghan",
+  "line": "donghan",
+  "person": "donghan.shangdi",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 106,
+   "precision": "exact",
+   "calendar": "元兴元年十二月",
+   "shifted": true
+  },
+  "end": {
+   "year": 106,
+   "precision": "exact"
+  },
+  "note": "出生百余日即位，邓太后临朝；在位八个月。",
+  "verify": "元兴元年十二月按儒略历为106年2月；不少年表作105年。",
+  "cite": [
+   {
+    "w": "houhanshu",
+    "loc": "本纪"
+   }
+  ],
+  "order": 5,
+  "exam": 1
+ },
+ {
+  "id": "donghan:06",
+  "regime": "donghan",
+  "line": "donghan",
+  "person": "donghan.andi",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 106,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 125,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "houhanshu",
+    "loc": "本纪"
+   }
+  ],
+  "order": 6,
+  "exam": 1
+ },
+ {
+  "id": "donghan:07",
+  "regime": "donghan",
+  "line": "donghan",
+  "person": "donghan.liuyi",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 125,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 125,
+   "precision": "exact"
+  },
+  "note": "阎太后所立，在位约七个月病卒。",
+  "cite": [
+   {
+    "w": "houhanshu",
+    "loc": "本纪"
+   }
+  ],
+  "order": 7,
+  "exam": 1
+ },
+ {
+  "id": "donghan:08",
+  "regime": "donghan",
+  "line": "donghan",
+  "person": "donghan.shundi",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 125,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 144,
+   "precision": "exact"
+  },
+  "note": "宦官孙程等十九人拥立。",
+  "cite": [
+   {
+    "w": "houhanshu",
+    "loc": "本纪"
+   }
+  ],
+  "order": 8,
+  "exam": 1
+ },
+ {
+  "id": "donghan:09",
+  "regime": "donghan",
+  "line": "donghan",
+  "person": "donghan.chongdi",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 144,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 145,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "houhanshu",
+    "loc": "本纪"
+   }
+  ],
+  "order": 9,
+  "exam": 1
+ },
+ {
+  "id": "donghan:10",
+  "regime": "donghan",
+  "line": "donghan",
+  "person": "donghan.zhidi",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 145,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 146,
+   "precision": "exact"
+  },
+  "note": "称梁冀为“跋扈将军”，被毒杀。",
+  "cite": [
+   {
+    "w": "houhanshu",
+    "loc": "本纪"
+   }
+  ],
+  "order": 10,
+  "exam": 1
+ },
+ {
+  "id": "donghan:11",
+  "regime": "donghan",
+  "line": "donghan",
+  "person": "donghan.huandi",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 146,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 168,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "houhanshu",
+    "loc": "本纪"
+   }
+  ],
+  "order": 11,
+  "exam": 1
+ },
+ {
+  "id": "donghan:12",
+  "regime": "donghan",
+  "line": "donghan",
+  "person": "donghan.lingdi",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 168,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 189,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "houhanshu",
+    "loc": "本纪"
+   }
+  ],
+  "order": 12,
+  "exam": 1
+ },
+ {
+  "id": "donghan:13",
+  "regime": "donghan",
+  "line": "donghan",
+  "person": "donghan.liubian",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 189,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 189,
+   "precision": "exact"
+  },
+  "note": "即位五月被董卓废为弘农王。",
+  "cite": [
+   {
+    "w": "houhanshu",
+    "loc": "本纪"
+   }
+  ],
+  "order": 13,
+  "exam": 1
+ },
+ {
+  "id": "donghan:14",
+  "regime": "donghan",
+  "line": "donghan",
+  "person": "donghan.xiandi",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 189,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 220,
+   "precision": "exact"
+  },
+  "exam": 2,
+  "cite": [
+   {
+    "w": "houhanshu",
+    "loc": "本纪"
+   }
+  ],
+  "order": 14
+ },
+ {
+  "id": "caowei:01",
+  "regime": "caowei",
+  "line": "caowei",
+  "person": "wei.caopi",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 220,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 226,
+   "precision": "exact"
+  },
+  "exam": 3,
+  "cite": [
+   {
+    "w": "sgz",
+    "loc": "魏书 卷2—4"
+   }
+  ],
+  "order": 1
+ },
+ {
+  "id": "caowei:02",
+  "regime": "caowei",
+  "line": "caowei",
+  "person": "wei.caorui",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 226,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 239,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "sgz",
+    "loc": "魏书 卷2—4"
+   }
+  ],
+  "order": 2,
+  "exam": 1
+ },
+ {
+  "id": "caowei:03",
+  "regime": "caowei",
+  "line": "caowei",
+  "person": "wei.caofang",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 239,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 254,
+   "precision": "exact"
+  },
+  "note": "249年高平陵之变后司马氏专政；254年被司马师所废。",
+  "cite": [
+   {
+    "w": "sgz",
+    "loc": "魏书 卷2—4"
+   }
+  ],
+  "order": 3,
+  "exam": 1
+ },
+ {
+  "id": "caowei:04",
+  "regime": "caowei",
+  "line": "caowei",
+  "person": "wei.caomao",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 254,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 260,
+   "precision": "exact"
+  },
+  "note": "“司马昭之心，路人皆知”；讨司马昭被杀。",
+  "cite": [
+   {
+    "w": "sgz",
+    "loc": "魏书 卷2—4"
+   }
+  ],
+  "order": 4,
+  "exam": 1
+ },
+ {
+  "id": "caowei:05",
+  "regime": "caowei",
+  "line": "caowei",
+  "person": "wei.caohuan",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 260,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 266,
+   "precision": "exact",
+   "calendar": "咸熙二年十二月",
+   "shifted": true
+  },
+  "cite": [
+   {
+    "w": "sgz",
+    "loc": "魏书 卷2—4"
+   }
+  ],
+  "order": 5,
+  "exam": 1
+ },
+ {
+  "id": "shuhan:01",
+  "regime": "shuhan",
+  "line": "shuhan",
+  "person": "shu.liubei",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 221,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 223,
+   "precision": "exact"
+  },
+  "exam": 3,
+  "cite": [
+   {
+    "w": "sgz",
+    "loc": "蜀书 卷32—33"
+   }
+  ],
+  "order": 1
+ },
+ {
+  "id": "shuhan:02",
+  "regime": "shuhan",
+  "line": "shuhan",
+  "person": "shu.liushan",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 223,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 263,
+   "precision": "exact"
+  },
+  "exam": 2,
+  "cite": [
+   {
+    "w": "sgz",
+    "loc": "蜀书 卷32—33"
+   }
+  ],
+  "order": 2
+ },
+ {
+  "id": "sunwu:01",
+  "regime": "sunwu",
+  "line": "sunwu",
+  "person": "wu.sunquan",
+  "kind": "accession",
+  "role": "吴王（229称帝）",
+  "start": {
+   "year": 222,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 252,
+   "precision": "exact"
+  },
+  "note": "222年称吴王、改元黄武；229年称帝。",
+  "exam": 3,
+  "cite": [
+   {
+    "w": "sgz",
+    "loc": "吴书 卷47—48"
+   }
+  ],
+  "order": 1
+ },
+ {
+  "id": "sunwu:02",
+  "regime": "sunwu",
+  "line": "sunwu",
+  "person": "wu.sunliang",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 252,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 258,
+   "precision": "exact"
+  },
+  "note": "被孙綝所废。",
+  "cite": [
+   {
+    "w": "sgz",
+    "loc": "吴书 卷47—48"
+   }
+  ],
+  "order": 2,
+  "exam": 1
+ },
+ {
+  "id": "sunwu:03",
+  "regime": "sunwu",
+  "line": "sunwu",
+  "person": "wu.sunxiu",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 258,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 264,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "sgz",
+    "loc": "吴书 卷47—48"
+   }
+  ],
+  "order": 3,
+  "exam": 1
+ },
+ {
+  "id": "sunwu:04",
+  "regime": "sunwu",
+  "line": "sunwu",
+  "person": "wu.sunhao",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 264,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 280,
+   "precision": "exact"
+  },
+  "note": "280年降晋。",
+  "cite": [
+   {
+    "w": "sgz",
+    "loc": "吴书 卷47—48"
+   }
+  ],
+  "order": 4,
+  "exam": 1
+ },
+ {
+  "id": "xijin:01",
+  "regime": "xijin",
+  "line": "xijin",
+  "person": "xijin.wudi",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 266,
+   "precision": "exact",
+   "calendar": "泰始元年十二月",
+   "shifted": true
+  },
+  "end": {
+   "year": 290,
+   "precision": "exact"
+  },
+  "verify": "受禅在泰始元年十二月，按儒略历为266年2月；通行年表多作265年。",
+  "exam": 3,
+  "cite": [
+   {
+    "w": "jinshu",
+    "loc": "卷3—5 帝纪"
+   }
+  ],
+  "order": 1
+ },
+ {
+  "id": "xijin:02",
+  "regime": "xijin",
+  "line": "xijin",
+  "person": "xijin.huidi",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 290,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 301,
+   "precision": "exact"
+  },
+  "exam": 2,
+  "cite": [
+   {
+    "w": "jinshu",
+    "loc": "卷3—5 帝纪"
+   }
+  ],
+  "order": 2,
+  "eras": [
+   "永熙",
+   "永平",
+   "元康",
+   "永康"
+  ]
+ },
+ {
+  "id": "xijin:03",
+  "regime": "xijin",
+  "line": "xijin",
+  "person": "xijin.simalun",
+  "kind": "irregular",
+  "role": "篡位称帝",
+  "start": {
+   "year": 301,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 301,
+   "precision": "exact"
+  },
+  "note": "永宁元年正月废惠帝自立，四月兵败被杀。",
+  "cite": [
+   {
+    "w": "jinshu",
+    "loc": "卷3—5 帝纪"
+   }
+  ],
+  "order": 3,
+  "exam": 1
+ },
+ {
+  "id": "xijin:04",
+  "regime": "xijin",
+  "line": "xijin",
+  "person": "xijin.huidi",
+  "kind": "restoration",
+  "role": "皇帝（复位）",
+  "start": {
+   "year": 301,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 307,
+   "precision": "exact",
+   "calendar": "光熙元年十一月",
+   "shifted": true
+  },
+  "cite": [
+   {
+    "w": "jinshu",
+    "loc": "卷3—5 帝纪"
+   }
+  ],
+  "order": 4,
+  "exam": 2,
+  "eras": [
+   "永宁",
+   "太安",
+   "永安",
+   "建武",
+   "永兴",
+   "光熙"
+  ]
+ },
+ {
+  "id": "xijin:05",
+  "regime": "xijin",
+  "line": "xijin",
+  "person": "xijin.huaidi",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 307,
+   "precision": "exact",
+   "calendar": "光熙元年十一月",
+   "shifted": true
+  },
+  "end": {
+   "year": 313,
+   "precision": "exact"
+  },
+  "note": "311年永嘉之乱被俘，313年遇害。",
+  "cite": [
+   {
+    "w": "jinshu",
+    "loc": "卷3—5 帝纪"
+   }
+  ],
+  "order": 5,
+  "exam": 1
+ },
+ {
+  "id": "xijin:06",
+  "regime": "xijin",
+  "line": "xijin",
+  "person": "xijin.mindi",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 313,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 316,
+   "precision": "exact"
+  },
+  "note": "316年出降，西晋亡。",
+  "cite": [
+   {
+    "w": "jinshu",
+    "loc": "卷3—5 帝纪"
+   }
+  ],
+  "order": 6,
+  "exam": 1
+ },
+ {
+  "id": "dongjin:01",
+  "regime": "dongjin",
+  "line": "dongjin",
+  "person": "dongjin.yuandi",
+  "kind": "accession",
+  "role": "晋王（318称帝）",
+  "start": {
+   "year": 317,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 323,
+   "precision": "exact",
+   "calendar": "永昌元年闰十一月",
+   "shifted": true
+  },
+  "exam": 2,
+  "cite": [
+   {
+    "w": "jinshu",
+    "loc": "卷6—10 帝纪"
+   }
+  ],
+  "order": 1
+ },
+ {
+  "id": "dongjin:02",
+  "regime": "dongjin",
+  "line": "dongjin",
+  "person": "dongjin.mingdi",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 323,
+   "precision": "exact",
+   "calendar": "永昌元年闰十一月",
+   "shifted": true
+  },
+  "end": {
+   "year": 325,
+   "precision": "exact"
+  },
+  "verify": "元帝卒于永昌元年闰十一月，按儒略历为323年1月；通行年表多作322年。",
+  "cite": [
+   {
+    "w": "jinshu",
+    "loc": "卷6—10 帝纪"
+   }
+  ],
+  "order": 2,
+  "exam": 1
+ },
+ {
+  "id": "dongjin:03",
+  "regime": "dongjin",
+  "line": "dongjin",
+  "person": "dongjin.chengdi",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 325,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 342,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "jinshu",
+    "loc": "卷6—10 帝纪"
+   }
+  ],
+  "order": 3,
+  "exam": 1
+ },
+ {
+  "id": "dongjin:04",
+  "regime": "dongjin",
+  "line": "dongjin",
+  "person": "dongjin.kangdi",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 342,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 344,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "jinshu",
+    "loc": "卷6—10 帝纪"
+   }
+  ],
+  "order": 4,
+  "exam": 1
+ },
+ {
+  "id": "dongjin:05",
+  "regime": "dongjin",
+  "line": "dongjin",
+  "person": "dongjin.mudi",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 344,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 361,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "jinshu",
+    "loc": "卷6—10 帝纪"
+   }
+  ],
+  "order": 5,
+  "exam": 1
+ },
+ {
+  "id": "dongjin:06",
+  "regime": "dongjin",
+  "line": "dongjin",
+  "person": "dongjin.aidi",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 361,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 365,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "jinshu",
+    "loc": "卷6—10 帝纪"
+   }
+  ],
+  "order": 6,
+  "exam": 1
+ },
+ {
+  "id": "dongjin:07",
+  "regime": "dongjin",
+  "line": "dongjin",
+  "person": "dongjin.feidi",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 365,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 371,
+   "precision": "exact",
+   "calendar": "太和六年十一月"
+  },
+  "note": "被桓温所废。",
+  "cite": [
+   {
+    "w": "jinshu",
+    "loc": "卷6—10 帝纪"
+   }
+  ],
+  "order": 7,
+  "exam": 1
+ },
+ {
+  "id": "dongjin:08",
+  "regime": "dongjin",
+  "line": "dongjin",
+  "person": "dongjin.jianwendi",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 371,
+   "precision": "exact",
+   "calendar": "太和六年十一月"
+  },
+  "end": {
+   "year": 372,
+   "precision": "exact"
+  },
+  "verify": "太和六年十一月折算年份或已入372年（儒略历年初）。",
+  "cite": [
+   {
+    "w": "jinshu",
+    "loc": "卷6—10 帝纪"
+   }
+  ],
+  "order": 8,
+  "exam": 1
+ },
+ {
+  "id": "dongjin:09",
+  "regime": "dongjin",
+  "line": "dongjin",
+  "person": "dongjin.xiaowudi",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 372,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 396,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "jinshu",
+    "loc": "卷6—10 帝纪"
+   }
+  ],
+  "order": 9,
+  "exam": 1
+ },
+ {
+  "id": "dongjin:10",
+  "regime": "dongjin",
+  "line": "dongjin",
+  "person": "dongjin.andi",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 396,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 403,
+   "precision": "exact",
+   "calendar": "元兴二年十二月"
+  },
+  "cite": [
+   {
+    "w": "jinshu",
+    "loc": "卷6—10 帝纪"
+   }
+  ],
+  "order": 10,
+  "exam": 1,
+  "eras": [
+   "隆安",
+   "元兴"
+  ]
+ },
+ {
+  "id": "dongjin:11",
+  "regime": "dongjin",
+  "line": "dongjin",
+  "person": "dongjin.huanxuan",
+  "kind": "irregular",
+  "role": "篡位称楚帝",
+  "start": {
+   "year": 403,
+   "precision": "exact",
+   "calendar": "元兴二年十二月"
+  },
+  "end": {
+   "year": 404,
+   "precision": "exact"
+  },
+  "note": "国号楚，404年刘裕起兵后败死。",
+  "verify": "元兴二年十二月折算年份或已入404年（儒略历年初）。",
+  "cite": [
+   {
+    "w": "jinshu",
+    "loc": "卷6—10 帝纪"
+   }
+  ],
+  "order": 11,
+  "exam": 1
+ },
+ {
+  "id": "dongjin:12",
+  "regime": "dongjin",
+  "line": "dongjin",
+  "person": "dongjin.andi",
+  "kind": "restoration",
+  "role": "皇帝（复位）",
+  "start": {
+   "year": 404,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 419,
+   "precision": "exact",
+   "calendar": "义熙十四年十二月",
+   "shifted": true
+  },
+  "note": "桓玄败后复位，义熙元年（405）还建康。",
+  "verify": "安帝在江陵一度再被桓振挟持，复位时间有404、405年两种写法。",
+  "cite": [
+   {
+    "w": "jinshu",
+    "loc": "卷6—10 帝纪"
+   }
+  ],
+  "order": 12,
+  "exam": 1,
+  "eras": [
+   "元兴",
+   "义熙"
+  ]
+ },
+ {
+  "id": "dongjin:13",
+  "regime": "dongjin",
+  "line": "dongjin",
+  "person": "dongjin.gongdi",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 419,
+   "precision": "exact",
+   "calendar": "义熙十四年十二月",
+   "shifted": true
+  },
+  "end": {
+   "year": 420,
+   "precision": "exact"
+  },
+  "verify": "安帝卒于义熙十四年十二月，按儒略历为419年1月；通行年表多作418年。",
+  "cite": [
+   {
+    "w": "jinshu",
+    "loc": "卷6—10 帝纪"
+   }
+  ],
+  "order": 13,
+  "exam": 1
+ },
+ {
+  "id": "liusong:01",
+  "regime": "liusong",
+  "line": "liusong",
+  "person": "song5.wudi",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 420,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 422,
+   "precision": "exact"
+  },
+  "exam": 2,
+  "cite": [
+   {
+    "w": "songshu",
+    "loc": "本纪"
+   }
+  ],
+  "order": 1
+ },
+ {
+  "id": "liusong:02",
+  "regime": "liusong",
+  "line": "liusong",
+  "person": "song5.shaodi",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 422,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 424,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "songshu",
+    "loc": "本纪"
+   }
+  ],
+  "order": 2,
+  "exam": 1
+ },
+ {
+  "id": "liusong:03",
+  "regime": "liusong",
+  "line": "liusong",
+  "person": "song5.wendi",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 424,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 453,
+   "precision": "exact"
+  },
+  "note": "元嘉之治。",
+  "cite": [
+   {
+    "w": "songshu",
+    "loc": "本纪"
+   }
+  ],
+  "order": 3,
+  "exam": 1
+ },
+ {
+  "id": "liusong:04",
+  "regime": "liusong",
+  "line": "liusong",
+  "person": "song5.liushao",
+  "kind": "irregular",
+  "role": "弑父自立",
+  "start": {
+   "year": 453,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 453,
+   "precision": "exact"
+  },
+  "note": "453年二月弑文帝自立，五月兵败被杀。",
+  "cite": [
+   {
+    "w": "songshu",
+    "loc": "本纪"
+   }
+  ],
+  "order": 4,
+  "exam": 1
+ },
+ {
+  "id": "liusong:05",
+  "regime": "liusong",
+  "line": "liusong",
+  "person": "song5.xiaowudi",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 453,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 464,
+   "precision": "exact"
+  },
+  "note": "四月在新亭即位，与刘劭并立一月余。",
+  "cite": [
+   {
+    "w": "songshu",
+    "loc": "本纪"
+   }
+  ],
+  "order": 5,
+  "exam": 1
+ },
+ {
+  "id": "liusong:06",
+  "regime": "liusong",
+  "line": "liusong",
+  "person": "song5.qianfeidi",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 464,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 465,
+   "precision": "exact",
+   "calendar": "景和元年十一月"
+  },
+  "cite": [
+   {
+    "w": "songshu",
+    "loc": "本纪"
+   }
+  ],
+  "order": 6,
+  "exam": 1
+ },
+ {
+  "id": "liusong:07",
+  "regime": "liusong",
+  "line": "liusong",
+  "person": "song5.mingdi",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 465,
+   "precision": "exact",
+   "calendar": "景和元年十二月"
+  },
+  "end": {
+   "year": 472,
+   "precision": "exact"
+  },
+  "verify": "景和元年十一、十二月按儒略历已入466年初。",
+  "cite": [
+   {
+    "w": "songshu",
+    "loc": "本纪"
+   }
+  ],
+  "order": 7,
+  "exam": 1
+ },
+ {
+  "id": "liusong:08",
+  "regime": "liusong",
+  "line": "liusong",
+  "person": "song5.houfeidi",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 472,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 477,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "songshu",
+    "loc": "本纪"
+   }
+  ],
+  "order": 8,
+  "exam": 1
+ },
+ {
+  "id": "liusong:09",
+  "regime": "liusong",
+  "line": "liusong",
+  "person": "song5.shundi",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 477,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 479,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "songshu",
+    "loc": "本纪"
+   }
+  ],
+  "order": 9,
+  "exam": 1
+ },
+ {
+  "id": "nanqi:01",
+  "regime": "nanqi",
+  "line": "nanqi",
+  "person": "qi5.gaodi",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 479,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 482,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "nanqishu",
+    "loc": "本纪"
+   }
+  ],
+  "order": 1,
+  "exam": 1
+ },
+ {
+  "id": "nanqi:02",
+  "regime": "nanqi",
+  "line": "nanqi",
+  "person": "qi5.wudi",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 482,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 493,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "nanqishu",
+    "loc": "本纪"
+   }
+  ],
+  "order": 2,
+  "exam": 1
+ },
+ {
+  "id": "nanqi:03",
+  "regime": "nanqi",
+  "line": "nanqi",
+  "person": "qi5.yulinwang",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 493,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 494,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "nanqishu",
+    "loc": "本纪"
+   }
+  ],
+  "order": 3,
+  "exam": 1
+ },
+ {
+  "id": "nanqi:04",
+  "regime": "nanqi",
+  "line": "nanqi",
+  "person": "qi5.hailingwang",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 494,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 494,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "nanqishu",
+    "loc": "本纪"
+   }
+  ],
+  "order": 4,
+  "exam": 1
+ },
+ {
+  "id": "nanqi:05",
+  "regime": "nanqi",
+  "line": "nanqi",
+  "person": "qi5.mingdi",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 494,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 498,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "nanqishu",
+    "loc": "本纪"
+   }
+  ],
+  "order": 5,
+  "exam": 1
+ },
+ {
+  "id": "nanqi:06",
+  "regime": "nanqi",
+  "line": "nanqi",
+  "person": "qi5.donghunhou",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 498,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 501,
+   "precision": "exact",
+   "calendar": "永元三年十二月"
+  },
+  "cite": [
+   {
+    "w": "nanqishu",
+    "loc": "本纪"
+   }
+  ],
+  "order": 6,
+  "exam": 1
+ },
+ {
+  "id": "nanqi:07",
+  "regime": "nanqi",
+  "line": "nanqi",
+  "person": "qi5.hedi",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 501,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 502,
+   "precision": "exact"
+  },
+  "note": "501年三月萧衍等在江陵拥立，与东昏侯并立至年末。",
+  "cite": [
+   {
+    "w": "nanqishu",
+    "loc": "本纪"
+   }
+  ],
+  "order": 7,
+  "exam": 1
+ },
+ {
+  "id": "liang:01",
+  "regime": "liang",
+  "line": "liang",
+  "person": "liang.wudi",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 502,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 549,
+   "precision": "exact"
+  },
+  "exam": 2,
+  "cite": [
+   {
+    "w": "liangshu",
+    "loc": "本纪"
+   },
+   {
+    "w": "nanshi",
+    "loc": "梁本纪"
+   }
+  ],
+  "order": 1
+ },
+ {
+  "id": "liang:02",
+  "regime": "liang",
+  "line": "liang",
+  "person": "liang.xiaozhengde",
+  "kind": "irregular",
+  "role": "侯景所立（与梁武帝并立）",
+  "start": {
+   "year": 548,
+   "precision": "exact",
+   "calendar": "太清二年十一月"
+  },
+  "end": {
+   "year": 549,
+   "precision": "exact"
+  },
+  "note": "与梁武帝并立，不是梁武帝之后的常规继位。",
+  "exam": 1,
+  "cite": [
+   {
+    "w": "zztj",
+    "loc": "卷161 梁纪十七 太清二年十一月",
+    "url": "https://zh.wikisource.org/wiki/資治通鑑/卷161"
+   },
+   {
+    "w": "liangshu",
+    "loc": "卷56 侯景传",
+    "url": "https://zh.wikisource.org/wiki/梁書/卷56"
+   }
+  ],
+  "order": 2
+ },
+ {
+  "id": "liang:03",
+  "regime": "liang",
+  "line": "liang",
+  "person": "liang.jianwendi",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 549,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 551,
+   "precision": "exact"
+  },
+  "note": "在侯景控制下即位，551年被废杀。",
+  "cite": [
+   {
+    "w": "liangshu",
+    "loc": "本纪"
+   },
+   {
+    "w": "nanshi",
+    "loc": "梁本纪"
+   }
+  ],
+  "order": 3,
+  "exam": 1
+ },
+ {
+  "id": "liang:04",
+  "regime": "liang",
+  "line": "liang",
+  "person": "liang.xiaodong",
+  "kind": "irregular",
+  "role": "侯景所立",
+  "start": {
+   "year": 551,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 551,
+   "precision": "exact"
+  },
+  "note": "在位三月余，禅位侯景。",
+  "cite": [
+   {
+    "w": "liangshu",
+    "loc": "本纪"
+   },
+   {
+    "w": "nanshi",
+    "loc": "梁本纪"
+   }
+  ],
+  "order": 4,
+  "exam": 1
+ },
+ {
+  "id": "liang:05",
+  "regime": "liang",
+  "line": "liang",
+  "person": "liang.xiaoji",
+  "kind": "irregular",
+  "role": "益州称帝",
+  "start": {
+   "year": 552,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 553,
+   "precision": "exact"
+  },
+  "note": "552年在成都称帝，与元帝相争，553年兵败被杀。",
+  "cite": [
+   {
+    "w": "liangshu",
+    "loc": "本纪"
+   },
+   {
+    "w": "nanshi",
+    "loc": "梁本纪"
+   }
+  ],
+  "order": 5,
+  "exam": 1
+ },
+ {
+  "id": "liang:06",
+  "regime": "liang",
+  "line": "liang",
+  "person": "liang.yuandi",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 552,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 554,
+   "precision": "exact"
+  },
+  "note": "在江陵即位；554年西魏破江陵被杀。",
+  "cite": [
+   {
+    "w": "liangshu",
+    "loc": "本纪"
+   },
+   {
+    "w": "nanshi",
+    "loc": "梁本纪"
+   }
+  ],
+  "order": 6,
+  "exam": 1
+ },
+ {
+  "id": "liang:07",
+  "regime": "liang",
+  "line": "liang",
+  "person": "liang.xiaoyuanming",
+  "kind": "irregular",
+  "role": "北齐所立",
+  "start": {
+   "year": 555,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 555,
+   "precision": "exact"
+  },
+  "note": "555年五月入建康即位，九月被陈霸先所废。",
+  "cite": [
+   {
+    "w": "liangshu",
+    "loc": "本纪"
+   },
+   {
+    "w": "nanshi",
+    "loc": "梁本纪"
+   }
+  ],
+  "order": 7,
+  "exam": 1
+ },
+ {
+  "id": "liang:08",
+  "regime": "liang",
+  "line": "liang",
+  "person": "liang.jingdi",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 555,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 557,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "liangshu",
+    "loc": "本纪"
+   },
+   {
+    "w": "nanshi",
+    "loc": "梁本纪"
+   }
+  ],
+  "order": 8,
+  "exam": 1
+ },
+ {
+  "id": "houjing-han:01",
+  "regime": "houjing-han",
+  "line": "houjing-han",
+  "person": "liang.houjing",
+  "kind": "irregular",
+  "role": "篡梁自立，国号汉",
+  "start": {
+   "year": 551,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 552,
+   "precision": "exact"
+  },
+  "note": "大宝二年十一月废萧栋自立，国号汉，改元太始；次年兵败被杀。",
+  "cite": [
+   {
+    "w": "zztj",
+    "loc": "卷164 梁纪二十 大宝二年十一月",
+    "url": "https://zh.wikisource.org/wiki/資治通鑑/卷164"
+   },
+   {
+    "w": "liangshu",
+    "loc": "卷56 侯景传",
+    "url": "https://zh.wikisource.org/wiki/梁書/卷56"
+   }
+  ],
+  "order": 1,
+  "exam": 2
+ },
+ {
+  "id": "chen:01",
+  "regime": "chen",
+  "line": "chen",
+  "person": "chen.wudi",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 557,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 559,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "chenshu",
+    "loc": "本纪"
+   }
+  ],
+  "order": 1,
+  "exam": 1
+ },
+ {
+  "id": "chen:02",
+  "regime": "chen",
+  "line": "chen",
+  "person": "chen.wendi",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 559,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 566,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "chenshu",
+    "loc": "本纪"
+   }
+  ],
+  "order": 2,
+  "exam": 1
+ },
+ {
+  "id": "chen:03",
+  "regime": "chen",
+  "line": "chen",
+  "person": "chen.feidi",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 566,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 568,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "chenshu",
+    "loc": "本纪"
+   }
+  ],
+  "order": 3,
+  "exam": 1
+ },
+ {
+  "id": "chen:04",
+  "regime": "chen",
+  "line": "chen",
+  "person": "chen.xuandi",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 569,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 582,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "chenshu",
+    "loc": "本纪"
+   }
+  ],
+  "order": 4,
+  "exam": 1
+ },
+ {
+  "id": "chen:05",
+  "regime": "chen",
+  "line": "chen",
+  "person": "chen.houzhu",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 582,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 589,
+   "precision": "exact"
+  },
+  "exam": 2,
+  "cite": [
+   {
+    "w": "chenshu",
+    "loc": "本纪"
+   }
+  ],
+  "order": 5
+ },
+ {
+  "id": "beiwei:01",
+  "regime": "beiwei",
+  "line": "beiwei",
+  "person": "beiwei.daowu",
+  "kind": "accession",
+  "role": "代王→魏王（398称帝）",
+  "start": {
+   "year": 386,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 409,
+   "precision": "exact"
+  },
+  "exam": 2,
+  "cite": [
+   {
+    "w": "weishu",
+    "loc": "本纪"
+   },
+   {
+    "w": "beishi",
+    "loc": "魏本纪"
+   }
+  ],
+  "order": 1
+ },
+ {
+  "id": "beiwei:02",
+  "regime": "beiwei",
+  "line": "beiwei",
+  "person": "beiwei.mingyuan",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 409,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 423,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "weishu",
+    "loc": "本纪"
+   },
+   {
+    "w": "beishi",
+    "loc": "魏本纪"
+   }
+  ],
+  "order": 2,
+  "exam": 1
+ },
+ {
+  "id": "beiwei:03",
+  "regime": "beiwei",
+  "line": "beiwei",
+  "person": "beiwei.taiwu",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 423,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 452,
+   "precision": "exact"
+  },
+  "note": "439年灭北凉，统一北方。",
+  "cite": [
+   {
+    "w": "weishu",
+    "loc": "本纪"
+   },
+   {
+    "w": "beishi",
+    "loc": "魏本纪"
+   }
+  ],
+  "order": 3,
+  "exam": 1
+ },
+ {
+  "id": "beiwei:04",
+  "regime": "beiwei",
+  "line": "beiwei",
+  "person": "beiwei.tuobayu",
+  "kind": "irregular",
+  "role": "宦官宗爱所立",
+  "start": {
+   "year": 452,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 452,
+   "precision": "exact"
+  },
+  "note": "在位约七个月，被宗爱所杀。",
+  "cite": [
+   {
+    "w": "weishu",
+    "loc": "本纪"
+   },
+   {
+    "w": "beishi",
+    "loc": "魏本纪"
+   }
+  ],
+  "order": 4,
+  "exam": 1
+ },
+ {
+  "id": "beiwei:05",
+  "regime": "beiwei",
+  "line": "beiwei",
+  "person": "beiwei.wencheng",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 452,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 465,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "weishu",
+    "loc": "本纪"
+   },
+   {
+    "w": "beishi",
+    "loc": "魏本纪"
+   }
+  ],
+  "order": 5,
+  "exam": 2
+ },
+ {
+  "id": "beiwei:06",
+  "regime": "beiwei",
+  "line": "beiwei",
+  "person": "beiwei.xianwen",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 465,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 471,
+   "precision": "exact"
+  },
+  "note": "471年禅位孝文帝，为太上皇帝。",
+  "cite": [
+   {
+    "w": "weishu",
+    "loc": "本纪"
+   },
+   {
+    "w": "beishi",
+    "loc": "魏本纪"
+   }
+  ],
+  "order": 6,
+  "exam": 1
+ },
+ {
+  "id": "beiwei:07",
+  "regime": "beiwei",
+  "line": "beiwei",
+  "person": "beiwei.xiaowen",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 471,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 499,
+   "precision": "exact"
+  },
+  "exam": 3,
+  "cite": [
+   {
+    "w": "weishu",
+    "loc": "本纪"
+   },
+   {
+    "w": "beishi",
+    "loc": "魏本纪"
+   }
+  ],
+  "order": 7
+ },
+ {
+  "id": "beiwei:08",
+  "regime": "beiwei",
+  "line": "beiwei",
+  "person": "beiwei.xuanwu",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 499,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 515,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "weishu",
+    "loc": "本纪"
+   },
+   {
+    "w": "beishi",
+    "loc": "魏本纪"
+   }
+  ],
+  "order": 8,
+  "exam": 1
+ },
+ {
+  "id": "beiwei:09",
+  "regime": "beiwei",
+  "line": "beiwei",
+  "person": "beiwei.xiaoming",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 515,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 528,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "weishu",
+    "loc": "本纪"
+   },
+   {
+    "w": "beishi",
+    "loc": "魏本纪"
+   }
+  ],
+  "order": 9,
+  "exam": 1
+ },
+ {
+  "id": "beiwei:10",
+  "regime": "beiwei",
+  "line": "beiwei",
+  "person": "beiwei.yuanguniang",
+  "kind": "irregular",
+  "role": "胡太后所立（女婴，诈称皇子）",
+  "start": {
+   "year": 528,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 528,
+   "precision": "exact"
+  },
+  "note": "孝明帝死后胡太后先立其女，次日改立元钊。",
+  "verify": "仅见《魏书·肃宗纪》等简短记载，是否计为皇帝历来有争议。",
+  "cite": [
+   {
+    "w": "weishu",
+    "loc": "本纪"
+   },
+   {
+    "w": "beishi",
+    "loc": "魏本纪"
+   }
+  ],
+  "order": 10,
+  "exam": 1
+ },
+ {
+  "id": "beiwei:11",
+  "regime": "beiwei",
+  "line": "beiwei",
+  "person": "beiwei.yuanzhao",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 528,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 528,
+   "precision": "exact"
+  },
+  "note": "三岁即位，河阴之变中被尔朱荣沉河。",
+  "cite": [
+   {
+    "w": "weishu",
+    "loc": "本纪"
+   },
+   {
+    "w": "beishi",
+    "loc": "魏本纪"
+   }
+  ],
+  "order": 11,
+  "exam": 1
+ },
+ {
+  "id": "beiwei:12",
+  "regime": "beiwei",
+  "line": "beiwei",
+  "person": "beiwei.xiaozhuang",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 528,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 531,
+   "precision": "exact",
+   "calendar": "永安三年十二月甲子（儒略历531年1月26日）",
+   "shifted": true
+  },
+  "note": "尔朱荣所立；永安三年（530）九月手刃尔朱荣，十月尔朱兆等另立元晔，十二月被俘至晋阳，甲子遇弑（儒略历531年1月26日），所以止年写531。",
+  "cite": [
+   {
+    "w": "weishu",
+    "loc": "本纪"
+   },
+   {
+    "w": "beishi",
+    "loc": "魏本纪"
+   }
+  ],
+  "order": 12,
+  "exam": 1
+ },
+ {
+  "id": "beiwei:13",
+  "regime": "beiwei",
+  "line": "beiwei",
+  "person": "beiwei.yuanhao",
+  "kind": "irregular",
+  "role": "梁军援立，睢阳称帝，后入洛",
+  "start": {
+   "year": 529,
+   "precision": "exact",
+   "calendar": "永安二年四月"
+  },
+  "end": {
+   "year": 529,
+   "precision": "exact",
+   "calendar": "永安二年七月"
+  },
+  "note": "永安二年四月在睢阳即帝位、改元孝基，五月入洛阳、改元建武，与孝庄帝并立约三个月；孝庄帝七月还洛是收复，不另计一次即位。",
+  "exam": 1,
+  "cite": [
+   {
+    "w": "zztj",
+    "loc": "卷153 梁纪九 中大通元年",
+    "url": "https://zh.wikisource.org/wiki/資治通鑑/卷153"
+   }
+  ],
+  "order": 13
+ },
+ {
+  "id": "beiwei:14",
+  "regime": "beiwei",
+  "line": "beiwei",
+  "person": "beiwei.yuanye",
+  "kind": "accession",
+  "role": "皇帝（尔朱兆等所立）",
+  "start": {
+   "year": 530,
+   "precision": "exact",
+   "calendar": "永安三年十月（建明元年）"
+  },
+  "end": {
+   "year": 531,
+   "precision": "exact"
+  },
+  "note": "530年十月在晋阳即位，与孝庄帝并立；531年被废。",
+  "cite": [
+   {
+    "w": "weishu",
+    "loc": "本纪"
+   },
+   {
+    "w": "beishi",
+    "loc": "魏本纪"
+   }
+  ],
+  "order": 14,
+  "exam": 1
+ },
+ {
+  "id": "beiwei:15",
+  "regime": "beiwei",
+  "line": "beiwei",
+  "person": "beiwei.jiemin",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 531,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 532,
+   "precision": "exact"
+  },
+  "note": "尔朱世隆所立，532年被高欢所废。",
+  "cite": [
+   {
+    "w": "weishu",
+    "loc": "本纪"
+   },
+   {
+    "w": "beishi",
+    "loc": "魏本纪"
+   }
+  ],
+  "order": 15,
+  "exam": 1
+ },
+ {
+  "id": "beiwei:16",
+  "regime": "beiwei",
+  "line": "beiwei",
+  "person": "beiwei.yuanlang",
+  "kind": "accession",
+  "role": "皇帝（高欢所立）",
+  "start": {
+   "year": 531,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 532,
+   "precision": "exact"
+  },
+  "note": "531年十月在信都即位，与节闵帝并立；532年被废。",
+  "cite": [
+   {
+    "w": "weishu",
+    "loc": "本纪"
+   },
+   {
+    "w": "beishi",
+    "loc": "魏本纪"
+   }
+  ],
+  "order": 16,
+  "exam": 1
+ },
+ {
+  "id": "beiwei:17",
+  "regime": "beiwei",
+  "line": "beiwei",
+  "person": "beiwei.xiaowu",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 532,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 534,
+   "precision": "exact"
+  },
+  "note": "534年西奔宇文泰，北魏分裂为东、西魏。",
+  "cite": [
+   {
+    "w": "weishu",
+    "loc": "本纪"
+   },
+   {
+    "w": "beishi",
+    "loc": "魏本纪"
+   }
+  ],
+  "order": 17,
+  "exam": 1
+ },
+ {
+  "id": "dongwei:01",
+  "regime": "dongwei",
+  "line": "dongwei",
+  "person": "dongwei.xiaojing",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 534,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 550,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "weishu",
+    "loc": "卷12 孝静纪"
+   }
+  ],
+  "order": 1,
+  "exam": 1
+ },
+ {
+  "id": "xiwei:01",
+  "regime": "xiwei",
+  "line": "xiwei",
+  "person": "xiwei.wendi",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 535,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 551,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "beishi",
+    "loc": "卷5 魏本纪第五"
+   }
+  ],
+  "order": 1,
+  "exam": 1
+ },
+ {
+  "id": "xiwei:02",
+  "regime": "xiwei",
+  "line": "xiwei",
+  "person": "xiwei.feidi",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 551,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 554,
+   "precision": "exact"
+  },
+  "note": "被宇文泰所废。",
+  "cite": [
+   {
+    "w": "beishi",
+    "loc": "卷5 魏本纪第五"
+   }
+  ],
+  "order": 2,
+  "exam": 1
+ },
+ {
+  "id": "xiwei:03",
+  "regime": "xiwei",
+  "line": "xiwei",
+  "person": "xiwei.gongdi",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 554,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 557,
+   "precision": "exact",
+   "calendar": "恭帝三年十二月",
+   "shifted": true
+  },
+  "verify": "禅位在恭帝三年十二月，按儒略历为557年初；部分年表作556年。",
+  "cite": [
+   {
+    "w": "beishi",
+    "loc": "卷5 魏本纪第五"
+   }
+  ],
+  "order": 3,
+  "exam": 1
+ },
+ {
+  "id": "beiqi:01",
+  "regime": "beiqi",
+  "line": "beiqi",
+  "person": "beiqi.wenxuan",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 550,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 559,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "beiqishu",
+    "loc": "本纪"
+   }
+  ],
+  "order": 1,
+  "exam": 1
+ },
+ {
+  "id": "beiqi:02",
+  "regime": "beiqi",
+  "line": "beiqi",
+  "person": "beiqi.feidi",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 559,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 560,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "beiqishu",
+    "loc": "本纪"
+   }
+  ],
+  "order": 2,
+  "exam": 1
+ },
+ {
+  "id": "beiqi:03",
+  "regime": "beiqi",
+  "line": "beiqi",
+  "person": "beiqi.xiaozhao",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 560,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 561,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "beiqishu",
+    "loc": "本纪"
+   }
+  ],
+  "order": 3,
+  "exam": 1
+ },
+ {
+  "id": "beiqi:04",
+  "regime": "beiqi",
+  "line": "beiqi",
+  "person": "beiqi.wucheng",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 561,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 565,
+   "precision": "exact"
+  },
+  "note": "565年禅位后主，为太上皇帝。",
+  "cite": [
+   {
+    "w": "beiqishu",
+    "loc": "本纪"
+   }
+  ],
+  "order": 4,
+  "exam": 1
+ },
+ {
+  "id": "beiqi:05",
+  "regime": "beiqi",
+  "line": "beiqi",
+  "person": "beiqi.houzhu",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 565,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 577,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "beiqishu",
+    "loc": "本纪"
+   }
+  ],
+  "order": 5,
+  "exam": 1
+ },
+ {
+  "id": "beiqi:06",
+  "regime": "beiqi",
+  "line": "beiqi",
+  "person": "beiqi.youzhu",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 577,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 577,
+   "precision": "exact"
+  },
+  "note": "在位不足一月，被北周俘获，北齐亡。",
+  "cite": [
+   {
+    "w": "beiqishu",
+    "loc": "本纪"
+   }
+  ],
+  "order": 6,
+  "exam": 1
+ },
+ {
+  "id": "beizhou:01",
+  "regime": "beizhou",
+  "line": "beizhou",
+  "person": "beizhou.xiaomin",
+  "kind": "accession",
+  "role": "天王",
+  "start": {
+   "year": 557,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 557,
+   "precision": "exact"
+  },
+  "note": "以天王名义即位，旋被宇文护废杀。",
+  "cite": [
+   {
+    "w": "zhoushu",
+    "loc": "本纪"
+   }
+  ],
+  "order": 1,
+  "exam": 1
+ },
+ {
+  "id": "beizhou:02",
+  "regime": "beizhou",
+  "line": "beizhou",
+  "person": "beizhou.mingdi",
+  "kind": "accession",
+  "role": "天王（559称帝）",
+  "start": {
+   "year": 557,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 560,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "zhoushu",
+    "loc": "本纪"
+   }
+  ],
+  "order": 2,
+  "exam": 1
+ },
+ {
+  "id": "beizhou:03",
+  "regime": "beizhou",
+  "line": "beizhou",
+  "person": "beizhou.wudi",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 560,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 578,
+   "precision": "exact"
+  },
+  "exam": 2,
+  "cite": [
+   {
+    "w": "zhoushu",
+    "loc": "本纪"
+   }
+  ],
+  "order": 3
+ },
+ {
+  "id": "beizhou:04",
+  "regime": "beizhou",
+  "line": "beizhou",
+  "person": "beizhou.xuandi",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 578,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 579,
+   "precision": "exact"
+  },
+  "note": "579年传位静帝，自称天元皇帝。",
+  "cite": [
+   {
+    "w": "zhoushu",
+    "loc": "本纪"
+   }
+  ],
+  "order": 4,
+  "exam": 1
+ },
+ {
+  "id": "beizhou:05",
+  "regime": "beizhou",
+  "line": "beizhou",
+  "person": "beizhou.jingdi",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 579,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 581,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "zhoushu",
+    "loc": "本纪"
+   }
+  ],
+  "order": 5,
+  "exam": 1
+ },
+ {
+  "id": "sui:01",
+  "regime": "sui",
+  "line": "sui",
+  "person": "sui.wendi",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 581,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 604,
+   "precision": "exact"
+  },
+  "exam": 3,
+  "cite": [
+   {
+    "w": "suishu",
+    "loc": "卷1—5 帝纪"
+   },
+   {
+    "w": "zztj",
+    "loc": "卷184—187",
+    "url": "https://zh.wikisource.org/wiki/資治通鑑/卷184"
+   }
+  ],
+  "order": 1
+ },
+ {
+  "id": "sui:02",
+  "regime": "sui",
+  "line": "sui",
+  "person": "sui.yangdi",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 604,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 618,
+   "precision": "exact"
+  },
+  "note": "617年起李渊遥尊为太上皇；618年三月江都之变被弑。",
+  "exam": 3,
+  "cite": [
+   {
+    "w": "suishu",
+    "loc": "卷1—5 帝纪"
+   },
+   {
+    "w": "zztj",
+    "loc": "卷184—187",
+    "url": "https://zh.wikisource.org/wiki/資治通鑑/卷184"
+   }
+  ],
+  "order": 2
+ },
+ {
+  "id": "sui:03",
+  "regime": "sui",
+  "line": "sui",
+  "person": "sui.yangyou",
+  "kind": "accession",
+  "role": "皇帝（李渊所立，长安）",
+  "start": {
+   "year": 617,
+   "precision": "exact",
+   "calendar": "义宁元年十一月"
+  },
+  "end": {
+   "year": 618,
+   "precision": "exact"
+  },
+  "note": "618年五月禅位李渊。",
+  "cite": [
+   {
+    "w": "suishu",
+    "loc": "卷1—5 帝纪"
+   },
+   {
+    "w": "zztj",
+    "loc": "卷184—187",
+    "url": "https://zh.wikisource.org/wiki/資治通鑑/卷184"
+   }
+  ],
+  "order": 3,
+  "exam": 1
+ },
+ {
+  "id": "sui:04",
+  "regime": "sui",
+  "line": "sui",
+  "person": "sui.yanghao",
+  "kind": "irregular",
+  "role": "宇文化及所立（江都）",
+  "start": {
+   "year": 618,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 618,
+   "precision": "exact"
+  },
+  "note": "同年被宇文化及所杀。",
+  "cite": [
+   {
+    "w": "suishu",
+    "loc": "卷1—5 帝纪"
+   },
+   {
+    "w": "zztj",
+    "loc": "卷184—187",
+    "url": "https://zh.wikisource.org/wiki/資治通鑑/卷184"
+   }
+  ],
+  "order": 4,
+  "exam": 1
+ },
+ {
+  "id": "sui:05",
+  "regime": "sui",
+  "line": "sui",
+  "person": "sui.yangtong",
+  "kind": "accession",
+  "role": "皇帝（东都群臣所立，洛阳）",
+  "start": {
+   "year": 618,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 619,
+   "precision": "exact"
+  },
+  "note": "619年被王世充所废。",
+  "cite": [
+   {
+    "w": "suishu",
+    "loc": "卷1—5 帝纪"
+   },
+   {
+    "w": "zztj",
+    "loc": "卷184—187",
+    "url": "https://zh.wikisource.org/wiki/資治通鑑/卷184"
+   }
+  ],
+  "order": 5,
+  "exam": 1
+ },
+ {
+  "id": "tang:01",
+  "regime": "tang",
+  "line": "tang",
+  "person": "tang.gaozu",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 618,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 626,
+   "precision": "exact"
+  },
+  "exam": 3,
+  "cite": [
+   {
+    "w": "xintangshu",
+    "loc": "卷1 本纪第一 高祖",
+    "url": "https://zh.wikisource.org/wiki/新唐書/卷001"
+   }
+  ],
+  "order": 1
+ },
+ {
+  "id": "tang:02",
+  "regime": "tang",
+  "line": "tang",
+  "person": "tang.taizong",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 626,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 649,
+   "precision": "exact"
+  },
+  "exam": 3,
+  "cite": [
+   {
+    "w": "xintangshu",
+    "loc": "卷2 本纪第二 太宗",
+    "url": "https://zh.wikisource.org/wiki/新唐書/卷002"
+   }
+  ],
+  "order": 2
+ },
+ {
+  "id": "tang:03",
+  "regime": "tang",
+  "line": "tang",
+  "person": "tang.gaozong",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 649,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 683,
+   "precision": "exact",
+   "calendar": "弘道元年十二月丁巳（儒略历683年12月27日）"
+  },
+  "exam": 2,
+  "cite": [
+   {
+    "w": "xintangshu",
+    "loc": "卷3 本纪第三 高宗",
+    "url": "https://zh.wikisource.org/wiki/新唐書/卷003"
+   }
+  ],
+  "order": 3
+ },
+ {
+  "id": "tang:04",
+  "regime": "tang",
+  "line": "tang",
+  "person": "tang.zhongzong",
+  "kind": "accession",
+  "role": "皇帝（初即位）",
+  "start": {
+   "year": 684,
+   "precision": "exact",
+   "calendar": "弘道元年十二月甲子（儒略历684年1月3日）",
+   "shifted": true
+  },
+  "end": {
+   "year": 684,
+   "precision": "exact"
+  },
+  "note": "高宗于弘道元年十二月丁巳（儒略历683年12月27日）改元当夕去世，中宗于同月甲子（儒略历684年1月3日）即位：同一农历月跨入次一折算年份，所以高宗止于683、中宗起于684，《资治通鉴》把两事都编在683年条下。嗣圣元年二月被武太后所废。",
+  "cite": [
+   {
+    "w": "xintangshu",
+    "loc": "卷4 本纪第四 中宗",
+    "url": "https://zh.wikisource.org/wiki/新唐書/卷004"
+   },
+   {
+    "w": "zztj",
+    "loc": "卷203 唐纪十九 弘道元年十二月",
+    "url": "https://zh.wikisource.org/wiki/資治通鑑/卷203"
+   }
+  ],
+  "order": 4,
+  "exam": 1,
+  "eras": [
+   "嗣圣"
+  ]
+ },
+ {
+  "id": "tang:05",
+  "regime": "tang",
+  "line": "tang",
+  "person": "tang.ruizong",
+  "kind": "accession",
+  "role": "皇帝（初即位）",
+  "start": {
+   "year": 684,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 690,
+   "precision": "exact"
+  },
+  "note": "武太后临朝称制，睿宗居别殿。",
+  "cite": [
+   {
+    "w": "xintangshu",
+    "loc": "卷4 本纪第四 则天皇后",
+    "url": "https://zh.wikisource.org/wiki/新唐書/卷004"
+   },
+   {
+    "w": "zztj",
+    "loc": "卷203 唐纪十九 光宅元年年条 二月戊午、己未（时仍称嗣圣）",
+    "url": "https://zh.wikisource.org/wiki/資治通鑑/卷203"
+   }
+  ],
+  "order": 5,
+  "exam": 1,
+  "eras": [
+   "文明",
+   "光宅",
+   "垂拱",
+   "永昌",
+   "载初"
+  ]
+ },
+ {
+  "id": "tang:06",
+  "regime": "wuzhou",
+  "line": "tang",
+  "person": "wuzhou.wuzetian",
+  "kind": "accession",
+  "role": "皇帝（改国号周）",
+  "start": {
+   "year": 690,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 705,
+   "precision": "exact"
+  },
+  "exam": 3,
+  "cite": [
+   {
+    "w": "xintangshu",
+    "loc": "卷4 本纪第四 则天皇后 天授元年九月",
+    "url": "https://zh.wikisource.org/wiki/新唐書/卷004"
+   },
+   {
+    "w": "zztj",
+    "loc": "卷204 唐纪二十 天授元年九月",
+    "url": "https://zh.wikisource.org/wiki/資治通鑑/卷204"
+   },
+   {
+    "w": "jiutangshu",
+    "loc": "卷6 本纪第六 则天皇后",
+    "url": "https://zh.wikisource.org/wiki/舊唐書/卷6"
+   }
+  ],
+  "order": 6
+ },
+ {
+  "id": "tang:07",
+  "regime": "tang",
+  "line": "tang",
+  "person": "tang.zhongzong",
+  "kind": "restoration",
+  "role": "皇帝（复位）",
+  "start": {
+   "year": 705,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 710,
+   "precision": "exact"
+  },
+  "note": "神龙元年正月政变后复位，二月甲寅复国号唐（《资治通鉴》卷207、卷208分记）。",
+  "cite": [
+   {
+    "w": "xintangshu",
+    "loc": "卷4 本纪第四 中宗 神龙元年正月",
+    "url": "https://zh.wikisource.org/wiki/新唐書/卷004"
+   },
+   {
+    "w": "zztj",
+    "loc": "卷207 唐纪二十三 神龙元年正月",
+    "url": "https://zh.wikisource.org/wiki/資治通鑑/卷207"
+   },
+   {
+    "w": "zztj",
+    "loc": "卷208 唐纪二十四 神龙元年二月",
+    "url": "https://zh.wikisource.org/wiki/資治通鑑/卷208"
+   }
+  ],
+  "order": 7,
+  "exam": 1,
+  "eras": [
+   "神龙",
+   "景龙"
+  ]
+ },
+ {
+  "id": "tang:08",
+  "regime": "tang",
+  "line": "tang",
+  "person": "tang.chongmao",
+  "kind": "accession",
+  "role": "皇帝（短暂即位）",
+  "start": {
+   "year": 710,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 710,
+   "precision": "exact"
+  },
+  "note": "中宗暴卒后被立，唐隆政变后让位于睿宗；后世追称殇帝。",
+  "cite": [
+   {
+    "w": "xintangshu",
+    "loc": "卷5 本纪第五 睿宗 景云元年六月（新唐书以景云纪年）",
+    "url": "https://zh.wikisource.org/wiki/新唐書/卷005"
+   },
+   {
+    "w": "zztj",
+    "loc": "卷209 唐纪二十五 景龙四年六月",
+    "url": "https://zh.wikisource.org/wiki/資治通鑑/卷209"
+   },
+   {
+    "w": "jiutangshu",
+    "loc": "卷7 本纪第七 中宗 睿宗",
+    "url": "https://zh.wikisource.org/wiki/舊唐書/卷7"
+   }
+  ],
+  "order": 8,
+  "exam": 1
+ },
+ {
+  "id": "tang:09",
+  "regime": "tang",
+  "line": "tang",
+  "person": "tang.ruizong",
+  "kind": "restoration",
+  "role": "皇帝（复位）",
+  "start": {
+   "year": 710,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 712,
+   "precision": "exact"
+  },
+  "note": "712年传位李隆基，为太上皇。",
+  "cite": [
+   {
+    "w": "xintangshu",
+    "loc": "卷5 本纪第五 睿宗",
+    "url": "https://zh.wikisource.org/wiki/新唐書/卷005"
+   }
+  ],
+  "order": 9,
+  "exam": 1,
+  "eras": [
+   "景云",
+   "太极",
+   "延和"
+  ]
+ },
+ {
+  "id": "tang:10",
+  "regime": "tang",
+  "line": "tang",
+  "person": "tang.xuanzong",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 712,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 756,
+   "precision": "exact"
+  },
+  "exam": 3,
+  "cite": [
+   {
+    "w": "xintangshu",
+    "loc": "卷5 本纪第五 玄宗",
+    "url": "https://zh.wikisource.org/wiki/新唐書/卷005"
+   }
+  ],
+  "order": 10
+ },
+ {
+  "id": "tang:11",
+  "regime": "tang",
+  "line": "tang",
+  "person": "tang.suzong",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 756,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 762,
+   "precision": "exact"
+  },
+  "note": "在灵武即位，尊玄宗为太上皇。",
+  "cite": [
+   {
+    "w": "xintangshu",
+    "loc": "卷6 本纪第六 肃宗",
+    "url": "https://zh.wikisource.org/wiki/新唐書/卷006"
+   }
+  ],
+  "order": 11,
+  "exam": 1
+ },
+ {
+  "id": "tang:12",
+  "regime": "tang",
+  "line": "tang",
+  "person": "tang.daizong",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 762,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 779,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "xintangshu",
+    "loc": "卷6 本纪第六 代宗",
+    "url": "https://zh.wikisource.org/wiki/新唐書/卷006"
+   }
+  ],
+  "order": 12,
+  "exam": 1
+ },
+ {
+  "id": "tang:13",
+  "regime": "tang",
+  "line": "tang",
+  "person": "tang.dezong",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 779,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 805,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "xintangshu",
+    "loc": "卷7 本纪第七 德宗",
+    "url": "https://zh.wikisource.org/wiki/新唐書/卷007"
+   }
+  ],
+  "order": 13,
+  "exam": 1
+ },
+ {
+  "id": "tang:14",
+  "regime": "tang",
+  "line": "tang",
+  "person": "tang.shunzong",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 805,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 805,
+   "precision": "exact"
+  },
+  "note": "同年八月内禅宪宗。",
+  "cite": [
+   {
+    "w": "xintangshu",
+    "loc": "卷7 本纪第七 顺宗",
+    "url": "https://zh.wikisource.org/wiki/新唐書/卷007"
+   }
+  ],
+  "order": 14,
+  "exam": 1
+ },
+ {
+  "id": "tang:15",
+  "regime": "tang",
+  "line": "tang",
+  "person": "tang.xianzong",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 805,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 820,
+   "precision": "exact"
+  },
+  "exam": 2,
+  "cite": [
+   {
+    "w": "xintangshu",
+    "loc": "卷7 本纪第七 宪宗",
+    "url": "https://zh.wikisource.org/wiki/新唐書/卷007"
+   }
+  ],
+  "order": 15
+ },
+ {
+  "id": "tang:16",
+  "regime": "tang",
+  "line": "tang",
+  "person": "tang.muzong",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 820,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 824,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "xintangshu",
+    "loc": "卷8 本纪第八 穆宗",
+    "url": "https://zh.wikisource.org/wiki/新唐書/卷008"
+   }
+  ],
+  "order": 16,
+  "exam": 1
+ },
+ {
+  "id": "tang:17",
+  "regime": "tang",
+  "line": "tang",
+  "person": "tang.jingzong",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 824,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 827,
+   "precision": "exact",
+   "calendar": "宝历二年十二月",
+   "shifted": true
+  },
+  "cite": [
+   {
+    "w": "xintangshu",
+    "loc": "卷8 本纪第八 敬宗",
+    "url": "https://zh.wikisource.org/wiki/新唐書/卷008"
+   }
+  ],
+  "order": 17,
+  "exam": 1
+ },
+ {
+  "id": "tang:18",
+  "regime": "tang",
+  "line": "tang",
+  "person": "tang.wenzong",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 827,
+   "precision": "exact",
+   "calendar": "宝历二年十二月",
+   "shifted": true
+  },
+  "end": {
+   "year": 840,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "xintangshu",
+    "loc": "卷8 本纪第八 文宗",
+    "url": "https://zh.wikisource.org/wiki/新唐書/卷008"
+   }
+  ],
+  "order": 18,
+  "exam": 1
+ },
+ {
+  "id": "tang:19",
+  "regime": "tang",
+  "line": "tang",
+  "person": "tang.wuzong",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 840,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 846,
+   "precision": "exact"
+  },
+  "exam": 2,
+  "cite": [
+   {
+    "w": "xintangshu",
+    "loc": "卷8 本纪第八 武宗",
+    "url": "https://zh.wikisource.org/wiki/新唐書/卷008"
+   }
+  ],
+  "order": 19
+ },
+ {
+  "id": "tang:20",
+  "regime": "tang",
+  "line": "tang",
+  "person": "tang.xuanzong2",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 846,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 859,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "xintangshu",
+    "loc": "卷8 本纪第八 宣宗",
+    "url": "https://zh.wikisource.org/wiki/新唐書/卷008"
+   }
+  ],
+  "order": 20,
+  "exam": 1
+ },
+ {
+  "id": "tang:21",
+  "regime": "tang",
+  "line": "tang",
+  "person": "tang.yizong",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 859,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 873,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "xintangshu",
+    "loc": "卷9 本纪第九 懿宗",
+    "url": "https://zh.wikisource.org/wiki/新唐書/卷009"
+   }
+  ],
+  "order": 21,
+  "exam": 1
+ },
+ {
+  "id": "tang:22",
+  "regime": "tang",
+  "line": "tang",
+  "person": "tang.xizong",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 873,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 888,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "xintangshu",
+    "loc": "卷9 本纪第九 僖宗",
+    "url": "https://zh.wikisource.org/wiki/新唐書/卷009"
+   }
+  ],
+  "order": 22,
+  "exam": 1
+ },
+ {
+  "id": "tang:23",
+  "regime": "tang",
+  "line": "tang",
+  "person": "tang.zhaozong",
+  "kind": "accession",
+  "role": "皇帝（初即位）",
+  "start": {
+   "year": 888,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 900,
+   "precision": "exact"
+  },
+  "note": "光化三年十一月被宦官刘季述等幽禁。",
+  "cite": [
+   {
+    "w": "xintangshu",
+    "loc": "卷10 本纪第十 昭宗",
+    "url": "https://zh.wikisource.org/wiki/新唐書/卷010"
+   }
+  ],
+  "order": 23,
+  "exam": 1,
+  "eras": [
+   "龙纪",
+   "大顺",
+   "景福",
+   "乾宁",
+   "光化"
+  ]
+ },
+ {
+  "id": "tang:24",
+  "regime": "tang",
+  "line": "tang",
+  "person": "tang.liyu",
+  "kind": "irregular",
+  "role": "宦官所立（短暂被拥立）",
+  "start": {
+   "year": 900,
+   "precision": "exact",
+   "calendar": "光化三年十一月"
+  },
+  "end": {
+   "year": 901,
+   "precision": "exact"
+  },
+  "note": "刘季述等废昭宗而立太子李裕；天复元年正月昭宗复位，李裕复为德王。作为废立事件单列，不计入常规帝系人数。",
+  "cite": [
+   {
+    "w": "zztj",
+    "loc": "卷262 唐纪七十八 光化三年十一月",
+    "url": "https://zh.wikisource.org/wiki/資治通鑑/卷262"
+   },
+   {
+    "w": "xintangshu",
+    "loc": "卷10 本纪第十 昭宗",
+    "url": "https://zh.wikisource.org/wiki/新唐書/卷010"
+   }
+  ],
+  "order": 24,
+  "exam": 1
+ },
+ {
+  "id": "tang:25",
+  "regime": "tang",
+  "line": "tang",
+  "person": "tang.zhaozong",
+  "kind": "restoration",
+  "role": "皇帝（复位）",
+  "start": {
+   "year": 901,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 904,
+   "precision": "exact"
+  },
+  "note": "904年被朱温挟迁洛阳后遇弑。",
+  "cite": [
+   {
+    "w": "zztj",
+    "loc": "卷262 唐纪七十八 天复元年正月",
+    "url": "https://zh.wikisource.org/wiki/資治通鑑/卷262"
+   },
+   {
+    "w": "xintangshu",
+    "loc": "卷10 本纪第十 昭宗",
+    "url": "https://zh.wikisource.org/wiki/新唐書/卷010"
+   }
+  ],
+  "order": 25,
+  "exam": 1,
+  "eras": [
+   "天复",
+   "天祐"
+  ]
+ },
+ {
+  "id": "tang:26",
+  "regime": "tang",
+  "line": "tang",
+  "person": "tang.aidi",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 904,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 907,
+   "precision": "exact"
+  },
+  "note": "907年禅位朱温，唐亡。",
+  "cite": [
+   {
+    "w": "xintangshu",
+    "loc": "卷10 本纪第十 哀帝",
+    "url": "https://zh.wikisource.org/wiki/新唐書/卷010"
+   },
+   {
+    "w": "jiutangshu",
+    "loc": "卷20下 本纪第二十下 哀帝",
+    "url": "https://zh.wikisource.org/wiki/舊唐書/卷20下"
+   }
+  ],
+  "order": 26,
+  "exam": 1
+ },
+ {
+  "id": "houliang:01",
+  "regime": "houliang",
+  "line": "houliang",
+  "person": "houliang.taizu",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 907,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 912,
+   "precision": "exact"
+  },
+  "exam": 2,
+  "cite": [
+   {
+    "w": "jiuwudaishi",
+    "loc": "梁书 本纪"
+   }
+  ],
+  "order": 1
+ },
+ {
+  "id": "houliang:02",
+  "regime": "houliang",
+  "line": "houliang",
+  "person": "houliang.zhuyougui",
+  "kind": "irregular",
+  "role": "弑父自立",
+  "start": {
+   "year": 912,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 913,
+   "precision": "exact"
+  },
+  "note": "在位八月，后被废为庶人。",
+  "cite": [
+   {
+    "w": "jiuwudaishi",
+    "loc": "梁书 本纪"
+   }
+  ],
+  "order": 2,
+  "exam": 1
+ },
+ {
+  "id": "houliang:03",
+  "regime": "houliang",
+  "line": "houliang",
+  "person": "houliang.modi",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 913,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 923,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "jiuwudaishi",
+    "loc": "梁书 本纪"
+   }
+  ],
+  "order": 3,
+  "exam": 1
+ },
+ {
+  "id": "houtang:01",
+  "regime": "houtang",
+  "line": "houtang",
+  "person": "houtang.zhuangzong",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 923,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 926,
+   "precision": "exact"
+  },
+  "exam": 2,
+  "cite": [
+   {
+    "w": "jiuwudaishi",
+    "loc": "唐书 本纪"
+   }
+  ],
+  "order": 1
+ },
+ {
+  "id": "houtang:02",
+  "regime": "houtang",
+  "line": "houtang",
+  "person": "houtang.mingzong",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 926,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 933,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "jiuwudaishi",
+    "loc": "唐书 本纪"
+   }
+  ],
+  "order": 2,
+  "exam": 1
+ },
+ {
+  "id": "houtang:03",
+  "regime": "houtang",
+  "line": "houtang",
+  "person": "houtang.minndi",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 933,
+   "precision": "exact",
+   "calendar": "长兴四年十二月"
+  },
+  "end": {
+   "year": 934,
+   "precision": "exact"
+  },
+  "verify": "长兴四年十二月折算年份或已入934年（儒略历年初）。",
+  "cite": [
+   {
+    "w": "jiuwudaishi",
+    "loc": "唐书 本纪"
+   }
+  ],
+  "order": 3,
+  "exam": 1
+ },
+ {
+  "id": "houtang:04",
+  "regime": "houtang",
+  "line": "houtang",
+  "person": "houtang.modi",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 934,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 936,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "jiuwudaishi",
+    "loc": "唐书 本纪"
+   }
+  ],
+  "order": 4,
+  "exam": 1
+ },
+ {
+  "id": "houjin:01",
+  "regime": "houjin",
+  "line": "houjin",
+  "person": "houjin.gaozu",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 936,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 942,
+   "precision": "exact"
+  },
+  "exam": 2,
+  "cite": [
+   {
+    "w": "jiuwudaishi",
+    "loc": "晋书 本纪"
+   }
+  ],
+  "order": 1
+ },
+ {
+  "id": "houjin:02",
+  "regime": "houjin",
+  "line": "houjin",
+  "person": "houjin.chudi",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 942,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 947,
+   "precision": "exact",
+   "calendar": "开运三年十二月",
+   "shifted": true
+  },
+  "note": "契丹入汴被俘。",
+  "cite": [
+   {
+    "w": "jiuwudaishi",
+    "loc": "晋书 本纪"
+   }
+  ],
+  "order": 2,
+  "exam": 1
+ },
+ {
+  "id": "houhan:01",
+  "regime": "houhan",
+  "line": "houhan",
+  "person": "houhan.gaozu",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 947,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 948,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "jiuwudaishi",
+    "loc": "汉书 本纪"
+   }
+  ],
+  "order": 1,
+  "exam": 1
+ },
+ {
+  "id": "houhan:02",
+  "regime": "houhan",
+  "line": "houhan",
+  "person": "houhan.yindi",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 948,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 950,
+   "precision": "exact",
+   "calendar": "乾祐三年十一月"
+  },
+  "verify": "乾祐三年十一月折算年份或已入951年（儒略历年初）。",
+  "cite": [
+   {
+    "w": "jiuwudaishi",
+    "loc": "汉书 本纪"
+   }
+  ],
+  "order": 2,
+  "exam": 1
+ },
+ {
+  "id": "houzhou:01",
+  "regime": "houzhou",
+  "line": "houzhou",
+  "person": "houzhou.taizu",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 951,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 954,
+   "precision": "exact"
+  },
+  "exam": 2,
+  "cite": [
+   {
+    "w": "jiuwudaishi",
+    "loc": "周书 本纪"
+   }
+  ],
+  "order": 1
+ },
+ {
+  "id": "houzhou:02",
+  "regime": "houzhou",
+  "line": "houzhou",
+  "person": "houzhou.shizong",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 954,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 959,
+   "precision": "exact"
+  },
+  "exam": 2,
+  "cite": [
+   {
+    "w": "jiuwudaishi",
+    "loc": "周书 本纪"
+   }
+  ],
+  "order": 2
+ },
+ {
+  "id": "houzhou:03",
+  "regime": "houzhou",
+  "line": "houzhou",
+  "person": "houzhou.gongdi",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 959,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 960,
+   "precision": "exact"
+  },
+  "note": "陈桥兵变后禅位赵匡胤。",
+  "cite": [
+   {
+    "w": "jiuwudaishi",
+    "loc": "周书 本纪"
+   }
+  ],
+  "order": 3,
+  "exam": 1
+ },
+ {
+  "id": "sg-nantang:01",
+  "regime": "sg-nantang",
+  "line": "sg-nantang",
+  "person": "nantang.liezu",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 937,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 943,
+   "precision": "exact"
+  },
+  "note": "代吴建国，初号齐，后改唐。",
+  "cite": [
+   {
+    "w": "xinwudaishi",
+    "loc": "卷62 南唐世家"
+   }
+  ],
+  "order": 1,
+  "exam": 1
+ },
+ {
+  "id": "sg-nantang:02",
+  "regime": "sg-nantang",
+  "line": "sg-nantang",
+  "person": "nantang.yuanzong",
+  "kind": "accession",
+  "role": "皇帝（958年后去帝号称国主）",
+  "start": {
+   "year": 943,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 961,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "xinwudaishi",
+    "loc": "卷62 南唐世家"
+   }
+  ],
+  "order": 2,
+  "exam": 1
+ },
+ {
+  "id": "sg-nantang:03",
+  "regime": "sg-nantang",
+  "line": "sg-nantang",
+  "person": "nantang.houzhu",
+  "kind": "accession",
+  "role": "国主",
+  "start": {
+   "year": 961,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 975,
+   "precision": "exact",
+   "calendar": "开宝八年十一月"
+  },
+  "note": "金陵城破降宋。",
+  "exam": 3,
+  "cite": [
+   {
+    "w": "xinwudaishi",
+    "loc": "卷62 南唐世家"
+   }
+  ],
+  "order": 3
+ },
+ {
+  "id": "liao:01",
+  "regime": "liao",
+  "line": "liao",
+  "person": "liao.taizu",
+  "kind": "accession",
+  "role": "即皇帝位（907），建元神册（916）",
+  "start": {
+   "year": 907,
+   "precision": "exact",
+   "calendar": "太祖元年正月"
+  },
+  "end": {
+   "year": 926,
+   "precision": "exact"
+  },
+  "exam": 3,
+  "cite": [
+   {
+    "w": "liaoshi",
+    "loc": "卷1 本纪第一 太祖上",
+    "url": "https://zh.wikisource.org/wiki/遼史/卷1"
+   }
+  ],
+  "order": 1,
+  "note": "《辽史》太祖本纪系907年正月即皇帝位；916年上尊号、建元神册。通行年表多以916年为辽建国，两种起年都写出。"
+ },
+ {
+  "id": "liao:02",
+  "regime": "liao",
+  "line": "liao",
+  "person": "liao.shulv",
+  "label": "述律后称制",
+  "kind": "regency",
+  "role": "皇太后称制",
+  "start": {
+   "year": 926,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 927,
+   "precision": "exact"
+  },
+  "note": "太祖死后称制，次年立次子德光。",
+  "cite": [
+   {
+    "w": "liaoshi",
+    "loc": "本纪"
+   }
+  ],
+  "order": 2,
+  "exam": 2
+ },
+ {
+  "id": "liao:03",
+  "regime": "liao",
+  "line": "liao",
+  "person": "liao.taizong",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 927,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 947,
+   "precision": "exact"
+  },
+  "exam": 2,
+  "cite": [
+   {
+    "w": "liaoshi",
+    "loc": "本纪"
+   }
+  ],
+  "order": 3
+ },
+ {
+  "id": "liao:04",
+  "regime": "liao",
+  "line": "liao",
+  "person": "liao.shizong",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 947,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 951,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "liaoshi",
+    "loc": "本纪"
+   }
+  ],
+  "order": 4,
+  "exam": 1
+ },
+ {
+  "id": "liao:05",
+  "regime": "liao",
+  "line": "liao",
+  "person": "liao.muzong",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 951,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 969,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "liaoshi",
+    "loc": "本纪"
+   }
+  ],
+  "order": 5,
+  "exam": 1
+ },
+ {
+  "id": "liao:06",
+  "regime": "liao",
+  "line": "liao",
+  "person": "liao.jingzong",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 969,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 982,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "liaoshi",
+    "loc": "本纪"
+   }
+  ],
+  "order": 6,
+  "exam": 1
+ },
+ {
+  "id": "liao:07",
+  "regime": "liao",
+  "line": "liao",
+  "person": "liao.shengzong",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 982,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1031,
+   "precision": "exact"
+  },
+  "exam": 2,
+  "cite": [
+   {
+    "w": "liaoshi",
+    "loc": "本纪"
+   }
+  ],
+  "order": 7
+ },
+ {
+  "id": "liao:08",
+  "regime": "liao",
+  "line": "liao",
+  "person": "liao.xingzong",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 1031,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1055,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "liaoshi",
+    "loc": "本纪"
+   }
+  ],
+  "order": 8,
+  "exam": 1
+ },
+ {
+  "id": "liao:09",
+  "regime": "liao",
+  "line": "liao",
+  "person": "liao.daozong",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 1055,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1101,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "liaoshi",
+    "loc": "本纪"
+   }
+  ],
+  "order": 9,
+  "exam": 1
+ },
+ {
+  "id": "liao:10",
+  "regime": "liao",
+  "line": "liao",
+  "person": "liao.tianzuo",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 1101,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1125,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "liaoshi",
+    "loc": "本纪"
+   }
+  ],
+  "order": 10,
+  "exam": 1
+ },
+ {
+  "id": "beiliao:01",
+  "regime": "beiliao",
+  "line": "beiliao",
+  "person": "liao.yelvchun",
+  "kind": "irregular",
+  "role": "南京留守群臣所立（天锡皇帝）",
+  "start": {
+   "year": 1122,
+   "precision": "exact",
+   "calendar": "保大二年三月"
+  },
+  "end": {
+   "year": 1122,
+   "precision": "exact",
+   "calendar": "保大二年六月"
+  },
+  "note": "天祚帝出奔后在南京被拥立，号天锡皇帝，与天祚帝并立；同年六月病死。",
+  "cite": [
+   {
+    "w": "liaoshi",
+    "loc": "卷30 本纪第三十 天祚皇帝四",
+    "url": "https://zh.wikisource.org/wiki/遼史/卷30"
+   }
+  ],
+  "order": 1,
+  "exam": 1
+ },
+ {
+  "id": "beiliao:02",
+  "regime": "beiliao",
+  "line": "beiliao",
+  "person": "beiliao.xiaodefei",
+  "kind": "regency",
+  "role": "皇太后称制",
+  "start": {
+   "year": 1122,
+   "precision": "exact",
+   "calendar": "保大二年六月"
+  },
+  "end": {
+   "year": 1123,
+   "precision": "exact",
+   "calendar": "保大二年十二月（折算年份已入1123年）",
+   "shifted": true
+  },
+  "note": "耶律淳遗命遥立天祚帝之子秦王耶律定为帝，德妃以皇太后称制。",
+  "verify": "称制起止按《辽史》卷30概述，未逐日换算。",
+  "exam": 1,
+  "cite": [
+   {
+    "w": "liaoshi",
+    "loc": "卷30 本纪第三十 天祚皇帝四",
+    "url": "https://zh.wikisource.org/wiki/遼史/卷30"
+   }
+  ],
+  "order": 2
+ },
+ {
+  "id": "beisong:01",
+  "regime": "beisong",
+  "line": "beisong",
+  "person": "beisong.taizu",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 960,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 976,
+   "precision": "exact"
+  },
+  "exam": 3,
+  "cite": [
+   {
+    "w": "songshi",
+    "loc": "本纪"
+   }
+  ],
+  "order": 1
+ },
+ {
+  "id": "beisong:02",
+  "regime": "beisong",
+  "line": "beisong",
+  "person": "beisong.taizong",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 976,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 997,
+   "precision": "exact"
+  },
+  "exam": 2,
+  "cite": [
+   {
+    "w": "songshi",
+    "loc": "本纪"
+   }
+  ],
+  "order": 2
+ },
+ {
+  "id": "beisong:03",
+  "regime": "beisong",
+  "line": "beisong",
+  "person": "beisong.zhenzong",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 997,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1022,
+   "precision": "exact"
+  },
+  "exam": 2,
+  "cite": [
+   {
+    "w": "songshi",
+    "loc": "本纪"
+   }
+  ],
+  "order": 3
+ },
+ {
+  "id": "beisong:04",
+  "regime": "beisong",
+  "line": "beisong",
+  "person": "beisong.renzong",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 1022,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1063,
+   "precision": "exact"
+  },
+  "exam": 2,
+  "cite": [
+   {
+    "w": "songshi",
+    "loc": "本纪"
+   }
+  ],
+  "order": 4
+ },
+ {
+  "id": "beisong:05",
+  "regime": "beisong",
+  "line": "beisong",
+  "person": "beisong.yingzong",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 1063,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1067,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "songshi",
+    "loc": "本纪"
+   }
+  ],
+  "order": 5,
+  "exam": 1
+ },
+ {
+  "id": "beisong:06",
+  "regime": "beisong",
+  "line": "beisong",
+  "person": "beisong.shenzong",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 1067,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1085,
+   "precision": "exact"
+  },
+  "exam": 2,
+  "cite": [
+   {
+    "w": "songshi",
+    "loc": "本纪"
+   }
+  ],
+  "order": 6
+ },
+ {
+  "id": "beisong:07",
+  "regime": "beisong",
+  "line": "beisong",
+  "person": "beisong.zhezong",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 1085,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1100,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "songshi",
+    "loc": "本纪"
+   }
+  ],
+  "order": 7,
+  "exam": 1
+ },
+ {
+  "id": "beisong:08",
+  "regime": "beisong",
+  "line": "beisong",
+  "person": "beisong.huizong",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 1100,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1126,
+   "precision": "exact",
+   "calendar": "宣和七年十二月",
+   "shifted": true
+  },
+  "note": "宣和七年十二月内禅，为太上皇。",
+  "exam": 2,
+  "cite": [
+   {
+    "w": "songshi",
+    "loc": "本纪"
+   }
+  ],
+  "order": 8
+ },
+ {
+  "id": "beisong:09",
+  "regime": "beisong",
+  "line": "beisong",
+  "person": "beisong.qinzong",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 1126,
+   "precision": "exact",
+   "calendar": "宣和七年十二月",
+   "shifted": true
+  },
+  "end": {
+   "year": 1127,
+   "precision": "exact"
+  },
+  "verify": "即位在宣和七年十二月，按儒略历为1126年1月；常见年表作1125年。",
+  "exam": 2,
+  "cite": [
+   {
+    "w": "songshi",
+    "loc": "本纪"
+   }
+  ],
+  "order": 9
+ },
+ {
+  "id": "nansong:01",
+  "regime": "nansong",
+  "line": "nansong",
+  "person": "nansong.gaozong",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 1127,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1129,
+   "precision": "exact"
+  },
+  "exam": 3,
+  "cite": [
+   {
+    "w": "songshi",
+    "loc": "本纪"
+   }
+  ],
+  "order": 1,
+  "eras": [
+   "建炎"
+  ]
+ },
+ {
+  "id": "nansong:02",
+  "regime": "nansong",
+  "line": "nansong",
+  "person": "nansong.zhaofu",
+  "kind": "irregular",
+  "role": "苗刘兵变所立",
+  "start": {
+   "year": 1129,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1129,
+   "precision": "exact"
+  },
+  "note": "建炎三年三月苗傅、刘正彦逼高宗禅位于三岁皇子，改元明受；四月高宗复辟。",
+  "cite": [
+   {
+    "w": "songshi",
+    "loc": "本纪"
+   }
+  ],
+  "order": 2,
+  "exam": 1
+ },
+ {
+  "id": "nansong:03",
+  "regime": "nansong",
+  "line": "nansong",
+  "person": "nansong.gaozong",
+  "kind": "restoration",
+  "role": "皇帝（复辟）",
+  "start": {
+   "year": 1129,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1162,
+   "precision": "exact"
+  },
+  "note": "1162年内禅孝宗。",
+  "cite": [
+   {
+    "w": "songshi",
+    "loc": "本纪"
+   }
+  ],
+  "order": 3,
+  "exam": 3,
+  "eras": [
+   "建炎",
+   "绍兴"
+  ]
+ },
+ {
+  "id": "nansong:04",
+  "regime": "nansong",
+  "line": "nansong",
+  "person": "nansong.xiaozong",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 1162,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1189,
+   "precision": "exact"
+  },
+  "exam": 2,
+  "cite": [
+   {
+    "w": "songshi",
+    "loc": "本纪"
+   }
+  ],
+  "order": 4
+ },
+ {
+  "id": "nansong:05",
+  "regime": "nansong",
+  "line": "nansong",
+  "person": "nansong.guangzong",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 1189,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1194,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "songshi",
+    "loc": "本纪"
+   }
+  ],
+  "order": 5,
+  "exam": 1
+ },
+ {
+  "id": "nansong:06",
+  "regime": "nansong",
+  "line": "nansong",
+  "person": "nansong.ningzong",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 1194,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1224,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "songshi",
+    "loc": "本纪"
+   }
+  ],
+  "order": 6,
+  "exam": 1
+ },
+ {
+  "id": "nansong:07",
+  "regime": "nansong",
+  "line": "nansong",
+  "person": "nansong.lizong",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 1224,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1264,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "songshi",
+    "loc": "本纪"
+   }
+  ],
+  "order": 7,
+  "exam": 1
+ },
+ {
+  "id": "nansong:08",
+  "regime": "nansong",
+  "line": "nansong",
+  "person": "nansong.duzong",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 1264,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1274,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "songshi",
+    "loc": "本纪"
+   }
+  ],
+  "order": 8,
+  "exam": 1
+ },
+ {
+  "id": "nansong:09",
+  "regime": "nansong",
+  "line": "nansong",
+  "person": "nansong.gongdi",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 1274,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1276,
+   "precision": "exact"
+  },
+  "note": "1276年临安出降。",
+  "cite": [
+   {
+    "w": "songshi",
+    "loc": "本纪"
+   }
+  ],
+  "order": 9,
+  "exam": 1
+ },
+ {
+  "id": "nansong:10",
+  "regime": "nansong",
+  "line": "nansong",
+  "person": "nansong.duanzong",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 1276,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1278,
+   "precision": "exact"
+  },
+  "note": "在福州即位。",
+  "cite": [
+   {
+    "w": "songshi",
+    "loc": "本纪"
+   }
+  ],
+  "order": 10,
+  "exam": 1
+ },
+ {
+  "id": "nansong:11",
+  "regime": "nansong",
+  "line": "nansong",
+  "person": "nansong.zhaobing",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 1278,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1279,
+   "precision": "exact"
+  },
+  "note": "崖山之战后陆秀夫负之投海。",
+  "exam": 2,
+  "cite": [
+   {
+    "w": "songshi",
+    "loc": "本纪"
+   }
+  ],
+  "order": 11
+ },
+ {
+  "id": "xixia:01",
+  "regime": "xixia",
+  "line": "xixia",
+  "person": "xixia.jingzong",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 1038,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1048,
+   "precision": "exact"
+  },
+  "exam": 3,
+  "cite": [
+   {
+    "w": "songshi",
+    "loc": "卷485—486 夏国传"
+   }
+  ],
+  "order": 1
+ },
+ {
+  "id": "xixia:02",
+  "regime": "xixia",
+  "line": "xixia",
+  "person": "xixia.yizong",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 1048,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1067,
+   "precision": "exact",
+   "calendar": "拱化五年十二月"
+  },
+  "cite": [
+   {
+    "w": "songshi",
+    "loc": "卷485—486 夏国传"
+   }
+  ],
+  "order": 2,
+  "exam": 1
+ },
+ {
+  "id": "xixia:03",
+  "regime": "xixia",
+  "line": "xixia",
+  "person": "xixia.huizong",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 1067,
+   "precision": "exact",
+   "calendar": "拱化五年十二月"
+  },
+  "end": {
+   "year": 1086,
+   "precision": "exact"
+  },
+  "verify": "拱化五年十二月按儒略历为1068年初。",
+  "cite": [
+   {
+    "w": "songshi",
+    "loc": "卷485—486 夏国传"
+   }
+  ],
+  "order": 3,
+  "exam": 1
+ },
+ {
+  "id": "xixia:04",
+  "regime": "xixia",
+  "line": "xixia",
+  "person": "xixia.chongzong",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 1086,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1139,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "songshi",
+    "loc": "卷485—486 夏国传"
+   }
+  ],
+  "order": 4,
+  "exam": 1
+ },
+ {
+  "id": "xixia:05",
+  "regime": "xixia",
+  "line": "xixia",
+  "person": "xixia.renzong",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 1139,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1193,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "songshi",
+    "loc": "卷485—486 夏国传"
+   }
+  ],
+  "order": 5,
+  "exam": 1
+ },
+ {
+  "id": "xixia:06",
+  "regime": "xixia",
+  "line": "xixia",
+  "person": "xixia.huanzong",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 1193,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1206,
+   "precision": "exact"
+  },
+  "note": "1206年被李安全所废。",
+  "cite": [
+   {
+    "w": "songshi",
+    "loc": "卷485—486 夏国传"
+   }
+  ],
+  "order": 6,
+  "exam": 1
+ },
+ {
+  "id": "xixia:07",
+  "regime": "xixia",
+  "line": "xixia",
+  "person": "xixia.xiangzong",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 1206,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1211,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "songshi",
+    "loc": "卷485—486 夏国传"
+   }
+  ],
+  "order": 7,
+  "exam": 1
+ },
+ {
+  "id": "xixia:08",
+  "regime": "xixia",
+  "line": "xixia",
+  "person": "xixia.shenzong",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 1211,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1223,
+   "precision": "exact",
+   "calendar": "光定十三年十二月"
+  },
+  "note": "传位献宗，为太上皇。",
+  "cite": [
+   {
+    "w": "songshi",
+    "loc": "卷485—486 夏国传"
+   }
+  ],
+  "order": 8,
+  "exam": 1
+ },
+ {
+  "id": "xixia:09",
+  "regime": "xixia",
+  "line": "xixia",
+  "person": "xixia.xianzong",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 1223,
+   "precision": "exact",
+   "calendar": "光定十三年十二月"
+  },
+  "end": {
+   "year": 1226,
+   "precision": "exact"
+  },
+  "verify": "神宗传位在光定十三年十二月，折算年份或已入1224年（儒略历年初）。",
+  "cite": [
+   {
+    "w": "songshi",
+    "loc": "卷485—486 夏国传"
+   }
+  ],
+  "order": 9,
+  "exam": 1
+ },
+ {
+  "id": "xixia:10",
+  "regime": "xixia",
+  "line": "xixia",
+  "person": "xixia.modi",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 1226,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1227,
+   "precision": "exact"
+  },
+  "note": "1227年出降蒙古，西夏亡。",
+  "cite": [
+   {
+    "w": "songshi",
+    "loc": "卷485—486 夏国传"
+   }
+  ],
+  "order": 10,
+  "exam": 1
+ },
+ {
+  "id": "jin:01",
+  "regime": "jin",
+  "line": "jin",
+  "person": "jin.taizu",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 1115,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1123,
+   "precision": "exact"
+  },
+  "exam": 3,
+  "cite": [
+   {
+    "w": "jinshi",
+    "loc": "本纪"
+   }
+  ],
+  "order": 1
+ },
+ {
+  "id": "jin:02",
+  "regime": "jin",
+  "line": "jin",
+  "person": "jin.taizong",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 1123,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1135,
+   "precision": "exact"
+  },
+  "exam": 2,
+  "cite": [
+   {
+    "w": "jinshi",
+    "loc": "本纪"
+   }
+  ],
+  "order": 2
+ },
+ {
+  "id": "jin:03",
+  "regime": "jin",
+  "line": "jin",
+  "person": "jin.xizong",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 1135,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1150,
+   "precision": "exact",
+   "calendar": "皇统九年十二月",
+   "shifted": true
+  },
+  "cite": [
+   {
+    "w": "jinshi",
+    "loc": "本纪"
+   }
+  ],
+  "order": 3,
+  "exam": 1
+ },
+ {
+  "id": "jin:04",
+  "regime": "jin",
+  "line": "jin",
+  "person": "jin.hailing",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 1150,
+   "precision": "exact",
+   "calendar": "皇统九年十二月",
+   "shifted": true
+  },
+  "end": {
+   "year": 1161,
+   "precision": "exact"
+  },
+  "note": "1161年十一月伐宋途中被部下所杀。",
+  "verify": "弑熙宗在皇统九年十二月，按儒略历为1150年1月；通行年表多作1149年。",
+  "exam": 2,
+  "cite": [
+   {
+    "w": "jinshi",
+    "loc": "本纪"
+   }
+  ],
+  "order": 4
+ },
+ {
+  "id": "jin:05",
+  "regime": "jin",
+  "line": "jin",
+  "person": "jin.shizong",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 1161,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1189,
+   "precision": "exact"
+  },
+  "note": "1161年十月在辽阳即位，与海陵王并立月余。",
+  "exam": 2,
+  "cite": [
+   {
+    "w": "jinshi",
+    "loc": "本纪"
+   }
+  ],
+  "order": 5
+ },
+ {
+  "id": "jin:06",
+  "regime": "jin",
+  "line": "jin",
+  "person": "jin.zhangzong",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 1189,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1208,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "jinshi",
+    "loc": "本纪"
+   }
+  ],
+  "order": 6,
+  "exam": 1
+ },
+ {
+  "id": "jin:07",
+  "regime": "jin",
+  "line": "jin",
+  "person": "jin.weishao",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 1208,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1213,
+   "precision": "exact"
+  },
+  "note": "1213年被胡沙虎所弑。",
+  "cite": [
+   {
+    "w": "jinshi",
+    "loc": "本纪"
+   }
+  ],
+  "order": 7,
+  "exam": 1
+ },
+ {
+  "id": "jin:08",
+  "regime": "jin",
+  "line": "jin",
+  "person": "jin.xuanzong",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 1213,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1224,
+   "precision": "exact",
+   "calendar": "元光二年十二月",
+   "shifted": true
+  },
+  "cite": [
+   {
+    "w": "jinshi",
+    "loc": "本纪"
+   }
+  ],
+  "order": 8,
+  "exam": 1
+ },
+ {
+  "id": "jin:09",
+  "regime": "jin",
+  "line": "jin",
+  "person": "jin.aizong",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 1224,
+   "precision": "exact",
+   "calendar": "元光二年十二月",
+   "shifted": true
+  },
+  "end": {
+   "year": 1234,
+   "precision": "exact"
+  },
+  "verify": "宣宗卒于元光二年十二月，按儒略历为1224年1月；部分年表作1223年。",
+  "cite": [
+   {
+    "w": "jinshi",
+    "loc": "本纪"
+   }
+  ],
+  "order": 9,
+  "exam": 1
+ },
+ {
+  "id": "jin:10",
+  "regime": "jin",
+  "line": "jin",
+  "person": "jin.modi",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 1234,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1234,
+   "precision": "exact"
+  },
+  "note": "蔡州城破当日受禅，旋即战死。",
+  "cite": [
+   {
+    "w": "jinshi",
+    "loc": "本纪"
+   }
+  ],
+  "order": 10,
+  "exam": 1
+ },
+ {
+  "id": "mongol:01",
+  "regime": "mongol",
+  "line": "mongol",
+  "person": "mongol.chinggis",
+  "kind": "accession",
+  "role": "大汗",
+  "start": {
+   "year": 1206,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1227,
+   "precision": "exact"
+  },
+  "exam": 3,
+  "cite": [
+   {
+    "w": "yuanshi",
+    "loc": "卷1—4 本纪"
+   }
+  ],
+  "order": 1
+ },
+ {
+  "id": "mongol:02",
+  "regime": "mongol",
+  "line": "mongol",
+  "person": "mongol.tolui",
+  "label": "拖雷监国",
+  "kind": "regency",
+  "role": "监国",
+  "start": {
+   "year": 1227,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1229,
+   "precision": "exact"
+  },
+  "note": "成吉思汗死后由幼子拖雷监国。",
+  "cite": [
+   {
+    "w": "yuanshi",
+    "loc": "卷1—4 本纪"
+   }
+  ],
+  "order": 2,
+  "exam": 1
+ },
+ {
+  "id": "mongol:03",
+  "regime": "mongol",
+  "line": "mongol",
+  "person": "mongol.ogedei",
+  "kind": "accession",
+  "role": "大汗",
+  "start": {
+   "year": 1229,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1241,
+   "precision": "exact"
+  },
+  "note": "1234年联宋灭金。",
+  "cite": [
+   {
+    "w": "yuanshi",
+    "loc": "卷1—4 本纪"
+   }
+  ],
+  "order": 3,
+  "exam": 2
+ },
+ {
+  "id": "mongol:04",
+  "regime": "mongol",
+  "line": "mongol",
+  "person": "mongol.toregene",
+  "label": "乃马真后称制",
+  "kind": "regency",
+  "role": "皇后称制",
+  "start": {
+   "year": 1242,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1246,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "yuanshi",
+    "loc": "卷1—4 本纪"
+   }
+  ],
+  "order": 4,
+  "exam": 1
+ },
+ {
+  "id": "mongol:05",
+  "regime": "mongol",
+  "line": "mongol",
+  "person": "mongol.guyuk",
+  "kind": "accession",
+  "role": "大汗",
+  "start": {
+   "year": 1246,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1248,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "yuanshi",
+    "loc": "卷1—4 本纪"
+   }
+  ],
+  "order": 5,
+  "exam": 1
+ },
+ {
+  "id": "mongol:06",
+  "regime": "mongol",
+  "line": "mongol",
+  "person": "mongol.oghul",
+  "label": "海迷失后称制",
+  "kind": "regency",
+  "role": "皇后称制",
+  "start": {
+   "year": 1248,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1251,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "yuanshi",
+    "loc": "卷1—4 本纪"
+   }
+  ],
+  "order": 6,
+  "exam": 1
+ },
+ {
+  "id": "mongol:07",
+  "regime": "mongol",
+  "line": "mongol",
+  "person": "mongol.mongke",
+  "kind": "accession",
+  "role": "大汗",
+  "start": {
+   "year": 1251,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1259,
+   "precision": "exact"
+  },
+  "note": "1259年在钓鱼城下去世。",
+  "cite": [
+   {
+    "w": "yuanshi",
+    "loc": "卷1—4 本纪"
+   }
+  ],
+  "order": 7,
+  "exam": 2
+ },
+ {
+  "id": "mongol:08",
+  "regime": "mongol",
+  "line": "mongol",
+  "person": "yuan.shizu",
+  "label": "忽必烈",
+  "kind": "accession",
+  "role": "大汗（开平即位）",
+  "start": {
+   "year": 1260,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1271,
+   "precision": "exact"
+  },
+  "exam": 3,
+  "cite": [
+   {
+    "w": "yuanshi",
+    "loc": "卷1—4 本纪"
+   }
+  ],
+  "order": 8,
+  "eras": [
+   "中统",
+   "至元"
+  ]
+ },
+ {
+  "id": "mongol:09",
+  "regime": "mongol",
+  "line": "mongol",
+  "person": "mongol.ariqboke",
+  "kind": "irregular",
+  "role": "和林称汗",
+  "start": {
+   "year": 1260,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1264,
+   "precision": "exact"
+  },
+  "note": "与忽必烈争位，1264年兵败归降。",
+  "cite": [
+   {
+    "w": "yuanshi",
+    "loc": "卷1—4 本纪"
+   }
+  ],
+  "order": 9,
+  "exam": 1
+ },
+ {
+  "id": "yuan:01",
+  "regime": "yuan",
+  "line": "yuan",
+  "person": "yuan.shizu",
+  "kind": "proclaim",
+  "role": "皇帝（建国号大元）",
+  "start": {
+   "year": 1271,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1294,
+   "precision": "exact"
+  },
+  "note": "1260年已即大汗位；1271年建国号大元。",
+  "exam": 3,
+  "cite": [
+   {
+    "w": "yuanshi",
+    "loc": "本纪"
+   }
+  ],
+  "order": 1,
+  "eras": [
+   "至元"
+  ]
+ },
+ {
+  "id": "yuan:02",
+  "regime": "yuan",
+  "line": "yuan",
+  "person": "yuan.chengzong",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 1294,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1307,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "yuanshi",
+    "loc": "本纪"
+   }
+  ],
+  "order": 2,
+  "exam": 1
+ },
+ {
+  "id": "yuan:03",
+  "regime": "yuan",
+  "line": "yuan",
+  "person": "yuan.wuzong",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 1307,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1311,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "yuanshi",
+    "loc": "本纪"
+   }
+  ],
+  "order": 3,
+  "exam": 1
+ },
+ {
+  "id": "yuan:04",
+  "regime": "yuan",
+  "line": "yuan",
+  "person": "yuan.renzong",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 1311,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1320,
+   "precision": "exact"
+  },
+  "note": "1313年诏行科举，1315年首次会试。",
+  "cite": [
+   {
+    "w": "yuanshi",
+    "loc": "本纪"
+   }
+  ],
+  "order": 4,
+  "exam": 1
+ },
+ {
+  "id": "yuan:05",
+  "regime": "yuan",
+  "line": "yuan",
+  "person": "yuan.yingzong",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 1320,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1323,
+   "precision": "exact"
+  },
+  "note": "南坡之变被弑。",
+  "cite": [
+   {
+    "w": "yuanshi",
+    "loc": "本纪"
+   }
+  ],
+  "order": 5,
+  "exam": 1
+ },
+ {
+  "id": "yuan:06",
+  "regime": "yuan",
+  "line": "yuan",
+  "person": "yuan.taiding",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 1323,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1328,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "yuanshi",
+    "loc": "本纪"
+   }
+  ],
+  "order": 6,
+  "exam": 1
+ },
+ {
+  "id": "yuan:07",
+  "regime": "yuan",
+  "line": "yuan",
+  "person": "yuan.tianshun",
+  "kind": "irregular",
+  "role": "上都所立",
+  "start": {
+   "year": 1328,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1328,
+   "precision": "exact"
+  },
+  "note": "两都之战中上都失守，下落不明；《元史》无本纪。",
+  "cite": [
+   {
+    "w": "yuanshi",
+    "loc": "本纪"
+   }
+  ],
+  "order": 7,
+  "exam": 1
+ },
+ {
+  "id": "yuan:08",
+  "regime": "yuan",
+  "line": "yuan",
+  "person": "yuan.wenzong",
+  "kind": "accession",
+  "role": "皇帝（大都即位）",
+  "start": {
+   "year": 1328,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1329,
+   "precision": "exact"
+  },
+  "note": "1329年让位于兄明宗。",
+  "cite": [
+   {
+    "w": "yuanshi",
+    "loc": "本纪"
+   }
+  ],
+  "order": 8,
+  "exam": 1,
+  "eras": [
+   "天历"
+  ]
+ },
+ {
+  "id": "yuan:09",
+  "regime": "yuan",
+  "line": "yuan",
+  "person": "yuan.mingzong",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 1329,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1329,
+   "precision": "exact"
+  },
+  "note": "在漠北即位，南返途中暴卒。",
+  "cite": [
+   {
+    "w": "yuanshi",
+    "loc": "本纪"
+   }
+  ],
+  "order": 9,
+  "exam": 1
+ },
+ {
+  "id": "yuan:10",
+  "regime": "yuan",
+  "line": "yuan",
+  "person": "yuan.wenzong",
+  "kind": "restoration",
+  "role": "皇帝（复位）",
+  "start": {
+   "year": 1329,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1332,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "yuanshi",
+    "loc": "本纪"
+   }
+  ],
+  "order": 10,
+  "exam": 1,
+  "eras": [
+   "天历",
+   "至顺"
+  ]
+ },
+ {
+  "id": "yuan:11",
+  "regime": "yuan",
+  "line": "yuan",
+  "person": "yuan.ningzong",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 1332,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1332,
+   "precision": "exact"
+  },
+  "note": "七岁即位，在位约两月。",
+  "cite": [
+   {
+    "w": "yuanshi",
+    "loc": "本纪"
+   }
+  ],
+  "order": 11,
+  "exam": 1
+ },
+ {
+  "id": "yuan:12",
+  "regime": "yuan",
+  "line": "yuan",
+  "person": "yuan.huizong",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 1333,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1368,
+   "precision": "exact"
+  },
+  "note": "1368年北走上都，北元延续至1370年其卒。",
+  "exam": 2,
+  "cite": [
+   {
+    "w": "yuanshi",
+    "loc": "本纪"
+   }
+  ],
+  "order": 12
+ },
+ {
+  "id": "ming:01",
+  "regime": "ming",
+  "line": "ming",
+  "person": "ming.taizu",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 1368,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1398,
+   "precision": "exact"
+  },
+  "exam": 3,
+  "cite": [
+   {
+    "w": "mingshi",
+    "loc": "本纪"
+   }
+  ],
+  "order": 1
+ },
+ {
+  "id": "ming:02",
+  "regime": "ming",
+  "line": "ming",
+  "person": "ming.jianwen",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 1398,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1402,
+   "precision": "exact"
+  },
+  "exam": 2,
+  "cite": [
+   {
+    "w": "mingshi",
+    "loc": "本纪"
+   }
+  ],
+  "order": 2
+ },
+ {
+  "id": "ming:03",
+  "regime": "ming",
+  "line": "ming",
+  "person": "ming.chengzu",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 1402,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1424,
+   "precision": "exact"
+  },
+  "exam": 3,
+  "cite": [
+   {
+    "w": "mingshi",
+    "loc": "本纪"
+   }
+  ],
+  "order": 3
+ },
+ {
+  "id": "ming:04",
+  "regime": "ming",
+  "line": "ming",
+  "person": "ming.renzong",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 1424,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1425,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "mingshi",
+    "loc": "本纪"
+   }
+  ],
+  "order": 4,
+  "exam": 1
+ },
+ {
+  "id": "ming:05",
+  "regime": "ming",
+  "line": "ming",
+  "person": "ming.xuanzong",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 1425,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1435,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "mingshi",
+    "loc": "本纪"
+   }
+  ],
+  "order": 5,
+  "exam": 1
+ },
+ {
+  "id": "ming:06",
+  "regime": "ming",
+  "line": "ming",
+  "person": "ming.yingzong",
+  "kind": "accession",
+  "role": "皇帝（初即位）",
+  "start": {
+   "year": 1435,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1449,
+   "precision": "exact"
+  },
+  "note": "1449年土木堡被俘，后为太上皇。",
+  "exam": 2,
+  "cite": [
+   {
+    "w": "mingshi",
+    "loc": "本纪"
+   }
+  ],
+  "order": 6,
+  "eras": [
+   "正统"
+  ]
+ },
+ {
+  "id": "ming:07",
+  "regime": "ming",
+  "line": "ming",
+  "person": "ming.daizong",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 1449,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1457,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "mingshi",
+    "loc": "本纪"
+   }
+  ],
+  "order": 7,
+  "exam": 1
+ },
+ {
+  "id": "ming:08",
+  "regime": "ming",
+  "line": "ming",
+  "person": "ming.yingzong",
+  "kind": "restoration",
+  "role": "皇帝（夺门之变复位）",
+  "start": {
+   "year": 1457,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1464,
+   "precision": "exact"
+  },
+  "exam": 2,
+  "cite": [
+   {
+    "w": "mingshi",
+    "loc": "本纪"
+   }
+  ],
+  "order": 8,
+  "eras": [
+   "天顺"
+  ]
+ },
+ {
+  "id": "ming:09",
+  "regime": "ming",
+  "line": "ming",
+  "person": "ming.xianzong",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 1464,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1487,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "mingshi",
+    "loc": "本纪"
+   }
+  ],
+  "order": 9,
+  "exam": 1
+ },
+ {
+  "id": "ming:10",
+  "regime": "ming",
+  "line": "ming",
+  "person": "ming.xiaozong",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 1487,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1505,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "mingshi",
+    "loc": "本纪"
+   }
+  ],
+  "order": 10,
+  "exam": 1
+ },
+ {
+  "id": "ming:11",
+  "regime": "ming",
+  "line": "ming",
+  "person": "ming.wuzong",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 1505,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1521,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "mingshi",
+    "loc": "本纪"
+   }
+  ],
+  "order": 11,
+  "exam": 1
+ },
+ {
+  "id": "ming:12",
+  "regime": "ming",
+  "line": "ming",
+  "person": "ming.shizong",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 1521,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1567,
+   "precision": "exact",
+   "calendar": "嘉靖四十五年十二月",
+   "shifted": true
+  },
+  "exam": 2,
+  "cite": [
+   {
+    "w": "mingshi",
+    "loc": "本纪"
+   }
+  ],
+  "order": 12
+ },
+ {
+  "id": "ming:13",
+  "regime": "ming",
+  "line": "ming",
+  "person": "ming.muzong",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 1567,
+   "precision": "exact",
+   "calendar": "嘉靖四十五年十二月",
+   "shifted": true
+  },
+  "end": {
+   "year": 1572,
+   "precision": "exact"
+  },
+  "verify": "即位在嘉靖四十五年十二月，按儒略历为1567年1月；部分年表作1566年。",
+  "cite": [
+   {
+    "w": "mingshi",
+    "loc": "本纪"
+   }
+  ],
+  "order": 13,
+  "exam": 1
+ },
+ {
+  "id": "ming:14",
+  "regime": "ming",
+  "line": "ming",
+  "person": "ming.shenzong",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 1572,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1620,
+   "precision": "exact"
+  },
+  "exam": 2,
+  "cite": [
+   {
+    "w": "mingshi",
+    "loc": "本纪"
+   }
+  ],
+  "order": 14
+ },
+ {
+  "id": "ming:15",
+  "regime": "ming",
+  "line": "ming",
+  "person": "ming.guangzong",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 1620,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1620,
+   "precision": "exact"
+  },
+  "note": "在位一月，红丸案。",
+  "cite": [
+   {
+    "w": "mingshi",
+    "loc": "本纪"
+   }
+  ],
+  "order": 15,
+  "exam": 1
+ },
+ {
+  "id": "ming:16",
+  "regime": "ming",
+  "line": "ming",
+  "person": "ming.xizong",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 1620,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1627,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "mingshi",
+    "loc": "本纪"
+   }
+  ],
+  "order": 16,
+  "exam": 1
+ },
+ {
+  "id": "ming:17",
+  "regime": "ming",
+  "line": "ming",
+  "person": "ming.sizong",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 1627,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1644,
+   "precision": "exact"
+  },
+  "exam": 2,
+  "cite": [
+   {
+    "w": "mingshi",
+    "loc": "本纪"
+   }
+  ],
+  "order": 17
+ },
+ {
+  "id": "dashun:01",
+  "regime": "dashun",
+  "line": "dashun",
+  "person": "dashun.lizicheng",
+  "kind": "accession",
+  "role": "大顺王（称帝）",
+  "start": {
+   "year": 1644,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1645,
+   "precision": "exact"
+  },
+  "note": "1644年正月建国号大顺，三月攻入北京，四月山海关之战败退。",
+  "exam": 2,
+  "cite": [
+   {
+    "w": "mingshi",
+    "loc": "卷309 李自成传"
+   }
+  ],
+  "order": 1
+ },
+ {
+  "id": "nanming:01",
+  "regime": "nanming",
+  "line": "nanming",
+  "person": "nanming.hongguang",
+  "kind": "accession",
+  "role": "皇帝（南京）",
+  "start": {
+   "year": 1644,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1645,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "nanmingshi",
+    "loc": "本纪"
+   }
+  ],
+  "order": 1,
+  "exam": 1
+ },
+ {
+  "id": "nanming:02",
+  "regime": "nanming",
+  "line": "nanming",
+  "person": "nanming.longwu",
+  "kind": "accession",
+  "role": "皇帝（福州）",
+  "start": {
+   "year": 1645,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1646,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "nanmingshi",
+    "loc": "本纪"
+   }
+  ],
+  "order": 2,
+  "exam": 1
+ },
+ {
+  "id": "nanming:03",
+  "regime": "nanming",
+  "line": "nanming",
+  "person": "nanming.luwang",
+  "label": "鲁王监国",
+  "kind": "regency",
+  "role": "监国（绍兴，未称帝）",
+  "start": {
+   "year": 1645,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1653,
+   "precision": "exact"
+  },
+  "note": "与隆武政权并立。",
+  "cite": [
+   {
+    "w": "nanmingshi",
+    "loc": "本纪"
+   }
+  ],
+  "order": 3,
+  "exam": 1
+ },
+ {
+  "id": "nanming:04",
+  "regime": "nanming",
+  "line": "nanming",
+  "person": "nanming.shaowu",
+  "kind": "accession",
+  "role": "皇帝（广州）",
+  "start": {
+   "year": 1646,
+   "precision": "exact",
+   "calendar": "隆武二年十一月初五"
+  },
+  "end": {
+   "year": 1647,
+   "precision": "exact",
+   "calendar": "隆武二年十二月（折算年份已入1647年）",
+   "shifted": true
+  },
+  "note": "隆武二年十一月初五在广州称帝，比永历帝（十一月十八日称帝）早十三日；十二月广州失陷后自缢。在位四十余日，其中与永历并立的时间短于此。",
+  "cite": [
+   {
+    "w": "nanmingshi",
+    "loc": "本纪"
+   }
+  ],
+  "order": 4,
+  "exam": 1
+ },
+ {
+  "id": "nanming:05",
+  "regime": "nanming",
+  "line": "nanming",
+  "person": "nanming.yongli",
+  "kind": "accession",
+  "role": "皇帝（肇庆）",
+  "start": {
+   "year": 1646,
+   "precision": "exact",
+   "calendar": "隆武二年十一月十八日"
+  },
+  "end": {
+   "year": 1662,
+   "precision": "exact"
+  },
+  "note": "1662年被吴三桂所杀；明郑沿用永历年号至1683年。",
+  "cite": [
+   {
+    "w": "nanmingshi",
+    "loc": "本纪"
+   }
+  ],
+  "order": 5,
+  "exam": 2
+ },
+ {
+  "id": "houjin-qing:01",
+  "regime": "houjin-qing",
+  "line": "houjin-qing",
+  "person": "qing.nurhaci",
+  "kind": "accession",
+  "role": "汗",
+  "start": {
+   "year": 1616,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1626,
+   "precision": "exact"
+  },
+  "exam": 3,
+  "cite": [
+   {
+    "w": "qingshigao",
+    "loc": "卷1—2"
+   }
+  ],
+  "order": 1
+ },
+ {
+  "id": "houjin-qing:02",
+  "regime": "houjin-qing",
+  "line": "houjin-qing",
+  "person": "qing.hongtaiji",
+  "label": "皇太极",
+  "kind": "accession",
+  "role": "汗",
+  "start": {
+   "year": 1626,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1636,
+   "precision": "exact"
+  },
+  "exam": 3,
+  "cite": [
+   {
+    "w": "qingshigao",
+    "loc": "卷1—2"
+   }
+  ],
+  "order": 2,
+  "eras": [
+   "天聪"
+  ]
+ },
+ {
+  "id": "qing:01",
+  "regime": "qing",
+  "line": "qing",
+  "person": "qing.hongtaiji",
+  "kind": "proclaim",
+  "role": "皇帝（改国号大清）",
+  "start": {
+   "year": 1636,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1643,
+   "precision": "exact"
+  },
+  "exam": 3,
+  "cite": [
+   {
+    "w": "qingshigao",
+    "loc": "本纪"
+   }
+  ],
+  "order": 1,
+  "eras": [
+   "崇德"
+  ]
+ },
+ {
+  "id": "qing:02",
+  "regime": "qing",
+  "line": "qing",
+  "person": "qing.shunzhi",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 1643,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1661,
+   "precision": "exact"
+  },
+  "exam": 2,
+  "cite": [
+   {
+    "w": "qingshigao",
+    "loc": "本纪"
+   }
+  ],
+  "order": 2
+ },
+ {
+  "id": "qing:03",
+  "regime": "qing",
+  "line": "qing",
+  "person": "qing.kangxi",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 1661,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1722,
+   "precision": "exact"
+  },
+  "exam": 3,
+  "cite": [
+   {
+    "w": "qingshigao",
+    "loc": "本纪"
+   }
+  ],
+  "order": 3
+ },
+ {
+  "id": "qing:04",
+  "regime": "qing",
+  "line": "qing",
+  "person": "qing.yongzheng",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 1722,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1735,
+   "precision": "exact"
+  },
+  "exam": 3,
+  "cite": [
+   {
+    "w": "qingshigao",
+    "loc": "本纪"
+   }
+  ],
+  "order": 4
+ },
+ {
+  "id": "qing:05",
+  "regime": "qing",
+  "line": "qing",
+  "person": "qing.qianlong",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 1735,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1796,
+   "precision": "exact"
+  },
+  "note": "1796年禅位后以太上皇训政至1799年。",
+  "exam": 3,
+  "cite": [
+   {
+    "w": "qingshigao",
+    "loc": "本纪"
+   }
+  ],
+  "order": 5
+ },
+ {
+  "id": "qing:06",
+  "regime": "qing",
+  "line": "qing",
+  "person": "qing.jiaqing",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 1796,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1820,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "qingshigao",
+    "loc": "本纪"
+   }
+  ],
+  "order": 6,
+  "exam": 1
+ },
+ {
+  "id": "qing:07",
+  "regime": "qing",
+  "line": "qing",
+  "person": "qing.daoguang",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 1820,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1850,
+   "precision": "exact"
+  },
+  "exam": 2,
+  "cite": [
+   {
+    "w": "qingshigao",
+    "loc": "本纪"
+   }
+  ],
+  "order": 7
+ },
+ {
+  "id": "qing:08",
+  "regime": "qing",
+  "line": "qing",
+  "person": "qing.xianfeng",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 1850,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1861,
+   "precision": "exact"
+  },
+  "cite": [
+   {
+    "w": "qingshigao",
+    "loc": "本纪"
+   }
+  ],
+  "order": 8,
+  "exam": 1
+ },
+ {
+  "id": "qing:09",
+  "regime": "qing",
+  "line": "qing",
+  "person": "qing.tongzhi",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 1861,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1875,
+   "precision": "exact",
+   "calendar": "同治十三年十二月",
+   "shifted": true
+  },
+  "cite": [
+   {
+    "w": "qingshigao",
+    "loc": "本纪"
+   }
+  ],
+  "order": 9,
+  "exam": 1
+ },
+ {
+  "id": "qing:10",
+  "regime": "qing",
+  "line": "qing",
+  "person": "qing.guangxu",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 1875,
+   "precision": "exact",
+   "calendar": "同治十三年十二月",
+   "shifted": true
+  },
+  "end": {
+   "year": 1908,
+   "precision": "exact"
+  },
+  "exam": 2,
+  "cite": [
+   {
+    "w": "qingshigao",
+    "loc": "本纪"
+   }
+  ],
+  "order": 10
+ },
+ {
+  "id": "qing:11",
+  "regime": "qing",
+  "line": "qing",
+  "person": "qing.xuantong",
+  "kind": "accession",
+  "role": "皇帝",
+  "start": {
+   "year": 1908,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1912,
+   "precision": "exact",
+   "calendar": "宣统三年十二月二十五日",
+   "shifted": true
+  },
+  "note": "1912年2月12日颁布退位诏书。1917年张勋复辟12日不计入交接。",
+  "exam": 2,
+  "cite": [
+   {
+    "w": "qingshigao",
+    "loc": "本纪"
+   }
+  ],
+  "order": 11
+ }
+]

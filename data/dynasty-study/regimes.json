@@ -1,0 +1,2202 @@
+[
+ {
+  "id": "xia",
+  "name": "夏",
+  "aliases": [
+   "夏后氏"
+  ],
+  "start": {
+   "year": -2070,
+   "precision": "approx",
+   "label": "约前2070"
+  },
+  "end": {
+   "year": -1600,
+   "precision": "approx",
+   "label": "约前1600"
+  },
+  "calendar": "起止取夏商周断代工程公布的约数；夏无同时代文字纪年，不排确年君主表。",
+  "inclusion": "selected",
+  "inclusionNote": "只收《史记·夏本纪》所记、考试常见的几位君主，按传世次序排列，不标在位年。",
+  "line": "main",
+  "cite": [
+   {
+    "w": "xsz_duandai",
+    "loc": "夏商周年表"
+   },
+   {
+    "w": "shiji",
+    "loc": "卷2 夏本纪"
+   }
+  ]
+ },
+ {
+  "id": "shang",
+  "name": "商",
+  "aliases": [
+   "殷",
+   "殷商"
+  ],
+  "start": {
+   "year": -1600,
+   "precision": "approx",
+   "label": "约前1600"
+  },
+  "end": {
+   "year": -1046,
+   "precision": "approx",
+   "label": "前1046（断代工程）"
+  },
+  "calendar": "起止取夏商周断代工程约数；盘庚迁殷后称殷。晚商诸王年代多有异说，不排确年君主表。",
+  "inclusion": "selected",
+  "inclusionNote": "只收开国、迁都与亡国等考点君主，按传世次序排列，不标在位年。",
+  "line": "main",
+  "cite": [
+   {
+    "w": "xsz_duandai",
+    "loc": "夏商周年表"
+   },
+   {
+    "w": "shiji",
+    "loc": "卷3 殷本纪"
+   }
+  ],
+  "after": "xia"
+ },
+ {
+  "id": "xizhou",
+  "name": "西周",
+  "aliases": [
+   "宗周"
+  ],
+  "start": {
+   "year": -1046,
+   "precision": "approx",
+   "label": "前1046（断代工程）"
+  },
+  "end": {
+   "year": -771,
+   "precision": "exact"
+  },
+  "calendar": "前841年（共和元年）以前的王年取夏商周断代工程拟定年，非确年；共和元年起为确切纪年。",
+  "inclusion": "continuous",
+  "inclusionNote": "收武王至幽王十二王及共和行政；共和元年以前的即位年是拟定年。",
+  "line": "main",
+  "cite": [
+   {
+    "w": "xsz_duandai",
+    "loc": "夏商周年表"
+   },
+   {
+    "w": "shiji",
+    "loc": "卷4 周本纪"
+   }
+  ],
+  "after": "shang"
+ },
+ {
+  "id": "dongzhou",
+  "name": "东周（周王室）",
+  "aliases": [
+   "东周"
+  ],
+  "start": {
+   "year": -770,
+   "precision": "exact"
+  },
+  "end": {
+   "year": -256,
+   "precision": "exact"
+  },
+  "calendar": "前770年平王东迁起算，前256年秦灭西周君、周赧王卒。春秋、战国分界有前476/前475与前403两说。",
+  "inclusion": "continuous",
+  "inclusionNote": "收平王至赧王全部周王（含在位不足一年的悼王、哀王、思王）。",
+  "line": "main",
+  "cite": [
+   {
+    "w": "shiji",
+    "loc": "卷4 周本纪"
+   },
+   {
+    "w": "shiji",
+    "loc": "卷14 十二诸侯年表"
+   },
+   {
+    "w": "fang_jinianbiao",
+    "loc": "历代纪元表"
+   }
+  ],
+  "after": "xizhou"
+ },
+ {
+  "id": "cq-qi",
+  "name": "齐（姜齐）",
+  "aliases": [],
+  "start": {
+   "year": -1046,
+   "precision": "approx",
+   "label": "西周初受封"
+  },
+  "end": {
+   "year": -386,
+   "precision": "exact",
+   "label": "前386 田和列为诸侯"
+  },
+  "calendar": "前386年田和列为诸侯，姜齐名存实亡。",
+  "inclusion": "selected",
+  "inclusionNote": "只收考点国君，不是完整世系。",
+  "group": "春秋列国",
+  "cite": [
+   {
+    "w": "shiji",
+    "loc": "卷32 齐太公世家"
+   }
+  ]
+ },
+ {
+  "id": "cq-jin",
+  "name": "晋",
+  "aliases": [],
+  "start": {
+   "year": -1046,
+   "precision": "approx",
+   "label": "西周初受封"
+  },
+  "end": {
+   "year": -376,
+   "precision": "exact",
+   "label": "前376 三家废晋静公"
+  },
+  "calendar": "前403年韩赵魏列为诸侯，前376年三家分晋公室余地。",
+  "inclusion": "selected",
+  "inclusionNote": "只收考点国君，不是完整世系。",
+  "group": "春秋列国",
+  "cite": [
+   {
+    "w": "shiji",
+    "loc": "卷39 晋世家"
+   }
+  ]
+ },
+ {
+  "id": "chu",
+  "name": "楚",
+  "aliases": [],
+  "start": {
+   "year": -1046,
+   "precision": "approx",
+   "label": "西周初受封"
+  },
+  "end": {
+   "year": -223,
+   "precision": "exact"
+  },
+  "calendar": "春秋战国均在；前223年为秦所灭。",
+  "inclusion": "selected",
+  "inclusionNote": "只收考点国君，不是完整世系。",
+  "group": "战国七雄",
+  "cite": [
+   {
+    "w": "shiji",
+    "loc": "卷40 楚世家"
+   }
+  ]
+ },
+ {
+  "id": "qinguo",
+  "name": "秦国",
+  "aliases": [],
+  "start": {
+   "year": -770,
+   "precision": "exact",
+   "label": "前770 襄公列为诸侯"
+  },
+  "end": {
+   "year": -221,
+   "precision": "exact"
+  },
+  "calendar": "前770年秦襄公护送平王东迁后列为诸侯；前221年秦王政称帝，进入秦朝。",
+  "inclusion": "selected",
+  "inclusionNote": "收孝公至秦王政全部国君（前361起完整）；孝公以前只收秦穆公。",
+  "group": "战国七雄",
+  "cite": [
+   {
+    "w": "shiji",
+    "loc": "卷5 秦本纪"
+   }
+  ]
+ },
+ {
+  "id": "cq-song",
+  "name": "宋",
+  "aliases": [],
+  "start": {
+   "year": -1046,
+   "precision": "approx",
+   "label": "西周初受封"
+  },
+  "end": {
+   "year": -286,
+   "precision": "exact"
+  },
+  "calendar": "前286年为齐所灭。",
+  "inclusion": "selected",
+  "inclusionNote": "只收考点国君，不是完整世系。",
+  "group": "春秋列国",
+  "cite": [
+   {
+    "w": "shiji",
+    "loc": "卷38 宋微子世家"
+   }
+  ]
+ },
+ {
+  "id": "cq-wu",
+  "name": "吴",
+  "aliases": [],
+  "start": {
+   "year": -585,
+   "precision": "approx",
+   "label": "寿梦称王（约前585）"
+  },
+  "end": {
+   "year": -473,
+   "precision": "exact"
+  },
+  "calendar": "始见于寿梦称王；前473年为越所灭。",
+  "inclusion": "selected",
+  "inclusionNote": "只收考点国君，不是完整世系。",
+  "group": "春秋列国",
+  "cite": [
+   {
+    "w": "shiji",
+    "loc": "卷31 吴太伯世家"
+   }
+  ],
+  "verify": "越亡年有前334、前306等说；吴、越起始以考点君主为准画出。"
+ },
+ {
+  "id": "cq-yue",
+  "name": "越",
+  "aliases": [],
+  "start": {
+   "year": -496,
+   "precision": "approx",
+   "label": "允常、勾践时始强"
+  },
+  "end": {
+   "year": -306,
+   "precision": "approx",
+   "label": "约前306 为楚所败"
+  },
+  "calendar": "亡年有前334、前306等说。",
+  "inclusion": "selected",
+  "inclusionNote": "只收考点国君，不是完整世系。",
+  "group": "春秋列国",
+  "cite": [
+   {
+    "w": "shiji",
+    "loc": "卷41 越王句践世家"
+   }
+  ],
+  "verify": "越亡年有前334、前306等说；吴、越起始以考点君主为准画出。"
+ },
+ {
+  "id": "zg-wei",
+  "name": "魏",
+  "aliases": [],
+  "start": {
+   "year": -445,
+   "precision": "approx",
+   "label": "前445（魏文侯即位，前403列为诸侯）"
+  },
+  "end": {
+   "year": -225,
+   "precision": "exact"
+  },
+  "calendar": "魏文侯即位年有前445、前424等说；前403年周威烈王命为诸侯；前225年为秦所灭。",
+  "inclusion": "selected",
+  "inclusionNote": "只收考点国君，不是完整世系。",
+  "group": "战国七雄",
+  "cite": [
+   {
+    "w": "shiji",
+    "loc": "卷44 魏世家"
+   }
+  ]
+ },
+ {
+  "id": "zg-han",
+  "name": "韩",
+  "aliases": [],
+  "start": {
+   "year": -403,
+   "precision": "exact"
+  },
+  "end": {
+   "year": -230,
+   "precision": "exact"
+  },
+  "calendar": "前403年列为诸侯；前230年为秦所灭。",
+  "inclusion": "selected",
+  "inclusionNote": "只收考点国君，不是完整世系。",
+  "group": "战国七雄",
+  "cite": [
+   {
+    "w": "shiji",
+    "loc": "卷45 韩世家"
+   }
+  ]
+ },
+ {
+  "id": "zg-zhao",
+  "name": "赵",
+  "aliases": [],
+  "start": {
+   "year": -403,
+   "precision": "exact"
+  },
+  "end": {
+   "year": -222,
+   "precision": "exact"
+  },
+  "calendar": "前403年列为诸侯；前228年邯郸破，代王嘉至前222年亡。",
+  "inclusion": "selected",
+  "inclusionNote": "只收考点国君，不是完整世系。",
+  "group": "战国七雄",
+  "cite": [
+   {
+    "w": "shiji",
+    "loc": "卷43 赵世家"
+   }
+  ]
+ },
+ {
+  "id": "zg-tianqi",
+  "name": "齐（田齐）",
+  "aliases": [],
+  "start": {
+   "year": -386,
+   "precision": "exact"
+  },
+  "end": {
+   "year": -221,
+   "precision": "exact"
+  },
+  "calendar": "前386年田和列为诸侯；前221年为秦所灭。",
+  "inclusion": "selected",
+  "inclusionNote": "只收考点国君，不是完整世系。",
+  "group": "战国七雄",
+  "cite": [
+   {
+    "w": "shiji",
+    "loc": "卷46 田敬仲完世家"
+   }
+  ]
+ },
+ {
+  "id": "zg-yan",
+  "name": "燕",
+  "aliases": [],
+  "start": {
+   "year": -1046,
+   "precision": "approx",
+   "label": "西周初受封"
+  },
+  "end": {
+   "year": -222,
+   "precision": "exact"
+  },
+  "calendar": "前222年为秦所灭。",
+  "inclusion": "selected",
+  "inclusionNote": "只收考点国君，不是完整世系。",
+  "group": "战国七雄",
+  "cite": [
+   {
+    "w": "shiji",
+    "loc": "卷34 燕召公世家"
+   }
+  ]
+ },
+ {
+  "id": "qin",
+  "name": "秦",
+  "aliases": [
+   "秦朝"
+  ],
+  "start": {
+   "year": -221,
+   "precision": "exact"
+  },
+  "end": {
+   "year": -207,
+   "precision": "exact",
+   "label": "前207（子婴降在前206年初）"
+  },
+  "calendar": "前221年秦王政称始皇帝；子婴降刘邦在汉元年十月，按儒略历为前207年末至前206年初，教材多作前207。",
+  "inclusion": "continuous",
+  "inclusionNote": "收始皇帝、二世与秦王子婴。",
+  "line": "main",
+  "cite": [
+   {
+    "w": "shiji",
+    "loc": "卷6 秦始皇本纪"
+   }
+  ],
+  "mapKey": "qin",
+  "after": "qinguo"
+ },
+ {
+  "id": "xichu",
+  "name": "西楚",
+  "aliases": [],
+  "start": {
+   "year": -206,
+   "precision": "exact"
+  },
+  "end": {
+   "year": -202,
+   "precision": "exact"
+  },
+  "calendar": "前206年项羽自立为西楚霸王，前202年垓下败亡。",
+  "inclusion": "selected",
+  "inclusionNote": "只收项羽；同期诸侯王不收。",
+  "cite": [
+   {
+    "w": "shiji",
+    "loc": "卷7 项羽本纪"
+   }
+  ]
+ },
+ {
+  "id": "xihan",
+  "name": "西汉",
+  "aliases": [
+   "前汉"
+  ],
+  "start": {
+   "year": -202,
+   "precision": "exact",
+   "label": "前202 称帝（前206 汉王）"
+  },
+  "end": {
+   "year": 9,
+   "precision": "exact",
+   "label": "9 王莽代汉"
+  },
+  "calendar": "以前202年刘邦称帝为起点；也有从前206年汉王元年起算的口径。终于公元9年王莽建新（一说8年末）。",
+  "inclusion": "continuous",
+  "inclusionNote": "收全部皇帝及前少帝、后少帝、昌邑王刘贺、孺子婴；吕后临朝称制单列为摄政。",
+  "line": "main",
+  "cite": [
+   {
+    "w": "hanshu",
+    "loc": "本纪"
+   },
+   {
+    "w": "shiji",
+    "loc": "本纪"
+   }
+  ],
+  "mapKey": "xihan",
+  "after": "qin"
+ },
+ {
+  "id": "xin",
+  "name": "新",
+  "aliases": [
+   "新莽"
+  ],
+  "start": {
+   "year": 9,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 23,
+   "precision": "exact"
+  },
+  "calendar": "王莽始建国元年（9）至地皇四年（23）。",
+  "inclusion": "continuous",
+  "inclusionNote": "只有王莽一帝。",
+  "line": "main",
+  "cite": [
+   {
+    "w": "hanshu",
+    "loc": "卷99 王莽传"
+   }
+  ],
+  "after": "xihan"
+ },
+ {
+  "id": "gengshi",
+  "name": "更始（玄汉）",
+  "aliases": [
+   "玄汉"
+  ],
+  "start": {
+   "year": 23,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 25,
+   "precision": "exact"
+  },
+  "calendar": "刘玄23年称帝，25年降赤眉。",
+  "inclusion": "continuous",
+  "inclusionNote": "只有更始帝；赤眉所立刘盆子、公孙述成家等割据政权不收。",
+  "line": "main",
+  "cite": [
+   {
+    "w": "houhanshu",
+    "loc": "卷11 刘玄传"
+   }
+  ],
+  "after": "xin"
+ },
+ {
+  "id": "donghan",
+  "name": "东汉",
+  "aliases": [
+   "后汉"
+  ],
+  "start": {
+   "year": 25,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 220,
+   "precision": "exact"
+  },
+  "calendar": "25年刘秀称帝，220年献帝禅位曹丕。",
+  "inclusion": "continuous",
+  "inclusionNote": "收全部十四帝，含少帝刘懿与少帝刘辩。",
+  "line": "main",
+  "cite": [
+   {
+    "w": "houhanshu",
+    "loc": "本纪"
+   }
+  ],
+  "mapKey": "donghan",
+  "after": "gengshi"
+ },
+ {
+  "id": "caowei",
+  "name": "曹魏",
+  "aliases": [
+   "魏"
+  ],
+  "start": {
+   "year": 220,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 266,
+   "precision": "exact",
+   "label": "266（咸熙二年十二月禅晋）"
+  },
+  "calendar": "220年曹丕代汉；咸熙二年十二月禅位司马炎，折算年份已入266年，通行年表多作265。",
+  "inclusion": "continuous",
+  "inclusionNote": "收五帝。",
+  "line": "main",
+  "cite": [
+   {
+    "w": "sgz",
+    "loc": "魏书 本纪"
+   }
+  ],
+  "after": "donghan"
+ },
+ {
+  "id": "shuhan",
+  "name": "蜀汉",
+  "aliases": [
+   "蜀"
+  ],
+  "start": {
+   "year": 221,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 263,
+   "precision": "exact"
+  },
+  "calendar": "221年刘备称帝，263年刘禅降魏。",
+  "inclusion": "continuous",
+  "inclusionNote": "收二帝。",
+  "cite": [
+   {
+    "w": "sgz",
+    "loc": "蜀书 先主传、后主传"
+   }
+  ]
+ },
+ {
+  "id": "sunwu",
+  "name": "孙吴",
+  "aliases": [
+   "吴",
+   "东吴"
+  ],
+  "start": {
+   "year": 222,
+   "precision": "exact",
+   "label": "222 吴王（229 称帝）"
+  },
+  "end": {
+   "year": 280,
+   "precision": "exact"
+  },
+  "calendar": "222年孙权称吴王改元黄武，229年称帝；280年孙皓降晋。",
+  "inclusion": "continuous",
+  "inclusionNote": "收四帝。",
+  "cite": [
+   {
+    "w": "sgz",
+    "loc": "吴书 吴主传、三嗣主传"
+   }
+  ]
+ },
+ {
+  "id": "xijin",
+  "name": "西晋",
+  "aliases": [
+   "晋"
+  ],
+  "start": {
+   "year": 266,
+   "precision": "exact",
+   "label": "266（泰始元年十二月）"
+  },
+  "end": {
+   "year": 316,
+   "precision": "exact"
+  },
+  "calendar": "司马炎受禅在泰始元年十二月，按儒略历为266年2月，通行年表多作265；316年愍帝出降。",
+  "inclusion": "continuous",
+  "inclusionNote": "收四帝，赵王司马伦篡位与惠帝复位单列。",
+  "line": "main",
+  "cite": [
+   {
+    "w": "jinshu",
+    "loc": "本纪"
+   }
+  ],
+  "mapKey": "xijin",
+  "after": "caowei"
+ },
+ {
+  "id": "dongjin",
+  "name": "东晋",
+  "aliases": [],
+  "start": {
+   "year": 317,
+   "precision": "exact",
+   "label": "317 晋王（318 称帝）"
+  },
+  "end": {
+   "year": 420,
+   "precision": "exact"
+  },
+  "calendar": "317年司马睿称晋王，318年称帝；420年恭帝禅位刘裕。",
+  "inclusion": "continuous",
+  "inclusionNote": "收十一帝；桓玄篡位与安帝复位单列。",
+  "line": "main",
+  "cite": [
+   {
+    "w": "jinshu",
+    "loc": "本纪"
+   }
+  ],
+  "mapKey": "dongjin",
+  "after": "xijin"
+ },
+ {
+  "id": "sl-chenghan",
+  "name": "成汉",
+  "aliases": [],
+  "start": {
+   "year": 304,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 347,
+   "precision": "exact"
+  },
+  "calendar": "起止取《中国历史纪年表》通行口径；建国年各家不一。",
+  "inclusion": "span",
+  "inclusionNote": "只列政权起止。",
+  "group": "十六国",
+  "cite": [
+   {
+    "w": "fang_jinianbiao",
+    "loc": "历代纪元表"
+   }
+  ]
+ },
+ {
+  "id": "sl-qianzhao",
+  "name": "前赵（汉赵）",
+  "aliases": [],
+  "start": {
+   "year": 304,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 329,
+   "precision": "exact"
+  },
+  "calendar": "起止取《中国历史纪年表》通行口径；建国年各家不一。",
+  "inclusion": "span",
+  "inclusionNote": "只列政权起止。",
+  "group": "十六国",
+  "cite": [
+   {
+    "w": "fang_jinianbiao",
+    "loc": "历代纪元表"
+   }
+  ]
+ },
+ {
+  "id": "sl-houzhao",
+  "name": "后赵",
+  "aliases": [],
+  "start": {
+   "year": 319,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 351,
+   "precision": "exact"
+  },
+  "calendar": "起止取《中国历史纪年表》通行口径；建国年各家不一。",
+  "inclusion": "span",
+  "inclusionNote": "只列政权起止。",
+  "group": "十六国",
+  "cite": [
+   {
+    "w": "fang_jinianbiao",
+    "loc": "历代纪元表"
+   }
+  ]
+ },
+ {
+  "id": "sl-qianliang",
+  "name": "前凉",
+  "aliases": [],
+  "start": {
+   "year": 314,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 376,
+   "precision": "exact"
+  },
+  "calendar": "起止取《中国历史纪年表》通行口径；建国年各家不一。",
+  "inclusion": "span",
+  "inclusionNote": "只列政权起止。",
+  "group": "十六国",
+  "cite": [
+   {
+    "w": "fang_jinianbiao",
+    "loc": "历代纪元表"
+   }
+  ],
+  "verify": "十六国建国、亡国年各书有一两年出入（如前凉始年有301、314、317等说）。"
+ },
+ {
+  "id": "sl-qianyan",
+  "name": "前燕",
+  "aliases": [],
+  "start": {
+   "year": 337,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 370,
+   "precision": "exact"
+  },
+  "calendar": "起止取《中国历史纪年表》通行口径；建国年各家不一。",
+  "inclusion": "span",
+  "inclusionNote": "只列政权起止。",
+  "group": "十六国",
+  "cite": [
+   {
+    "w": "fang_jinianbiao",
+    "loc": "历代纪元表"
+   }
+  ]
+ },
+ {
+  "id": "sl-qianqin",
+  "name": "前秦",
+  "aliases": [],
+  "start": {
+   "year": 351,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 394,
+   "precision": "exact"
+  },
+  "calendar": "起止取《中国历史纪年表》通行口径；建国年各家不一。",
+  "inclusion": "span",
+  "inclusionNote": "只列政权起止。",
+  "group": "十六国",
+  "cite": [
+   {
+    "w": "fang_jinianbiao",
+    "loc": "历代纪元表"
+   }
+  ]
+ },
+ {
+  "id": "sl-houyan",
+  "name": "后燕",
+  "aliases": [],
+  "start": {
+   "year": 384,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 407,
+   "precision": "exact"
+  },
+  "calendar": "起止取《中国历史纪年表》通行口径；建国年各家不一。",
+  "inclusion": "span",
+  "inclusionNote": "只列政权起止。",
+  "group": "十六国",
+  "cite": [
+   {
+    "w": "fang_jinianbiao",
+    "loc": "历代纪元表"
+   }
+  ]
+ },
+ {
+  "id": "sl-houqin",
+  "name": "后秦",
+  "aliases": [],
+  "start": {
+   "year": 384,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 417,
+   "precision": "exact"
+  },
+  "calendar": "起止取《中国历史纪年表》通行口径；建国年各家不一。",
+  "inclusion": "span",
+  "inclusionNote": "只列政权起止。",
+  "group": "十六国",
+  "cite": [
+   {
+    "w": "fang_jinianbiao",
+    "loc": "历代纪元表"
+   }
+  ]
+ },
+ {
+  "id": "sl-xiqin",
+  "name": "西秦",
+  "aliases": [],
+  "start": {
+   "year": 385,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 431,
+   "precision": "exact"
+  },
+  "calendar": "起止取《中国历史纪年表》通行口径；建国年各家不一。",
+  "inclusion": "span",
+  "inclusionNote": "只列政权起止。",
+  "group": "十六国",
+  "cite": [
+   {
+    "w": "fang_jinianbiao",
+    "loc": "历代纪元表"
+   }
+  ]
+ },
+ {
+  "id": "sl-houliang",
+  "name": "后凉",
+  "aliases": [],
+  "start": {
+   "year": 386,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 403,
+   "precision": "exact"
+  },
+  "calendar": "起止取《中国历史纪年表》通行口径；建国年各家不一。",
+  "inclusion": "span",
+  "inclusionNote": "只列政权起止。",
+  "group": "十六国",
+  "cite": [
+   {
+    "w": "fang_jinianbiao",
+    "loc": "历代纪元表"
+   }
+  ],
+  "verify": "十六国建国、亡国年各书有一两年出入（如前凉始年有301、314、317等说）。"
+ },
+ {
+  "id": "sl-nanliang",
+  "name": "南凉",
+  "aliases": [],
+  "start": {
+   "year": 397,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 414,
+   "precision": "exact"
+  },
+  "calendar": "起止取《中国历史纪年表》通行口径；建国年各家不一。",
+  "inclusion": "span",
+  "inclusionNote": "只列政权起止。",
+  "group": "十六国",
+  "cite": [
+   {
+    "w": "fang_jinianbiao",
+    "loc": "历代纪元表"
+   }
+  ]
+ },
+ {
+  "id": "sl-beiliang",
+  "name": "北凉",
+  "aliases": [],
+  "start": {
+   "year": 397,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 439,
+   "precision": "exact"
+  },
+  "calendar": "起止取《中国历史纪年表》通行口径；建国年各家不一。",
+  "inclusion": "span",
+  "inclusionNote": "只列政权起止。",
+  "group": "十六国",
+  "cite": [
+   {
+    "w": "fang_jinianbiao",
+    "loc": "历代纪元表"
+   }
+  ]
+ },
+ {
+  "id": "sl-nanyan",
+  "name": "南燕",
+  "aliases": [],
+  "start": {
+   "year": 398,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 410,
+   "precision": "exact"
+  },
+  "calendar": "起止取《中国历史纪年表》通行口径；建国年各家不一。",
+  "inclusion": "span",
+  "inclusionNote": "只列政权起止。",
+  "group": "十六国",
+  "cite": [
+   {
+    "w": "fang_jinianbiao",
+    "loc": "历代纪元表"
+   }
+  ]
+ },
+ {
+  "id": "sl-xiliang",
+  "name": "西凉",
+  "aliases": [],
+  "start": {
+   "year": 400,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 421,
+   "precision": "exact"
+  },
+  "calendar": "起止取《中国历史纪年表》通行口径；建国年各家不一。",
+  "inclusion": "span",
+  "inclusionNote": "只列政权起止。",
+  "group": "十六国",
+  "cite": [
+   {
+    "w": "fang_jinianbiao",
+    "loc": "历代纪元表"
+   }
+  ]
+ },
+ {
+  "id": "sl-xia",
+  "name": "胡夏",
+  "aliases": [],
+  "start": {
+   "year": 407,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 431,
+   "precision": "exact"
+  },
+  "calendar": "起止取《中国历史纪年表》通行口径；建国年各家不一。",
+  "inclusion": "span",
+  "inclusionNote": "只列政权起止。",
+  "group": "十六国",
+  "cite": [
+   {
+    "w": "fang_jinianbiao",
+    "loc": "历代纪元表"
+   }
+  ]
+ },
+ {
+  "id": "sl-beiyan",
+  "name": "北燕",
+  "aliases": [],
+  "start": {
+   "year": 407,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 436,
+   "precision": "exact"
+  },
+  "calendar": "起止取《中国历史纪年表》通行口径；建国年各家不一。",
+  "inclusion": "span",
+  "inclusionNote": "只列政权起止。",
+  "group": "十六国",
+  "cite": [
+   {
+    "w": "fang_jinianbiao",
+    "loc": "历代纪元表"
+   }
+  ],
+  "verify": "十六国建国、亡国年各书有一两年出入（如前凉始年有301、314、317等说）。"
+ },
+ {
+  "id": "liusong",
+  "name": "宋（刘宋）",
+  "aliases": [
+   "刘宋",
+   "南朝宋"
+  ],
+  "start": {
+   "year": 420,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 479,
+   "precision": "exact"
+  },
+  "calendar": "420年刘裕代晋，479年顺帝禅位萧道成。",
+  "inclusion": "continuous",
+  "inclusionNote": "收八帝；元凶刘劭弑父自立单列。",
+  "line": "main",
+  "cite": [
+   {
+    "w": "songshu",
+    "loc": "本纪"
+   },
+   {
+    "w": "nanshi",
+    "loc": "宋本纪"
+   }
+  ],
+  "after": "dongjin"
+ },
+ {
+  "id": "nanqi",
+  "name": "齐（南齐）",
+  "aliases": [
+   "南齐",
+   "萧齐"
+  ],
+  "start": {
+   "year": 479,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 502,
+   "precision": "exact"
+  },
+  "calendar": "479年萧道成代宋，502年和帝禅位萧衍。",
+  "inclusion": "continuous",
+  "inclusionNote": "收七帝（含郁林王、海陵王、东昏侯）。",
+  "line": "main",
+  "cite": [
+   {
+    "w": "nanqishu",
+    "loc": "本纪"
+   }
+  ],
+  "after": "liusong"
+ },
+ {
+  "id": "liang",
+  "name": "梁",
+  "aliases": [
+   "南梁",
+   "萧梁"
+  ],
+  "start": {
+   "year": 502,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 557,
+   "precision": "exact"
+  },
+  "calendar": "502年萧衍代齐，557年敬帝禅位陈霸先。",
+  "inclusion": "continuous",
+  "inclusionNote": "收武帝至敬帝，侯景所立萧栋、北齐所立萧渊明、益州称帝的萧纪单列。",
+  "line": "main",
+  "cite": [
+   {
+    "w": "liangshu",
+    "loc": "本纪"
+   },
+   {
+    "w": "nanshi",
+    "loc": "梁本纪"
+   }
+  ],
+  "after": "nanqi"
+ },
+ {
+  "id": "houjing-han",
+  "name": "汉（侯景）",
+  "aliases": [
+   "侯景之汉"
+  ],
+  "start": {
+   "year": 551,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 552,
+   "precision": "exact"
+  },
+  "calendar": "大宝二年（551）十一月侯景废萧栋自立，国号汉，改元太始；承圣元年（552）兵败被杀。",
+  "inclusion": "continuous",
+  "inclusionNote": "只有侯景一人。",
+  "cite": [
+   {
+    "w": "zztj",
+    "loc": "卷164 梁纪二十 大宝二年十一月",
+    "url": "https://zh.wikisource.org/wiki/資治通鑑/卷164"
+   },
+   {
+    "w": "liangshu",
+    "loc": "卷56 侯景传",
+    "url": "https://zh.wikisource.org/wiki/梁書/卷56"
+   }
+  ]
+ },
+ {
+  "id": "chen",
+  "name": "陈",
+  "aliases": [
+   "南陈"
+  ],
+  "start": {
+   "year": 557,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 589,
+   "precision": "exact"
+  },
+  "calendar": "557年陈霸先代梁，589年隋灭陈。",
+  "inclusion": "continuous",
+  "inclusionNote": "收五帝。",
+  "line": "main",
+  "cite": [
+   {
+    "w": "chenshu",
+    "loc": "本纪"
+   }
+  ],
+  "after": "liang"
+ },
+ {
+  "id": "xiliang",
+  "name": "西梁（后梁）",
+  "aliases": [],
+  "start": {
+   "year": 555,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 587,
+   "precision": "exact"
+  },
+  "calendar": "555年萧詧在江陵称帝，附庸西魏、北周、隋；587年为隋所废。",
+  "inclusion": "span",
+  "inclusionNote": "只列政权起止，不收君主序列。",
+  "cite": [
+   {
+    "w": "zhoushu",
+    "loc": "卷48 萧詧传"
+   }
+  ]
+ },
+ {
+  "id": "beiwei",
+  "name": "北魏",
+  "aliases": [
+   "拓跋魏",
+   "元魏",
+   "后魏"
+  ],
+  "start": {
+   "year": 386,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 534,
+   "precision": "exact"
+  },
+  "calendar": "386年拓跋珪即代王位、改称魏王，398年称帝；534年孝武帝西奔，北魏分裂。",
+  "inclusion": "continuous",
+  "inclusionNote": "收道武帝至孝武帝，含尔朱氏、高欢先后拥立的长广王、节闵帝、安定王；南安王拓跋余、元姑娘单列。",
+  "cite": [
+   {
+    "w": "weishu",
+    "loc": "本纪"
+   },
+   {
+    "w": "beishi",
+    "loc": "魏本纪"
+   }
+  ]
+ },
+ {
+  "id": "dongwei",
+  "name": "东魏",
+  "aliases": [],
+  "start": {
+   "year": 534,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 550,
+   "precision": "exact"
+  },
+  "calendar": "534年高欢立元善见，都邺；550年禅位高洋。",
+  "inclusion": "continuous",
+  "inclusionNote": "只有孝静帝一帝。",
+  "cite": [
+   {
+    "w": "weishu",
+    "loc": "卷12 孝静纪"
+   }
+  ],
+  "after": "beiwei"
+ },
+ {
+  "id": "xiwei",
+  "name": "西魏",
+  "aliases": [],
+  "start": {
+   "year": 535,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 557,
+   "precision": "exact",
+   "label": "557（恭帝三年十二月禅周）"
+  },
+  "calendar": "535年宇文泰立元宝炬，都长安；恭帝三年十二月禅位宇文觉，按儒略历为557年初。",
+  "inclusion": "continuous",
+  "inclusionNote": "收三帝。",
+  "cite": [
+   {
+    "w": "beishi",
+    "loc": "卷5 魏本纪第五"
+   }
+  ],
+  "after": "beiwei"
+ },
+ {
+  "id": "beiqi",
+  "name": "北齐",
+  "aliases": [
+   "高齐"
+  ],
+  "start": {
+   "year": 550,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 577,
+   "precision": "exact"
+  },
+  "calendar": "550年高洋代东魏，577年为北周所灭。",
+  "inclusion": "continuous",
+  "inclusionNote": "收六帝（含幼主高恒）。",
+  "cite": [
+   {
+    "w": "beiqishu",
+    "loc": "本纪"
+   }
+  ],
+  "after": "dongwei"
+ },
+ {
+  "id": "beizhou",
+  "name": "北周",
+  "aliases": [
+   "宇文周"
+  ],
+  "start": {
+   "year": 557,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 581,
+   "precision": "exact"
+  },
+  "calendar": "557年宇文觉称天王，581年静帝禅位杨坚。",
+  "inclusion": "continuous",
+  "inclusionNote": "收五帝。",
+  "cite": [
+   {
+    "w": "zhoushu",
+    "loc": "本纪"
+   }
+  ],
+  "after": "xiwei"
+ },
+ {
+  "id": "sui",
+  "name": "隋",
+  "aliases": [],
+  "start": {
+   "year": 581,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 618,
+   "precision": "exact",
+   "label": "618（洛阳皇泰政权至619）"
+  },
+  "calendar": "581年杨坚代周；618年炀帝遇弑、杨侑禅唐；洛阳杨侗政权延至619年。",
+  "inclusion": "continuous",
+  "inclusionNote": "收文帝、炀帝、恭帝杨侑、皇泰主杨侗；宇文化及所立杨浩单列。",
+  "line": "main",
+  "cite": [
+   {
+    "w": "suishu",
+    "loc": "本纪"
+   },
+   {
+    "w": "zztj",
+    "loc": "卷183—187"
+   }
+  ],
+  "mapKey": "sui",
+  "after": "beizhou"
+ },
+ {
+  "id": "tang",
+  "name": "唐",
+  "aliases": [
+   "李唐"
+  ],
+  "start": {
+   "year": 618,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 907,
+   "precision": "exact"
+  },
+  "calendar": "618年李渊称帝，907年哀帝禅位朱温；690—705年为武周，单列为政权。年份为即位或复位年，不是年号起年；同年交接按先后排列。唐中宗初即位在唐历弘道元年十二月，《资治通鉴》编在683年条下，折算年份已到684年。",
+  "inclusion": "continuous",
+  "inclusionNote": "26个交接节点，不等于皇帝人数：21位李唐皇帝（含李重茂）、武周武则天、被宦官短暂拥立的德王李裕，以及中宗、睿宗、昭宗的三次复位。这是常规帝系加上所收的例外，不是所有见于史料的废立：763年吐蕃攻陷长安所立的广武王李承宏、宝历二年（826）宦官以绛王李悟权勾当军国事（未即位）都未列为节点；太上皇、摄政和宫廷实际控制也不在此表中。",
+  "line": "main",
+  "cite": [
+   {
+    "w": "xintangshu",
+    "loc": "本纪"
+   },
+   {
+    "w": "jiutangshu",
+    "loc": "本纪"
+   },
+   {
+    "w": "zztj",
+    "loc": "唐纪"
+   }
+  ],
+  "mapKey": "tang",
+  "after": "sui"
+ },
+ {
+  "id": "wuzhou",
+  "name": "武周",
+  "aliases": [],
+  "start": {
+   "year": 690,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 705,
+   "precision": "exact"
+  },
+  "calendar": "690年武则天改国号周，705年神龙政变后中宗复位、复国号唐。",
+  "inclusion": "continuous",
+  "inclusionNote": "只有武则天一帝。",
+  "within": "tang",
+  "cite": [
+   {
+    "w": "xintangshu",
+    "loc": "卷4 则天皇后本纪"
+   },
+   {
+    "w": "jiutangshu",
+    "loc": "卷6 则天皇后本纪"
+   }
+  ]
+ },
+ {
+  "id": "houliang",
+  "name": "后梁",
+  "aliases": [
+   "朱梁"
+  ],
+  "start": {
+   "year": 907,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 923,
+   "precision": "exact"
+  },
+  "calendar": "907年朱温代唐，923年为后唐所灭。",
+  "inclusion": "continuous",
+  "inclusionNote": "收太祖、末帝；郢王朱友珪单列。",
+  "line": "main",
+  "cite": [
+   {
+    "w": "jiuwudaishi",
+    "loc": "梁书 本纪"
+   },
+   {
+    "w": "xinwudaishi",
+    "loc": "梁本纪"
+   }
+  ],
+  "after": "tang"
+ },
+ {
+  "id": "houtang",
+  "name": "后唐",
+  "aliases": [],
+  "start": {
+   "year": 923,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 936,
+   "precision": "exact"
+  },
+  "calendar": "923年李存勖称帝，936年为后晋所灭。",
+  "inclusion": "continuous",
+  "inclusionNote": "收四帝。",
+  "line": "main",
+  "cite": [
+   {
+    "w": "jiuwudaishi",
+    "loc": "唐书 本纪"
+   },
+   {
+    "w": "xinwudaishi",
+    "loc": "唐本纪"
+   }
+  ],
+  "after": "houliang"
+ },
+ {
+  "id": "houjin",
+  "name": "后晋",
+  "aliases": [
+   "石晋"
+  ],
+  "start": {
+   "year": 936,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 947,
+   "precision": "exact",
+   "label": "947（开运三年十二月契丹入汴）"
+  },
+  "calendar": "936年石敬瑭借契丹兵称帝；开运三年十二月契丹入汴，按儒略历为947年初。",
+  "inclusion": "continuous",
+  "inclusionNote": "收二帝。",
+  "line": "main",
+  "cite": [
+   {
+    "w": "jiuwudaishi",
+    "loc": "晋书 本纪"
+   }
+  ],
+  "after": "houtang"
+ },
+ {
+  "id": "houhan",
+  "name": "后汉",
+  "aliases": [],
+  "start": {
+   "year": 947,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 951,
+   "precision": "exact"
+  },
+  "calendar": "947年刘知远在太原称帝，951年郭威代汉。",
+  "inclusion": "continuous",
+  "inclusionNote": "收二帝；北汉另列于十国。",
+  "line": "main",
+  "cite": [
+   {
+    "w": "jiuwudaishi",
+    "loc": "汉书 本纪"
+   }
+  ],
+  "after": "houjin"
+ },
+ {
+  "id": "houzhou",
+  "name": "后周",
+  "aliases": [
+   "郭周"
+  ],
+  "start": {
+   "year": 951,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 960,
+   "precision": "exact"
+  },
+  "calendar": "951年郭威称帝，960年陈桥兵变。",
+  "inclusion": "continuous",
+  "inclusionNote": "收三帝。",
+  "line": "main",
+  "cite": [
+   {
+    "w": "jiuwudaishi",
+    "loc": "周书 本纪"
+   }
+  ],
+  "after": "houhan"
+ },
+ {
+  "id": "sg-wu",
+  "name": "吴（杨吴）",
+  "aliases": [],
+  "start": {
+   "year": 902,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 937,
+   "precision": "exact"
+  },
+  "calendar": "起止取《中国历史纪年表》通行口径；建国年各家不一。",
+  "inclusion": "span",
+  "inclusionNote": "只列政权起止。",
+  "group": "十国",
+  "cite": [
+   {
+    "w": "fang_jinianbiao",
+    "loc": "历代纪元表"
+   }
+  ],
+  "verify": "楚、闽、荆南等国始年有受封、称王、建国几种算法。"
+ },
+ {
+  "id": "sg-nantang",
+  "name": "南唐",
+  "aliases": [],
+  "start": {
+   "year": 937,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 975,
+   "precision": "exact"
+  },
+  "calendar": "起止取《中国历史纪年表》通行口径；建国年各家不一。",
+  "inclusion": "continuous",
+  "inclusionNote": "收烈祖、元宗、后主三主。",
+  "group": "十国",
+  "cite": [
+   {
+    "w": "xinwudaishi",
+    "loc": "卷62 南唐世家"
+   }
+  ],
+  "after": "sg-wu"
+ },
+ {
+  "id": "sg-wuyue",
+  "name": "吴越",
+  "aliases": [],
+  "start": {
+   "year": 907,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 978,
+   "precision": "exact"
+  },
+  "calendar": "起止取《中国历史纪年表》通行口径；建国年各家不一。",
+  "inclusion": "span",
+  "inclusionNote": "只列政权起止。",
+  "group": "十国",
+  "cite": [
+   {
+    "w": "fang_jinianbiao",
+    "loc": "历代纪元表"
+   }
+  ]
+ },
+ {
+  "id": "sg-min",
+  "name": "闽",
+  "aliases": [],
+  "start": {
+   "year": 909,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 945,
+   "precision": "exact"
+  },
+  "calendar": "起止取《中国历史纪年表》通行口径；建国年各家不一。",
+  "inclusion": "span",
+  "inclusionNote": "只列政权起止。",
+  "group": "十国",
+  "cite": [
+   {
+    "w": "fang_jinianbiao",
+    "loc": "历代纪元表"
+   }
+  ],
+  "verify": "楚、闽、荆南等国始年有受封、称王、建国几种算法。"
+ },
+ {
+  "id": "sg-chu",
+  "name": "楚（马楚）",
+  "aliases": [],
+  "start": {
+   "year": 907,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 951,
+   "precision": "exact"
+  },
+  "calendar": "起止取《中国历史纪年表》通行口径；建国年各家不一。",
+  "inclusion": "span",
+  "inclusionNote": "只列政权起止。",
+  "group": "十国",
+  "cite": [
+   {
+    "w": "fang_jinianbiao",
+    "loc": "历代纪元表"
+   }
+  ],
+  "verify": "楚、闽、荆南等国始年有受封、称王、建国几种算法。"
+ },
+ {
+  "id": "sg-nanhan",
+  "name": "南汉",
+  "aliases": [],
+  "start": {
+   "year": 917,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 971,
+   "precision": "exact"
+  },
+  "calendar": "起止取《中国历史纪年表》通行口径；建国年各家不一。",
+  "inclusion": "span",
+  "inclusionNote": "只列政权起止。",
+  "group": "十国",
+  "cite": [
+   {
+    "w": "fang_jinianbiao",
+    "loc": "历代纪元表"
+   }
+  ]
+ },
+ {
+  "id": "sg-qianshu",
+  "name": "前蜀",
+  "aliases": [],
+  "start": {
+   "year": 907,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 925,
+   "precision": "exact"
+  },
+  "calendar": "起止取《中国历史纪年表》通行口径；建国年各家不一。",
+  "inclusion": "span",
+  "inclusionNote": "只列政权起止。",
+  "group": "十国",
+  "cite": [
+   {
+    "w": "fang_jinianbiao",
+    "loc": "历代纪元表"
+   }
+  ]
+ },
+ {
+  "id": "sg-houshu",
+  "name": "后蜀",
+  "aliases": [],
+  "start": {
+   "year": 934,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 965,
+   "precision": "exact"
+  },
+  "calendar": "起止取《中国历史纪年表》通行口径；建国年各家不一。",
+  "inclusion": "span",
+  "inclusionNote": "只列政权起止。",
+  "group": "十国",
+  "cite": [
+   {
+    "w": "fang_jinianbiao",
+    "loc": "历代纪元表"
+   }
+  ],
+  "after": "sg-qianshu"
+ },
+ {
+  "id": "sg-jingnan",
+  "name": "荆南（南平）",
+  "aliases": [],
+  "start": {
+   "year": 924,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 963,
+   "precision": "exact"
+  },
+  "calendar": "起止取《中国历史纪年表》通行口径；建国年各家不一。",
+  "inclusion": "span",
+  "inclusionNote": "只列政权起止。",
+  "group": "十国",
+  "cite": [
+   {
+    "w": "fang_jinianbiao",
+    "loc": "历代纪元表"
+   }
+  ],
+  "verify": "楚、闽、荆南等国始年有受封、称王、建国几种算法。"
+ },
+ {
+  "id": "sg-beihan",
+  "name": "北汉",
+  "aliases": [],
+  "start": {
+   "year": 951,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 979,
+   "precision": "exact"
+  },
+  "calendar": "起止取《中国历史纪年表》通行口径；建国年各家不一。",
+  "inclusion": "span",
+  "inclusionNote": "只列政权起止。",
+  "group": "十国",
+  "cite": [
+   {
+    "w": "fang_jinianbiao",
+    "loc": "历代纪元表"
+   }
+  ]
+ },
+ {
+  "id": "liao",
+  "name": "辽",
+  "aliases": [
+   "契丹",
+   "大辽"
+  ],
+  "start": {
+   "year": 907,
+   "precision": "exact",
+   "label": "907（《辽史》即皇帝位）／916（建元神册）"
+  },
+  "end": {
+   "year": 1125,
+   "precision": "exact"
+  },
+  "calendar": "《辽史·太祖本纪》系元年（907）正月即皇帝位；916年上尊号、建元神册，通行年表多以916年为辽建国。国号契丹、辽数次互改；1125年天祚帝被金俘获。",
+  "inclusion": "continuous",
+  "inclusionNote": "收太祖至天祚帝九帝及述律后称制；南京所立的耶律淳与萧德妃称制另列为北辽，西辽另列为政权。",
+  "cite": [
+   {
+    "w": "liaoshi",
+    "loc": "本纪"
+   }
+  ]
+ },
+ {
+  "id": "beiliao",
+  "name": "北辽",
+  "aliases": [],
+  "start": {
+   "year": 1122,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1123,
+   "precision": "exact"
+  },
+  "calendar": "保大二年（1122）三月天祚帝出奔后，耶律淳在南京（今北京）被拥立，改元建福；六月病死，萧德妃以皇太后称制，改元德兴；同年末金军入燕，德妃出奔，北辽亡（折算年份已入1123年）。",
+  "inclusion": "continuous",
+  "inclusionNote": "收耶律淳与萧德妃称制。北辽为耶律淳所上的庙号、谥号出自北辽百官，辽廷未承认。",
+  "cite": [
+   {
+    "w": "liaoshi",
+    "loc": "卷30 本纪第三十 天祚皇帝四",
+    "url": "https://zh.wikisource.org/wiki/遼史/卷30"
+   }
+  ]
+ },
+ {
+  "id": "xiliao",
+  "name": "西辽",
+  "aliases": [
+   "哈剌契丹"
+  ],
+  "start": {
+   "year": 1124,
+   "precision": "exact",
+   "label": "1124 耶律大石称王（1132 称帝）"
+  },
+  "end": {
+   "year": 1218,
+   "precision": "exact"
+  },
+  "calendar": "1124年耶律大石西走称王，1132年称帝；1218年为蒙古所灭。",
+  "inclusion": "span",
+  "inclusionNote": "只列政权起止。",
+  "cite": [
+   {
+    "w": "liaoshi",
+    "loc": "卷30 天祚皇帝纪四（附耶律大石）"
+   }
+  ],
+  "after": "liao"
+ },
+ {
+  "id": "beisong",
+  "name": "北宋",
+  "aliases": [
+   "宋"
+  ],
+  "start": {
+   "year": 960,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1127,
+   "precision": "exact"
+  },
+  "calendar": "960年陈桥兵变，1127年靖康之变。",
+  "inclusion": "continuous",
+  "inclusionNote": "收九帝。",
+  "line": "main",
+  "cite": [
+   {
+    "w": "songshi",
+    "loc": "本纪"
+   }
+  ],
+  "mapKey": "beisong",
+  "after": "houzhou"
+ },
+ {
+  "id": "xixia",
+  "name": "西夏",
+  "aliases": [
+   "大夏",
+   "白高大夏国"
+  ],
+  "start": {
+   "year": 1038,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1227,
+   "precision": "exact"
+  },
+  "calendar": "1038年李元昊称帝，1227年降蒙古。",
+  "inclusion": "continuous",
+  "inclusionNote": "收十帝。",
+  "cite": [
+   {
+    "w": "songshi",
+    "loc": "卷485—486 夏国传"
+   },
+   {
+    "w": "jinshi",
+    "loc": "卷134 西夏传"
+   }
+  ]
+ },
+ {
+  "id": "jin",
+  "name": "金",
+  "aliases": [
+   "大金"
+  ],
+  "start": {
+   "year": 1115,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1234,
+   "precision": "exact"
+  },
+  "calendar": "1115年完颜阿骨打称帝，1234年蔡州城破。",
+  "inclusion": "continuous",
+  "inclusionNote": "收十帝（含海陵王、卫绍王、末帝完颜承麟）。",
+  "cite": [
+   {
+    "w": "jinshi",
+    "loc": "本纪"
+   }
+  ]
+ },
+ {
+  "id": "nansong",
+  "name": "南宋",
+  "aliases": [
+   "宋"
+  ],
+  "start": {
+   "year": 1127,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1279,
+   "precision": "exact"
+  },
+  "calendar": "1127年高宗在应天府即位，1279年崖山之战。",
+  "inclusion": "continuous",
+  "inclusionNote": "收九帝；明受之变中被拥立的赵旉与高宗复位单列。",
+  "line": "main",
+  "cite": [
+   {
+    "w": "songshi",
+    "loc": "本纪"
+   }
+  ],
+  "mapKey": "nansong",
+  "after": "beisong"
+ },
+ {
+  "id": "mongol",
+  "name": "大蒙古国",
+  "aliases": [
+   "蒙古汗国"
+  ],
+  "start": {
+   "year": 1206,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1271,
+   "precision": "exact"
+  },
+  "calendar": "1206年铁木真称成吉思汗；1271年忽必烈建国号大元。",
+  "inclusion": "continuous",
+  "inclusionNote": "收成吉思汗至忽必烈五位大汗及阿里不哥；拖雷监国与两位皇后称制单列为摄政。",
+  "cite": [
+   {
+    "w": "yuanshi",
+    "loc": "本纪"
+   }
+  ]
+ },
+ {
+  "id": "yuan",
+  "name": "元",
+  "aliases": [
+   "大元",
+   "蒙元"
+  ],
+  "start": {
+   "year": 1271,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1368,
+   "precision": "exact"
+  },
+  "calendar": "1271年建国号大元，1279年灭南宋，1368年顺帝北走（北元延续）。",
+  "inclusion": "continuous",
+  "inclusionNote": "收世祖至顺帝；上都所立天顺帝单列，文宗两次即位分列。",
+  "line": "main",
+  "cite": [
+   {
+    "w": "yuanshi",
+    "loc": "本纪"
+   }
+  ],
+  "mapKey": "yuan",
+  "after": "mongol"
+ },
+ {
+  "id": "ming",
+  "name": "明",
+  "aliases": [],
+  "start": {
+   "year": 1368,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1644,
+   "precision": "exact"
+  },
+  "calendar": "1368年朱元璋称帝，1644年崇祯帝自缢。南明另列。",
+  "inclusion": "continuous",
+  "inclusionNote": "收十六帝十七个节点（英宗两次即位）。",
+  "line": "main",
+  "cite": [
+   {
+    "w": "mingshi",
+    "loc": "本纪"
+   }
+  ],
+  "mapKey": "ming",
+  "after": "yuan"
+ },
+ {
+  "id": "dashun",
+  "name": "大顺",
+  "aliases": [],
+  "start": {
+   "year": 1644,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1645,
+   "precision": "exact"
+  },
+  "calendar": "1644年正月李自成在西安建国号大顺，1645年败亡。",
+  "inclusion": "selected",
+  "inclusionNote": "只收李自成。",
+  "cite": [
+   {
+    "w": "mingshi",
+    "loc": "卷309 李自成传"
+   }
+  ]
+ },
+ {
+  "id": "nanming",
+  "name": "南明",
+  "aliases": [],
+  "start": {
+   "year": 1644,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1662,
+   "precision": "exact"
+  },
+  "calendar": "1644年弘光帝在南京即位，1662年永历帝被杀；明郑沿用永历年号至1683年，不另收。",
+  "inclusion": "continuous",
+  "inclusionNote": "收弘光、隆武、绍武、永历四帝及鲁王监国。",
+  "cite": [
+   {
+    "w": "mingshi",
+    "loc": "诸王传"
+   },
+   {
+    "w": "nanmingshi",
+    "loc": "本纪"
+   }
+  ],
+  "verify": "南明诸帝不入《明史》本纪，主要依据钱海岳《南明史》等，宜再对照。",
+  "after": "ming"
+ },
+ {
+  "id": "houjin-qing",
+  "name": "后金",
+  "aliases": [
+   "金（后金）"
+  ],
+  "start": {
+   "year": 1616,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1636,
+   "precision": "exact"
+  },
+  "calendar": "1616年努尔哈赤建元天命，1636年皇太极改国号清。",
+  "inclusion": "continuous",
+  "inclusionNote": "收努尔哈赤、皇太极二汗。",
+  "cite": [
+   {
+    "w": "qingshigao",
+    "loc": "卷1—2 太祖纪、太宗纪一"
+   }
+  ]
+ },
+ {
+  "id": "qing",
+  "name": "清",
+  "aliases": [
+   "大清"
+  ],
+  "start": {
+   "year": 1636,
+   "precision": "exact"
+  },
+  "end": {
+   "year": 1912,
+   "precision": "exact"
+  },
+  "calendar": "以1636年改国号清为起点；1644年入关、迁都北京；1912年2月12日宣统帝退位。1917年张勋复辟不计入交接。",
+  "inclusion": "continuous",
+  "inclusionNote": "收皇太极（称帝）至宣统帝十一帝。",
+  "line": "main",
+  "cite": [
+   {
+    "w": "qingshigao",
+    "loc": "本纪"
+   }
+  ],
+  "mapKey": "qing",
+  "after": "houjin-qing"
+ }
+]

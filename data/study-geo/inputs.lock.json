@@ -1,0 +1,134 @@
+{
+  "chelsa": [
+    {
+      "arraySha256": "5383fb79409c3411ca2d53fc3586e7bed7904fce73b09a2c0396fa14d872890d",
+      "bbox": [
+        73,
+        17,
+        136,
+        54
+      ],
+      "bytesRead": 1382841,
+      "offset": 0.0,
+      "overviewLevel": 3,
+      "scale": 1.0,
+      "tiles": [
+        [
+          7,
+          5136609,
+          201405,
+          2043539574
+        ],
+        [
+          8,
+          5338022,
+          243829,
+          4283142741
+        ],
+        [
+          9,
+          5581859,
+          194026,
+          959168566
+        ],
+        [
+          18,
+          7036462,
+          271456,
+          2678156521
+        ],
+        [
+          19,
+          7307926,
+          309526,
+          1356760150
+        ],
+        [
+          20,
+          7617460,
+          162599,
+          3845152254
+        ]
+      ],
+      "unit": "kg m-2 year-1",
+      "url": "https://zhc-c.s3.cloud.switch.ch/chelsa02/chelsa/global/bioclim/bio12/1981-2010/CHELSA_bio12_1981-2010_V.2.1.tif",
+      "var": "bio12"
+    },
+    {
+      "arraySha256": "77e965835e9f92638c4cad026de8b79bb4ebff3136b3e106f228dbf372006337",
+      "bbox": [
+        73,
+        17,
+        136,
+        54
+      ],
+      "bytesRead": 693248,
+      "offset": 0.0,
+      "overviewLevel": 3,
+      "scale": 0.1,
+      "tiles": [
+        [
+          7,
+          2246584,
+          65082,
+          1446725466
+        ],
+        [
+          8,
+          2311674,
+          112039,
+          325367220
+        ],
+        [
+          9,
+          2423721,
+          104145,
+          391108482
+        ],
+        [
+          18,
+          3142808,
+          166389,
+          2856915811
+        ],
+        [
+          19,
+          3309205,
+          181853,
+          1791545122
+        ],
+        [
+          20,
+          3491066,
+          63740,
+          801565588
+        ]
+      ],
+      "unit": "K",
+      "url": "https://zhc-c.s3.cloud.switch.ch/chelsa02/chelsa/global/climatologies/tas/1981-2010/CHELSA_tas_01_1981-2010_V.2.1.tif",
+      "var": "tas01"
+    }
+  ],
+  "naturalearth": [
+    {
+      "bytes": 5583870,
+      "sha256": "b7b26e50ea917d3696aec87f932def2bf5f890f5770e441d59c162c6f4c92a77",
+      "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_geography_regions_polys.geojson"
+    },
+    {
+      "bytes": 1692635,
+      "sha256": "53f865e8ffa966cdd402145c82c5cd14ee7ce974cd0eb9a3f59f03a4cfd2d66c",
+      "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_geography_marine_polys.geojson"
+    },
+    {
+      "bytes": 862686,
+      "sha256": "f98a16867867146ec4146d6d4b18c823eeedb2825947de666116cf9a4e3f43cb",
+      "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_geography_regions_elevation_points.geojson"
+    },
+    {
+      "bytes": 1636166,
+      "sha256": "e874b27a51d146452be360cafb3cc50c86001074a67d534113e6534682f9826b",
+      "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_land.geojson"
+    }
+  ]
+}

@@ -151,8 +151,16 @@ h2 {
   transform: rotate(180deg);
 }
 
-.challenge-trigger-btn .chal-short {
+.challenge-trigger-btn .chal-short,
+.dynasty-trigger-btn .dyn-short {
   display: none;
+}
+
+.dynasty-trigger-btn.is-active {
+  background: #fff !important;
+  color: var(--vermilion) !important;
+  border-color: var(--vermilion) !important;
+  font-weight: 600;
 }
 
 .challenge-trigger-btn.is-active,
@@ -237,6 +245,17 @@ h2 {
   content: '✓';
   font-size: 11px;
   font-weight: 700;
+}
+
+.layers-pop-note {
+  margin: 6px 0 0;
+  font-size: 11.5px;
+  line-height: 1.55;
+  color: var(--text-secondary);
+}
+
+.layers-pop-note a {
+  color: var(--vermilion);
 }
 
 .action-btn {
@@ -2633,6 +2652,74 @@ html[lang="en"] #gesture-guide {
   font-weight: 600;
 }
 
+/* Study-mode entry points; the board itself is styled by js/study-mode/study_mode.css. */
+.mode-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 2px;
+  border-radius: 999px;
+  background: rgba(43, 38, 34, 0.06);
+}
+
+button.mode-pill {
+  cursor: pointer;
+  font: inherit;
+  font-size: 11.5px;
+}
+
+button.mode-pill:hover,
+button.mode-pill:focus-visible {
+  color: var(--vermilion);
+}
+
+.new-mark {
+  display: inline-block;
+  margin-left: 4px;
+  padding: 0 4px;
+  border-radius: 4px;
+  background: #7a5410;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 15px;
+  vertical-align: 1px;
+}
+
+html[lang='en'] .study-entry {
+  display: none;
+}
+
+#study-board,
+#dynasty-study-host,
+#act-dynasty-return {
+  display: none;
+}
+
+#mode-entry-status {
+  position: fixed;
+  top: 58px;
+  left: 50%;
+  z-index: 45;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  max-width: calc(100% - 24px);
+  padding: 6px 8px 6px 14px;
+  transform: translateX(-50%);
+  border: 1px solid var(--hairline);
+  border-radius: 999px;
+  background: rgba(250, 246, 237, 0.97);
+  box-shadow: var(--card-shadow);
+  font-size: 13px;
+  color: var(--text-main);
+}
+
+#mode-entry-status.is-error {
+  border-color: rgba(181, 69, 47, 0.5);
+  color: #7a261c;
+}
+
 .pill-badge {
   background: rgba(181, 69, 47, 0.12);
   color: var(--vermilion);
@@ -4024,12 +4111,15 @@ html[lang="en"] .genealogy-list li {
   .layers-trigger-btn .caret-mark,
   #act-challenge .btn-svg,
   .challenge-trigger-btn .chal-full,
+  #act-dynasty-study .btn-svg,
+  .dynasty-trigger-btn .dyn-full,
   #act-layers-menu .btn-svg,
   #lbl-music,
   #act-github-star {
     display: none !important;
   }
-  .challenge-trigger-btn .chal-short {
+  .challenge-trigger-btn .chal-short,
+  .dynasty-trigger-btn .dyn-short {
     display: inline;
   }
   .action-btn {

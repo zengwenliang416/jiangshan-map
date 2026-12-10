@@ -1,0 +1,1320 @@
+{
+  "schema": "study-geo-curation/1",
+  "crs": "EPSG:4326",
+  "studyBbox": [
+    60,
+    -5,
+    150,
+    60
+  ],
+  "buildBbox": [
+    73,
+    17,
+    136,
+    54
+  ],
+  "budget": {
+    "layerMaxBytes": 160000,
+    "totalMaxBytes": 600000,
+    "totalMaxGzipBytes": 200000
+  },
+  "layers": [
+    {
+      "id": "terrain-regions",
+      "label": "地形区",
+      "extent": "area",
+      "geometry": [
+        "Polygon",
+        "MultiPolygon"
+      ],
+      "visual": "fill",
+      "derivation": "source",
+      "sources": [
+        "naturalearth"
+      ],
+      "coordDecimals": 2,
+      "precisionKm": 50,
+      "grading": {
+        "mode": "region",
+        "toleranceKm": 50
+      },
+      "description": "四大高原、四大盆地、平原、沙漠、半岛与岛屿等。Natural Earth 标注区多边形，边界为制图概括，非测绘界线。"
+    },
+    {
+      "id": "mountain-ranges",
+      "label": "山脉",
+      "extent": "area",
+      "geometry": [
+        "Polygon",
+        "MultiPolygon",
+        "Point"
+      ],
+      "visual": "fill",
+      "derivation": "source",
+      "sources": [
+        "naturalearth",
+        "wikidata"
+      ],
+      "coordDecimals": 2,
+      "precisionKm": 50,
+      "grading": {
+        "mode": "region",
+        "toleranceKm": 50
+      },
+      "description": "山脉。有 Natural Earth 标注区多边形的给多边形（山脉范围，按区域判分）；其余只有 Wikidata 代表点（非范围），只示意大致位置，不判分。逐要素 source 与 representation 标明。"
+    },
+    {
+      "id": "peaks",
+      "label": "山峰与名山",
+      "extent": "point",
+      "geometry": [
+        "Point"
+      ],
+      "visual": "point",
+      "derivation": "source",
+      "sources": [
+        "wikidata"
+      ],
+      "coordDecimals": 3,
+      "precisionKm": 2,
+      "grading": {
+        "mode": "proximity",
+        "toleranceKm": 15
+      },
+      "description": "Wikidata 坐标与海拔；与 Natural Earth 高程点交叉核对。"
+    },
+    {
+      "id": "seas",
+      "label": "海域",
+      "extent": "area",
+      "geometry": [
+        "Polygon",
+        "MultiPolygon"
+      ],
+      "visual": "label-area",
+      "derivation": "source",
+      "sources": [
+        "naturalearth"
+      ],
+      "coordDecimals": 2,
+      "precisionKm": 50,
+      "grading": {
+        "mode": "region",
+        "toleranceKm": 50
+      },
+      "description": "Natural Earth 海洋标注区，用于标注和河口归属，不表示任何海域划界。"
+    },
+    {
+      "id": "rivers",
+      "label": "水系与河口",
+      "extent": "point",
+      "geometry": [
+        "Point",
+        null
+      ],
+      "visual": "reference",
+      "derivation": "reference",
+      "sources": [
+        "basemap",
+        "wikidata",
+        "naturalearth"
+      ],
+      "coordDecimals": 2,
+      "precisionKm": 5,
+      "grading": {
+        "mode": "proximity",
+        "toleranceKm": 30
+      },
+      "description": "不复制河道几何：properties.hydroRefs 引用 window.HYDRO_DATA.rivers；几何为境内河口点（底图河段下游端点），出境或内流河为 null。"
+    },
+    {
+      "id": "climate-isolines",
+      "label": "等降水量线与等温线",
+      "extent": "line",
+      "geometry": [
+        "MultiLineString"
+      ],
+      "visual": "line",
+      "derivation": "derived",
+      "sources": [
+        "chelsa"
+      ],
+      "coordDecimals": 2,
+      "precisionKm": 50,
+      "grading": {
+        "mode": "none"
+      },
+      "description": "由 CHELSA V2.1 1981–2010 气候态计算的等值线（1/15° 概览层、高斯平滑），与教材示意线不完全一致，不作判分。"
+    },
+    {
+      "id": "moisture-zones",
+      "label": "干湿地区（年降水近似分区）",
+      "extent": "area",
+      "geometry": [
+        "Polygon",
+        "MultiPolygon"
+      ],
+      "visual": "fill",
+      "derivation": "derived",
+      "approximates": "教材干湿地区（按降水量与蒸发量的对比划分）",
+      "sources": [
+        "chelsa"
+      ],
+      "coordDecimals": 2,
+      "grading": {
+        "mode": "none"
+      },
+      "description": "年降水近似分区：只按 CHELSA 1981–2010 年降水 800/400/200 毫米阈值划分，不是教材按降水量与蒸发量对比确定的干湿分类；只作示意，不判分。"
+    },
+    {
+      "id": "boundary-lines",
+      "label": "地理界线",
+      "extent": "line",
+      "geometry": [
+        "LineString",
+        null
+      ],
+      "visual": "line",
+      "derivation": "schematic",
+      "sources": [
+        "jiangshan"
+      ],
+      "coordDecimals": 2,
+      "precisionKm": 200,
+      "grading": {
+        "mode": "none"
+      },
+      "description": "教材界线没有可靠原始形状：按山脉代表点连成示意折线或引用既有要素，只作示意，不作判分。"
+    },
+    {
+      "id": "crop-facts",
+      "label": "农作物分省事实",
+      "extent": "none",
+      "geometry": [
+        null
+      ],
+      "visual": "province-highlight",
+      "derivation": "reference",
+      "sources": [
+        "nbs",
+        "basemap"
+      ],
+      "coordDecimals": 0,
+      "precisionKm": 0,
+      "grading": {
+        "mode": "none"
+      },
+      "description": "国家统计局分省产量公告摘录；以既有省界高亮作辅助示意，不代表省内分布。"
+    }
+  ],
+  "sources": {
+    "naturalearth": {
+      "title": "Natural Earth 1:10m physical labels and 1:50m land",
+      "publisher": "Natural Earth (naturalearthdata.com)",
+      "version": "v5.1.2 (git tag v5.1.2 of nvkelso/natural-earth-vector)",
+      "homepage": "https://www.naturalearthdata.com/",
+      "files": [
+        "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_geography_regions_polys.geojson",
+        "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_geography_marine_polys.geojson",
+        "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_geography_regions_elevation_points.geojson",
+        "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_land.geojson"
+      ],
+      "license": {
+        "spdx": "LicenseRef-PublicDomain",
+        "url": "https://www.naturalearthdata.com/about/terms-of-use/",
+        "terms": "All versions of Natural Earth raster + vector map data found on this website are in the public domain."
+      },
+      "attribution": "Made with Natural Earth.",
+      "verifiedAt": "2026-12-09",
+      "modifications": "Selected features simplified (0.02°) and snapped to 0.01°, Chinese names written by this project; the 1:50m land polygons only mask the CHELSA-derived layers."
+    },
+    "chelsa": {
+      "title": "CHELSA V2.1 climatologies 1981–2010",
+      "publisher": "Swiss Federal Research Institute WSL",
+      "version": "2.1",
+      "homepage": "https://doi.org/10.16904/envidat.228.v2.1",
+      "files": [
+        "https://zhc-c.s3.cloud.switch.ch/chelsa02/chelsa/global/bioclim/bio12/1981-2010/CHELSA_bio12_1981-2010_V.2.1.tif",
+        "https://zhc-c.s3.cloud.switch.ch/chelsa02/chelsa/global/climatologies/tas/1981-2010/CHELSA_tas_01_1981-2010_V.2.1.tif"
+      ],
+      "license": {
+        "spdx": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "terms": "EnviDat package chelsa-climatologies: license_id CC0-1.0 (Creative Commons Zero - No Rights Reserved)."
+      },
+      "attribution": "Karger, D.N. et al. (2021) Climatologies at high resolution for the earth's land surface areas, Version 2.1. EnviDat. https://doi.org/10.16904/envidat.228.v2.1",
+      "verifiedAt": "2026-12-09",
+      "modifications": "Overview level 3 (1/15°) of bio12 and tas_01 over buildBbox, NaN-aware Gaussian smoothing, contouring and thresholding, masked to Natural Earth land; no raster values are published."
+    },
+    "wikidata": {
+      "title": "Wikidata entities (labels, coordinates P625, elevation P2044, mouth P403)",
+      "publisher": "Wikimedia Foundation",
+      "version": "entity revisions recorded per item in data/study-geo/extracts/wikidata.json",
+      "homepage": "https://www.wikidata.org/",
+      "files": [
+        "https://www.wikidata.org/w/api.php?action=wbgetentities"
+      ],
+      "license": {
+        "spdx": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "terms": "All structured data in the main, property and lexeme namespaces is available under the Creative Commons CC0 License."
+      },
+      "attribution": "Wikidata (CC0).",
+      "verifiedAt": "2026-12-09"
+    },
+    "basemap": {
+      "title": "Jiangshan atlas basemap (js/china_geo_data.js: HYDRO_DATA rivers, PROVINCE_OUTLINES codes)",
+      "publisher": "this repository",
+      "version": "referenced by content fingerprint; no geometry copied",
+      "homepage": "js/china_geo_data.js",
+      "files": [
+        "js/china_geo_data.js"
+      ],
+      "license": {
+        "spdx": "LicenseRef-Repository",
+        "url": "README.md#data-sources--license",
+        "terms": "Referenced only: river segments by fingerprint, provinces by code. Rivers are public-domain data; province outlines stay under DataV GeoAtlas terms and are never copied into study-geo."
+      },
+      "attribution": "江山时序 Jiangshan Atlas basemap.",
+      "verifiedAt": "2026-12-09",
+      "modifications": "Referenced only: river segments by index and content fingerprint, provinces by code; no geometry is copied."
+    },
+    "nbs": {
+      "title": "国家统计局 2025 年粮食、夏粮、早稻、棉花产量公告（分省表）",
+      "publisher": "国家统计局 National Bureau of Statistics of China",
+      "version": "2025 announcements (pages hashed in data/study-geo/extracts/nbs.json)",
+      "homepage": "https://www.stats.gov.cn/",
+      "files": [
+        "https://www.stats.gov.cn/sj/zxfb/202512/t20251212_1962049.html",
+        "https://www.stats.gov.cn/sj/zxfb/202507/t20250710_1960379.html",
+        "https://www.stats.gov.cn/sj/zxfb/202508/t20250822_1960862.html",
+        "https://www.stats.gov.cn/sj/zxfb/202512/t20251226_1962156.html"
+      ],
+      "license": {
+        "spdx": "LicenseRef-NBS-Terms",
+        "url": "https://www.stats.gov.cn/wzgl/202302/t20230217_1912857.html",
+        "terms": "服务条款：欢迎转载或引用，须在显著位置注明引自国家统计局网站并标明 www.stats.gov.cn；以新闻性或资料性公共免费信息为目的；不得曲解原意；不得擅自同意他人继续转载、引用。不是开放许可，不随本仓库 GPL-3.0 再许可。"
+      },
+      "attribution": "数据引自国家统计局网站 www.stats.gov.cn",
+      "verifiedAt": "2026-12-09",
+      "modifications": "包内只有本项目改写的“产量居前几位省份”文字和省级行政区代码，不收录公告数值、表格或原文；extracts/nbs.json 只记排序结果和表格内容的 SHA-256。"
+    },
+    "jiangshan": {
+      "title": "江山时序 study-geo 示意构造",
+      "publisher": "this repository",
+      "version": "data/study-geo/curation.json",
+      "homepage": "data/study-geo/README.md",
+      "files": [
+        "data/study-geo/curation.json"
+      ],
+      "license": {
+        "spdx": "GPL-3.0",
+        "url": "LICENSE",
+        "terms": "Schematic lines and wording written by this project; repository license."
+      },
+      "attribution": "江山时序 Jiangshan Atlas (https://github.com/DeanChensj/jiangshan-map)",
+      "verifiedAt": "2026-12-09"
+    }
+  },
+  "terrainRegions": [
+    {
+      "id": "qingzang-gaoyuan",
+      "ne": 1159104345,
+      "zh": "青藏高原",
+      "kind": "plateau"
+    },
+    {
+      "id": "menggu-gaoyuan",
+      "ne": 1159104229,
+      "zh": "蒙古高原",
+      "aliases": [
+        "内蒙古高原"
+      ],
+      "kind": "plateau",
+      "note": "我国境内部分即内蒙古高原；裁剪沿用站点既有边界显示。"
+    },
+    {
+      "id": "huangtu-gaoyuan",
+      "ne": 1159103717,
+      "zh": "黄土高原",
+      "kind": "plateau"
+    },
+    {
+      "id": "yungui-gaoyuan",
+      "ne": 1159104027,
+      "zh": "云贵高原",
+      "kind": "plateau"
+    },
+    {
+      "id": "talimu-pendi",
+      "ne": 1159104093,
+      "zh": "塔里木盆地",
+      "kind": "basin"
+    },
+    {
+      "id": "zhungeer-pendi",
+      "ne": 1730072989,
+      "zh": "准噶尔盆地",
+      "kind": "basin"
+    },
+    {
+      "id": "chaidamu-pendi",
+      "ne": 1159103721,
+      "zh": "柴达木盆地",
+      "kind": "basin"
+    },
+    {
+      "id": "sichuan-pendi",
+      "ne": 1159104091,
+      "zh": "四川盆地",
+      "kind": "basin"
+    },
+    {
+      "id": "dongbei-pingyuan",
+      "ne": 1159104203,
+      "zh": "东北平原",
+      "kind": "plain"
+    },
+    {
+      "id": "huabei-pingyuan",
+      "ne": 1159104313,
+      "zh": "华北平原",
+      "kind": "plain"
+    },
+    {
+      "id": "takelamagan-shamo",
+      "ne": 1159103651,
+      "zh": "塔克拉玛干沙漠",
+      "kind": "desert"
+    },
+    {
+      "id": "maowusu-shadi",
+      "ne": 1159103649,
+      "zh": "毛乌素沙地",
+      "kind": "desert"
+    },
+    {
+      "id": "hexi-zoulang",
+      "ne": 1159103735,
+      "zh": "河西走廊",
+      "kind": "corridor"
+    },
+    {
+      "id": "shandong-bandao",
+      "ne": 1159104017,
+      "zh": "山东半岛",
+      "kind": "peninsula"
+    },
+    {
+      "id": "liaodong-bandao",
+      "ne": 1159103677,
+      "zh": "辽东半岛",
+      "kind": "peninsula"
+    },
+    {
+      "id": "leizhou-bandao",
+      "ne": 1159103681,
+      "zh": "雷州半岛",
+      "kind": "peninsula"
+    },
+    {
+      "id": "hainan-dao",
+      "ne": 1159103373,
+      "zh": "海南岛",
+      "kind": "island"
+    },
+    {
+      "id": "taiwan-dao",
+      "ne": 1159103793,
+      "zh": "台湾岛",
+      "kind": "island"
+    },
+    {
+      "id": "changjiang-sanxia",
+      "ne": 1159103743,
+      "zh": "长江三峡",
+      "kind": "gorge"
+    },
+    {
+      "id": "yaluzangbu-daxiagu",
+      "ne": 1159103747,
+      "zh": "雅鲁藏布大峡谷",
+      "kind": "gorge"
+    }
+  ],
+  "mountainRanges": [
+    {
+      "id": "tianshan",
+      "zh": "天山",
+      "ne": 1159104299,
+      "wikidata": "Q5474"
+    },
+    {
+      "id": "kunlunshan",
+      "zh": "昆仑山",
+      "ne": 1159104187,
+      "wikidata": "Q187871"
+    },
+    {
+      "id": "qilianshan",
+      "zh": "祁连山",
+      "ne": 1159103903,
+      "wikidata": "Q1072879"
+    },
+    {
+      "id": "altunshan",
+      "zh": "阿尔金山",
+      "ne": 1159103927,
+      "wikidata": "Q682334"
+    },
+    {
+      "id": "qinling",
+      "zh": "秦岭",
+      "ne": 1159103573,
+      "wikidata": "Q863798"
+    },
+    {
+      "id": "daxinganling",
+      "zh": "大兴安岭",
+      "ne": 1159104171,
+      "wikidata": "Q293713"
+    },
+    {
+      "id": "xiaoxinganling",
+      "zh": "小兴安岭",
+      "ne": 1159103895,
+      "wikidata": "Q404600"
+    },
+    {
+      "id": "changbaishan",
+      "zh": "长白山",
+      "wikidata": "Q512139"
+    },
+    {
+      "id": "yinshan",
+      "zh": "阴山",
+      "ne": 1730072653,
+      "wikidata": "Q1152132"
+    },
+    {
+      "id": "yanshan",
+      "zh": "燕山",
+      "wikidata": "Q1330555"
+    },
+    {
+      "id": "dabashan",
+      "zh": "大巴山",
+      "wikidata": "Q1156502"
+    },
+    {
+      "id": "hengduanshan",
+      "zh": "横断山",
+      "wikidata": "Q172351"
+    },
+    {
+      "id": "minshan",
+      "zh": "岷山",
+      "wikidata": "Q728955"
+    },
+    {
+      "id": "qionglaishan",
+      "zh": "邛崃山",
+      "wikidata": "Q252882"
+    },
+    {
+      "id": "tanggulashan",
+      "zh": "唐古拉山",
+      "wikidata": "Q620820"
+    },
+    {
+      "id": "gangdisi-nianqingtanggula",
+      "zh": "冈底斯山—念青唐古拉山",
+      "wikidata": "Q593003",
+      "note": "冈底斯山与念青唐古拉山合称（Wikidata Transhimalaya），无开放多边形，仅代表点。"
+    },
+    {
+      "id": "bayankalashan",
+      "zh": "巴颜喀拉山",
+      "wikidata": "Q619687"
+    },
+    {
+      "id": "nanling",
+      "zh": "南岭",
+      "ne": 1159103913,
+      "wikidata": "Q1195285"
+    },
+    {
+      "id": "wuyishan",
+      "zh": "武夷山",
+      "ne": 1159103921,
+      "wikidata": "Q207692"
+    },
+    {
+      "id": "luoxiaoshan",
+      "zh": "罗霄山",
+      "wikidata": "Q1156920"
+    },
+    {
+      "id": "ximalayashan",
+      "zh": "喜马拉雅山",
+      "ne": 1159104307,
+      "wikidata": "Q5451"
+    },
+    {
+      "id": "kalakunlunshan",
+      "zh": "喀喇昆仑山",
+      "ne": 1159104185,
+      "wikidata": "Q5469"
+    },
+    {
+      "id": "taihangshan",
+      "zh": "太行山",
+      "ne": 1159103569,
+      "wikidata": "Q284226"
+    },
+    {
+      "id": "lvliangshan",
+      "zh": "吕梁山",
+      "ne": 1159103571,
+      "wikidata": "Q1538623"
+    },
+    {
+      "id": "dabieshan",
+      "zh": "大别山",
+      "ne": 1159103911,
+      "wikidata": "Q1156557"
+    },
+    {
+      "id": "daloushan",
+      "zh": "大娄山",
+      "ne": 1159103575,
+      "wikidata": "Q1158071"
+    },
+    {
+      "id": "aertaishan",
+      "zh": "阿尔泰山",
+      "ne": 1159104169,
+      "wikidata": "Q5955"
+    },
+    {
+      "id": "helanshan",
+      "zh": "贺兰山",
+      "wikidata": "Q13770"
+    },
+    {
+      "id": "wushan",
+      "zh": "巫山",
+      "wikidata": "Q28798875"
+    },
+    {
+      "id": "xuefengshan",
+      "zh": "雪峰山",
+      "wikidata": "Q1802424"
+    },
+    {
+      "id": "liupanshan",
+      "zh": "六盘山",
+      "wikidata": "Q841991"
+    },
+    {
+      "id": "wulingshan",
+      "zh": "武陵山",
+      "wikidata": "Q29295797"
+    },
+    {
+      "id": "taiwan-shanmai",
+      "zh": "台湾山脉（中央山脉）",
+      "wikidata": "Q710305"
+    }
+  ],
+  "peaks": [
+    {
+      "id": "zhumulangma",
+      "wikidata": "Q513",
+      "zh": "珠穆朗玛峰"
+    },
+    {
+      "id": "qiaogeli",
+      "wikidata": "Q43512",
+      "zh": "乔戈里峰"
+    },
+    {
+      "id": "gongga",
+      "wikidata": "Q1537157",
+      "zh": "贡嘎山"
+    },
+    {
+      "id": "nanjiabawa",
+      "wikidata": "Q1050238",
+      "zh": "南迦巴瓦峰"
+    },
+    {
+      "id": "gangrenboqi",
+      "wikidata": "Q229107",
+      "zh": "冈仁波齐峰"
+    },
+    {
+      "id": "mushitage",
+      "wikidata": "Q630579",
+      "zh": "慕士塔格峰"
+    },
+    {
+      "id": "gonggeer",
+      "wikidata": "Q646398",
+      "zh": "公格尔峰"
+    },
+    {
+      "id": "tuomuer",
+      "wikidata": "Q332762",
+      "zh": "托木尔峰"
+    },
+    {
+      "id": "bogeda",
+      "wikidata": "Q1037396",
+      "zh": "博格达峰"
+    },
+    {
+      "id": "animaqing",
+      "wikidata": "Q277661",
+      "zh": "阿尼玛卿山"
+    },
+    {
+      "id": "kawagebo",
+      "wikidata": "Q621247",
+      "zh": "卡瓦格博峰（梅里雪山）"
+    },
+    {
+      "id": "yushan",
+      "wikidata": "Q500275",
+      "zh": "玉山"
+    },
+    {
+      "id": "taibaishan",
+      "wikidata": "Q6924020",
+      "zh": "太白山"
+    },
+    {
+      "id": "taishan",
+      "wikidata": "Q216059",
+      "zh": "泰山",
+      "group": "五岳·东岳"
+    },
+    {
+      "id": "huashan",
+      "wikidata": "Q112568",
+      "zh": "华山",
+      "group": "五岳·西岳"
+    },
+    {
+      "id": "hengshan-nanyue",
+      "wikidata": "Q644965",
+      "zh": "衡山",
+      "group": "五岳·南岳"
+    },
+    {
+      "id": "hengshan-beiyue",
+      "wikidata": "Q1323539",
+      "zh": "恒山",
+      "group": "五岳·北岳"
+    },
+    {
+      "id": "songshan",
+      "wikidata": "Q1140980",
+      "zh": "嵩山",
+      "group": "五岳·中岳"
+    },
+    {
+      "id": "huangshan",
+      "wikidata": "Q36034",
+      "zh": "黄山"
+    },
+    {
+      "id": "lushan",
+      "wikidata": "Q622616",
+      "zh": "庐山"
+    },
+    {
+      "id": "emeishan",
+      "wikidata": "Q134927",
+      "zh": "峨眉山",
+      "group": "佛教四大名山"
+    },
+    {
+      "id": "wutaishan",
+      "wikidata": "Q120314",
+      "zh": "五台山",
+      "group": "佛教四大名山"
+    },
+    {
+      "id": "jiuhuashan",
+      "wikidata": "Q1154854",
+      "zh": "九华山",
+      "group": "佛教四大名山"
+    },
+    {
+      "id": "putuoshan",
+      "wikidata": "Q716232",
+      "zh": "普陀山",
+      "group": "佛教四大名山"
+    },
+    {
+      "id": "wudangshan",
+      "wikidata": "Q4034",
+      "zh": "武当山"
+    }
+  ],
+  "seas": [
+    {
+      "id": "bohai",
+      "ne": 1159117171,
+      "zh": "渤海"
+    },
+    {
+      "id": "huanghai",
+      "ne": 1159115999,
+      "zh": "黄海"
+    },
+    {
+      "id": "donghai",
+      "ne": 1159116027,
+      "zh": "东海"
+    },
+    {
+      "id": "nanhai",
+      "ne": 1159115273,
+      "zh": "南海"
+    },
+    {
+      "id": "taiwan-haixia",
+      "ne": 1159116947,
+      "zh": "台湾海峡"
+    },
+    {
+      "id": "qiongzhou-haixia",
+      "ne": 1159118261,
+      "zh": "琼州海峡"
+    },
+    {
+      "id": "beibuwan",
+      "ne": 1159116787,
+      "zh": "北部湾"
+    },
+    {
+      "id": "hangzhouwan",
+      "ne": 1159118783,
+      "zh": "杭州湾"
+    }
+  ],
+  "rivers": [
+    {
+      "id": "huanghe",
+      "wikidata": "Q7355",
+      "zh": "黄河",
+      "outflow": "sea",
+      "receives": "seas:bohai",
+      "hydro": [
+        {
+          "name": "Huang",
+          "rank": 1
+        },
+        {
+          "name": "Huang",
+          "rank": 1,
+          "appear": 1855
+        }
+      ]
+    },
+    {
+      "id": "changjiang",
+      "wikidata": "Q5413",
+      "zh": "长江",
+      "outflow": "sea",
+      "receives": "seas:donghai",
+      "hydro": [
+        {
+          "name": "Tuotuo"
+        },
+        {
+          "name": "Tongtian"
+        },
+        {
+          "name": "Jinsha"
+        },
+        {
+          "name": "Chang Jiang"
+        },
+        {
+          "name": "Yangtze"
+        },
+        {
+          "name": "Yangtze Estuary"
+        }
+      ]
+    },
+    {
+      "id": "zhujiang",
+      "wikidata": "Q201463",
+      "zh": "珠江（西江干流及北江、东江）",
+      "outflow": "sea",
+      "receives": "seas:nanhai",
+      "hydro": [
+        {
+          "name": "Nanpan"
+        },
+        {
+          "name": "Hongshui"
+        },
+        {
+          "name": "Xun"
+        },
+        {
+          "name": "Xi"
+        },
+        {
+          "name": "Bei",
+          "within": [
+            110,
+            21,
+            116,
+            26
+          ]
+        },
+        {
+          "name": "Dong",
+          "within": [
+            110,
+            21,
+            116,
+            26
+          ]
+        }
+      ]
+    },
+    {
+      "id": "huaihe",
+      "wikidata": "Q213576",
+      "zh": "淮河",
+      "outflow": "river",
+      "receives": "rivers:changjiang",
+      "hydro": [
+        {
+          "name": "Huai",
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "id": "haihe",
+      "wikidata": "Q501253",
+      "zh": "海河",
+      "outflow": "sea",
+      "receives": "seas:bohai",
+      "hydro": [
+        {
+          "name": "Hai",
+          "appear": 1855
+        }
+      ]
+    },
+    {
+      "id": "liaohe",
+      "wikidata": "Q559661",
+      "zh": "辽河",
+      "outflow": "sea",
+      "receives": "seas:bohai",
+      "hydro": [
+        {
+          "name": "Liao"
+        }
+      ]
+    },
+    {
+      "id": "songhuajiang",
+      "wikidata": "Q210326",
+      "zh": "松花江",
+      "outflow": "river",
+      "receives": "rivers:heilongjiang",
+      "hydro": [
+        {
+          "name": "Songhua"
+        }
+      ]
+    },
+    {
+      "id": "qiantangjiang",
+      "wikidata": "Q19751",
+      "zh": "钱塘江",
+      "outflow": "sea",
+      "receives": "seas:hangzhouwan",
+      "hydro": [
+        {
+          "name": "Fuchun"
+        }
+      ]
+    },
+    {
+      "id": "minjiang-fujian",
+      "wikidata": "Q976458",
+      "zh": "闽江",
+      "outflow": "sea",
+      "receives": "seas:donghai",
+      "hydro": [
+        {
+          "name": "Min",
+          "within": [
+            116,
+            25,
+            120,
+            28.5
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heilongjiang",
+      "wikidata": "Q6862",
+      "zh": "黑龙江",
+      "outflow": "transboundary",
+      "hydro": [
+        {
+          "name": "Heilong Jiang"
+        },
+        {
+          "name": "Amur"
+        }
+      ]
+    },
+    {
+      "id": "lancangjiang",
+      "wikidata": "Q41179",
+      "zh": "澜沧江—湄公河",
+      "outflow": "transboundary",
+      "hydro": [
+        {
+          "name": "Lancang"
+        },
+        {
+          "name": "Mekong"
+        }
+      ]
+    },
+    {
+      "id": "nujiang",
+      "wikidata": "Q26422",
+      "zh": "怒江—萨尔温江",
+      "outflow": "transboundary",
+      "hydro": [
+        {
+          "name": "Nu"
+        },
+        {
+          "name": "Salween"
+        }
+      ]
+    },
+    {
+      "id": "yaluzangbujiang",
+      "wikidata": "Q3244259",
+      "zh": "雅鲁藏布江",
+      "outflow": "transboundary",
+      "hydro": [
+        {
+          "name": "Yarlung"
+        }
+      ]
+    },
+    {
+      "id": "eerqisihe",
+      "wikidata": "Q128102",
+      "zh": "额尔齐斯河",
+      "outflow": "transboundary",
+      "hydro": [
+        {
+          "name": "Ertix"
+        }
+      ]
+    },
+    {
+      "id": "talimuhe",
+      "wikidata": "Q237901",
+      "zh": "塔里木河",
+      "outflow": "endorheic",
+      "hydro": [
+        {
+          "name": "Tarim"
+        }
+      ]
+    }
+  ],
+  "climate": {
+    "grid": {
+      "overviewLevel": 3,
+      "smoothSigmaPx": 2.5,
+      "minLineLengthDeg": 3,
+      "minPolygonAreaDeg2": 1.0,
+      "simplifyDeg": 0.05
+    },
+    "sanity": [
+      {
+        "var": "bio12",
+        "lon": 116.4,
+        "lat": 39.9,
+        "min": 400,
+        "max": 800,
+        "place": "北京"
+      },
+      {
+        "var": "bio12",
+        "lon": 113.3,
+        "lat": 23.1,
+        "min": 1500,
+        "max": 2600,
+        "place": "广州"
+      },
+      {
+        "var": "tas01",
+        "lon": 116.4,
+        "lat": 39.9,
+        "min": -8,
+        "max": 0,
+        "place": "北京"
+      },
+      {
+        "var": "tas01",
+        "lon": 113.3,
+        "lat": 23.1,
+        "min": 10,
+        "max": 17,
+        "place": "广州"
+      }
+    ],
+    "isolines": [
+      {
+        "id": "isohyet-800",
+        "var": "bio12",
+        "level": 800,
+        "zh": "800毫米年等降水量线",
+        "textbookNote": "大致与秦岭—淮河一线相当，湿润区与半湿润区分界。"
+      },
+      {
+        "id": "isohyet-400",
+        "var": "bio12",
+        "level": 400,
+        "zh": "400毫米年等降水量线",
+        "textbookNote": "半湿润区与半干旱区分界，与季风区—非季风区界线、农牧交错带大体相近。"
+      },
+      {
+        "id": "isohyet-200",
+        "var": "bio12",
+        "level": 200,
+        "zh": "200毫米年等降水量线",
+        "textbookNote": "半干旱区与干旱区分界。"
+      },
+      {
+        "id": "isotherm-jan-0",
+        "var": "tas01",
+        "level": 0,
+        "zh": "1月0℃等温线",
+        "textbookNote": "东段大致沿秦岭—淮河一线。"
+      }
+    ],
+    "moistureZones": [
+      {
+        "id": "shirun",
+        "zh": "湿润区",
+        "min": 800,
+        "max": null
+      },
+      {
+        "id": "banshirun",
+        "zh": "半湿润区",
+        "min": 400,
+        "max": 800
+      },
+      {
+        "id": "bangan",
+        "zh": "半干旱区",
+        "min": 200,
+        "max": 400
+      },
+      {
+        "id": "ganhan",
+        "zh": "干旱区",
+        "min": null,
+        "max": 200
+      }
+    ]
+  },
+  "lines": [
+    {
+      "id": "qinling-huaihe",
+      "zh": "秦岭—淮河一线",
+      "derivation": "reference",
+      "refs": [
+        "mountain-ranges:qinling",
+        "rivers:huaihe"
+      ],
+      "method": "无独立几何；由前端高亮所引用的秦岭山脉面与淮河河段表示。",
+      "precisionKm": 50
+    },
+    {
+      "id": "jieti-1-2",
+      "zh": "第一、二级阶梯界线",
+      "derivation": "schematic",
+      "anchors": [
+        [
+          "mountain-ranges:kunlunshan",
+          "west"
+        ],
+        [
+          "mountain-ranges:kunlunshan",
+          "center"
+        ],
+        [
+          "mountain-ranges:qilianshan",
+          "center"
+        ],
+        [
+          "mountain-ranges:qilianshan",
+          "east"
+        ],
+        [
+          "mountain-ranges:hengduanshan",
+          "center"
+        ]
+      ],
+      "method": "按教材表述“昆仑山—祁连山—横断山”依次连接各山脉代表点（center=多边形内代表点或点要素本身；east/west/north/south=多边形该方向极值顶点）的折线，经纬度直线段。横断山仅有代表点，东缘走向只是近似。",
+      "precisionKm": 200
+    },
+    {
+      "id": "jieti-2-3",
+      "zh": "第二、三级阶梯界线",
+      "derivation": "schematic",
+      "anchors": [
+        [
+          "mountain-ranges:daxinganling",
+          "north"
+        ],
+        [
+          "mountain-ranges:daxinganling",
+          "south"
+        ],
+        [
+          "mountain-ranges:taihangshan",
+          "north"
+        ],
+        [
+          "mountain-ranges:taihangshan",
+          "south"
+        ],
+        [
+          "mountain-ranges:wushan",
+          "center"
+        ],
+        [
+          "mountain-ranges:xuefengshan",
+          "center"
+        ]
+      ],
+      "method": "按教材表述“大兴安岭—太行山—巫山—雪峰山”依次连接各山脉代表点（center=多边形内代表点或点要素本身；east/west/north/south=多边形该方向极值顶点；点要素各方向即其本身）的折线，经纬度直线段。",
+      "precisionKm": 150
+    },
+    {
+      "id": "jifengqu",
+      "zh": "季风区与非季风区界线",
+      "derivation": "schematic",
+      "anchors": [
+        [
+          "mountain-ranges:daxinganling",
+          "north"
+        ],
+        [
+          "mountain-ranges:daxinganling",
+          "south"
+        ],
+        [
+          "mountain-ranges:yinshan",
+          "center"
+        ],
+        [
+          "mountain-ranges:helanshan",
+          "center"
+        ],
+        [
+          "mountain-ranges:bayankalashan",
+          "center"
+        ],
+        [
+          "mountain-ranges:gangdisi-nianqingtanggula",
+          "west"
+        ]
+      ],
+      "method": "按教材表述“大兴安岭—阴山—贺兰山—巴颜喀拉山—冈底斯山”依次连接各山脉代表点（center=多边形内代表点或点要素本身；east/west/north/south=多边形该方向极值顶点；点要素各方向即其本身）的折线，经纬度直线段。",
+      "precisionKm": 200
+    },
+    {
+      "id": "hu-huanyong",
+      "zh": "黑河—腾冲线（胡焕庸线）",
+      "derivation": "schematic",
+      "points": [
+        {
+          "wikidata": "Q349983",
+          "zh": "黑河市"
+        },
+        {
+          "wikidata": "Q1355705",
+          "zh": "腾冲市"
+        }
+      ],
+      "method": "连接黑河市与腾冲市 Wikidata 坐标的经纬度直线段；原定义为地图上的直线，形状随投影而异。",
+      "precisionKm": 50
+    }
+  ],
+  "crops": [
+    {
+      "id": "grain-2025",
+      "zh": "粮食",
+      "year": 2025,
+      "page": "https://www.stats.gov.cn/sj/zxfb/202512/t20251212_1962049.html",
+      "table": "表2 2025年全国及各省（区、市）粮食产量",
+      "tableIndex": 1,
+      "column": "总产量",
+      "unit": "万吨",
+      "top": 5
+    },
+    {
+      "id": "summer-grain-2025",
+      "zh": "夏粮",
+      "year": 2025,
+      "page": "https://www.stats.gov.cn/sj/zxfb/202507/t20250710_1960379.html",
+      "table": "2025年全国及各省（区、市）夏粮产量",
+      "tableIndex": 0,
+      "column": "总产量",
+      "unit": "万吨",
+      "top": 5,
+      "caveat": "公告注明甘肃、宁夏、新疆为预产数。"
+    },
+    {
+      "id": "early-rice-2025",
+      "zh": "早稻",
+      "year": 2025,
+      "page": "https://www.stats.gov.cn/sj/zxfb/202508/t20250822_1960862.html",
+      "table": "2025年全国及各省（区、市）早稻产量",
+      "tableIndex": 0,
+      "column": "总产量",
+      "unit": "万吨",
+      "top": 5
+    },
+    {
+      "id": "cotton-2025",
+      "zh": "棉花",
+      "year": 2025,
+      "page": "https://www.stats.gov.cn/sj/zxfb/202512/t20251226_1962156.html",
+      "table": "2025年全国及各省（区、市）棉花产量",
+      "tableIndex": 0,
+      "column": "总产量",
+      "unit": "万吨",
+      "top": 3
+    }
+  ]
+}

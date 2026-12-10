@@ -1,0 +1,2223 @@
+[
+  {
+    "id": "geo-001",
+    "module": "geo",
+    "type": "choice",
+    "stem": "“三江入粤，八门出海。”珠江八大口门中，位置最东的一门是（ ）",
+    "options": [
+      { "key": "A", "text": "崖门" },
+      { "key": "B", "text": "蕉门" },
+      { "key": "C", "text": "虎门" },
+      { "key": "D", "text": "磨刀门" }
+    ],
+    "answer": "C",
+    "explanation": "广东省林业局的介绍里，八门沿珠江三角洲海岸自东向西排开，最东一门是虎门，最西一门是崖门；东边四门的水先汇入伶仃洋再入南海。虎门水道夹在广州南沙大角山与东莞沙角之间，东江的水全部从这里出海，西江、北江也有一部分经此入海。",
+    "trap": "“最大”有两种说法：广东省林业局称虎门是八门中最大的口门，而按年径流量计，排第一的是偏西的磨刀门（约占珠江入海径流的28%）。另外，清代晚期只有六个口门，洪奇门、鸡啼门是后来才形成的。",
+    "examPoint": "地理/水文/河口与三角洲",
+    "difficulty": 2,
+    "map": {
+      "focus": { "center": [113.4, 22.45], "zoom": 6 },
+      "highlight": [
+        { "kind": "label", "ref": "珠江", "when": "before" },
+        { "kind": "point", "coord": [113.598, 22.793], "label": "虎门（水道）", "role": "answer" },
+        { "kind": "milestone", "ref": "qing:1839", "role": "context", "label": "虎门销烟（1839年）" },
+        { "kind": "gazetteer", "ref": "零丁洋", "role": "context", "label": "伶仃洋" }
+      ]
+    },
+    "sources": [
+      {
+        "kind": "official",
+        "title": "广东省林业局《岭南绿韵⑧丨八门出海：海对羊城阔，江出八门宽》（2024-09-09，来源广州日报）",
+        "loc": "检索“八门即虎门”“最东是虎门”",
+        "url": "https://lyj.gd.gov.cn/gab/lysw/content/post_4492016.html",
+        "note": "列出八门及东西顺序，虎门居东、崖门居西；虎门水道位于大角山与沙角之间，为最大口门、纳全部东江水；清末六门出海",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "media",
+        "title": "科普中国《珠江八门夺海，是哪八门？》（2022-09-20）",
+        "loc": "检索“居八门之首”“鸡啼门原非珠江八”",
+        "url": "https://cloud.kepuchina.cn/newSearch/imgText?id=6971487728514453504",
+        "note": "各口门年径流量占比，磨刀门最大约占28%；说明鸡啼门原不在八门之列",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "encyclopedia",
+        "title": "Wikipedia: Humen Strait",
+        "loc": "检索“22.7933°”",
+        "url": "https://en.wikipedia.org/wiki/Humen_Strait",
+        "note": "虎门水道代表点坐标（地图点位）",
+        "checked": "2026-12-10"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "geo-002",
+    "module": "geo",
+    "type": "choice",
+    "stem": "黄河现行河道的入海口位于（ ）",
+    "options": [
+      { "key": "A", "text": "江苏省盐城市" },
+      { "key": "B", "text": "山东省东营市垦利区" },
+      { "key": "C", "text": "天津市滨海新区" },
+      { "key": "D", "text": "河北省沧州市" }
+    ],
+    "answer": "B",
+    "explanation": "黄河源出巴颜喀拉山北麓的约古宗列盆地，干流经过9个省区，最后在山东东营市垦利区流入渤海。它改由今山东境内入海，是从清咸丰五年（1855）兰阳铜瓦厢决口、夺大清河入海开始的。",
+    "trap": "选A是把黄河历史上夺淮河入黄海的旧道当成了现状（地图上的“夺淮故道”标注只显示到1855年）；今天黄河流入的是渤海，不是黄海。",
+    "examPoint": "地理/水文/河口与三角洲",
+    "difficulty": 1,
+    "map": {
+      "focus": { "center": [117.5, 36.8], "zoom": 3 },
+      "highlight": [
+        { "kind": "label", "ref": "黄河", "when": "before" },
+        { "kind": "point", "coord": [119.162, 37.763], "label": "黄河口（东营垦利）", "role": "answer" },
+        { "kind": "milestone", "ref": "qing:1855", "role": "context", "label": "兰阳铜瓦厢决口改道（1855年）" },
+        { "kind": "settlement", "ref": "prc:东营", "role": "context" }
+      ]
+    },
+    "sources": [
+      {
+        "kind": "official",
+        "title": "宁夏回族自治区水利厅《黄河》（2021-12-01）",
+        "loc": "检索“黄河全长5464”“巴颜喀拉山北麓的”",
+        "url": "https://slt.nx.gov.cn/xxgk_281/fdzdgknr/slkp/jhzl/202112/t20211201_3176821.html",
+        "note": "宁夏水利厅介绍黄河：源头在约古宗列盆地，干流经9省区，在垦利区入渤海",
+        "checked": "2026-12-10"
+      },
+      {
+        "w": "qingshigao",
+        "loc": "卷126 河渠志一 黄河 咸丰五年六月；检索“決蘭陽銅瓦廂”“穿運注大清河入海”",
+        "url": "https://zh.wikisource.org/wiki/清史稿/卷126",
+        "note": "咸丰五年黄河在兰阳铜瓦厢决口，改道经大清河入海",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "encyclopedia",
+        "title": "Wikipedia: Yellow River（Mouth 栏）",
+        "loc": "检索“37.763°N”",
+        "url": "https://en.wikipedia.org/wiki/Yellow_River",
+        "note": "河口示意坐标；与其他来源相差约15公里",
+        "checked": "2026-12-10"
+      }
+    ],
+    "verified": true,
+    "verifyNote": "河口随淤积不断外延，不同来源给出的坐标相差约15公里；这道题是选择题，坐标只用于示意。"
+  },
+  {
+    "id": "geo-003",
+    "module": "geo",
+    "type": "match",
+    "stem": "将下列地理分界线与它的主要地理意义一一对应。",
+    "options": {
+      "left": [
+        { "key": "L1", "text": "秦岭—淮河一线" },
+        { "key": "L2", "text": "大兴安岭—阴山—贺兰山—巴颜喀拉山—冈底斯山一线" },
+        { "key": "L3", "text": "大兴安岭—太行山—巫山—雪峰山一线" },
+        { "key": "L4", "text": "昆仑山—祁连山—横断山一线" }
+      ],
+      "right": [
+        { "key": "R1", "text": "地势第一、二级阶梯分界" },
+        { "key": "R2", "text": "季风区与非季风区分界" },
+        { "key": "R3", "text": "大致与1月0℃等温线、800毫米年等降水量线一致，亚热带与暖温带分界" },
+        { "key": "R4", "text": "地势第二、三级阶梯分界" }
+      ]
+    },
+    "answer": { "L1": "R3", "L2": "R2", "L3": "R4", "L4": "R1" },
+    "explanation": "秦岭—淮河一线大致与1月0℃等温线、800毫米年降水量线吻合，是亚热带与暖温带、湿润区与半湿润区的分界。季风区与非季风区大体以大兴安岭—阴山—贺兰山—巴颜喀拉山—冈底斯山为界。地势第二、三级阶梯大体以大兴安岭—太行山—巫山—雪峰山为界，第一、二级阶梯大体以昆仑山—祁连山—横断山为界。",
+    "trap": "大兴安岭既在季风区界线上，又在二、三级阶梯界线上，要看它后面接的是阴山、贺兰山，还是太行山、巫山。400毫米年降水量线和季风区界线位置相近，但并不重合，前者经过燕山、大青山、六盘山、唐古拉山等。",
+    "examPoint": "地理/地形与气候/地理分界线",
+    "difficulty": 2,
+    "map": {
+      "focus": { "center": [104.0, 35.0], "zoom": 1.4 },
+      "highlight": [
+        { "kind": "label", "ref": "秦岭", "when": "before" },
+        { "kind": "label", "ref": "淮水", "when": "before" },
+        { "kind": "label", "ref": "大兴安岭", "when": "before" },
+        { "kind": "label", "ref": "阴山", "when": "before" },
+        { "kind": "label", "ref": "贺兰山", "when": "before" },
+        { "kind": "label", "ref": "太行山", "when": "before" },
+        { "kind": "label", "ref": "巫山", "when": "before" },
+        { "kind": "label", "ref": "昆仑山", "when": "before" },
+        { "kind": "label", "ref": "祁连山", "when": "before" },
+        { "kind": "label", "ref": "横断山", "when": "before" }
+      ]
+    },
+    "sources": [
+      {
+        "kind": "encyclopedia",
+        "title": "中国大百科全书（数字版）知识条目《除了秦岭淮河中国还有哪些重要的地理分界线》",
+        "loc": "检索“大致是1月0℃等”“亚热带与暖温带的”",
+        "url": "https://h.bkzx.cn/knowledge/1720",
+        "note": "列出秦岭—淮河分界的多项地理意义，给出季风区界线和400毫米等降水量线的走向",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "中国政府网·国情《地形》（2005-09-13）",
+        "loc": "检索“昆仑山脉”“它们的北”",
+        "url": "https://www.gov.cn/guoqing/2005-09/13/content_2582624.htm",
+        "note": "中国政府网《地形》：第一、二级和第二、三级阶梯分界所经的山脉",
+        "checked": "2026-12-10"
+      }
+    ],
+    "verified": true,
+    "verifyNote": "阶梯界线按通行简写出题。中国政府网《地形》在第一、二级阶梯界线上还列有阿尔金山脉，在第二、三级阶梯界线上还列有伏牛山，不影响四组配对。"
+  },
+  {
+    "id": "geo-004",
+    "module": "geo",
+    "type": "locate",
+    "stem": "高适《营州歌》写道：“营州少年厌原野，狐裘蒙茸猎城下。”请在地图上标出唐代营州（柳城郡）治所的位置。",
+    "poem": { "title": "营州歌", "author": "高适", "dynasty": "唐", "text": "营州少年厌原野，狐裘蒙茸猎城下。虏酒千钟不醉人，胡儿十岁能骑马。" },
+    "answer": { "coord": [120.451, 41.571], "label": "营州（柳城）", "modern": "辽宁朝阳", "radiusKm": 80 },
+    "explanation": "《新唐书·地理志》有营州柳城郡，营州的治所就是柳城。《隋书·地理志》记北魏在和龙城（龙城）设营州，隋把龙城县改名龙山，开皇十八年又改为柳城。朝阳市政府的介绍说，龙城即今辽宁朝阳，十六国时的前燕、后燕、北燕都以此为都城或陪都。",
+    "trap": "营州在辽西的今辽宁朝阳，不在今河北或山东。唐代营州的治所叫柳城，和十六国时的龙城同在一地，顺着“营州—柳城—龙城—朝阳”这条线索就不会点错。",
+    "examPoint": "地理/诗词地名/古今对照",
+    "difficulty": 2,
+    "map": {
+      "year": 742,
+      "highlight": [
+        { "kind": "settlement", "ref": "prc:朝阳", "role": "answer", "label": "营州（今朝阳）" },
+        { "kind": "gazetteer", "ref": "幽州", "role": "distractor" }
+      ]
+    },
+    "sources": [
+      {
+        "w": "xintangshu",
+        "loc": "卷39 志第二十九 地理三 营州柳城郡；检索“營州柳城郡”",
+        "url": "https://zh.wikisource.org/wiki/新唐書/卷039",
+        "note": "营州柳城郡的条目，表明营州治柳城",
+        "checked": "2026-12-10"
+      },
+      {
+        "w": "quantangshi",
+        "loc": "卷214 高适《营州歌》；检索“裘蒙茸獵城下”",
+        "url": "https://zh.wikisource.org/wiki/全唐詩/卷214",
+        "note": "高适《营州歌》诗文",
+        "checked": "2026-12-10"
+      },
+      {
+        "w": "suishu",
+        "loc": "卷30 志第二十五 地理中 辽西郡 柳城；检索“後魏置營州于和龍”“龍城一縣”",
+        "url": "https://zh.wikisource.org/wiki/隋書/卷30",
+        "note": "北魏在和龙城置营州；隋改龙城县为龙山，开皇十八年改称柳城",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "朝阳市人民政府《走进朝阳》",
+        "loc": "检索“三燕政权均以龙城”",
+        "url": "https://chaoyang.gov.cn/cyszf/zjcy/index.html",
+        "note": "朝阳市政府：龙城即今辽宁朝阳，是前燕、后燕、北燕的都城或陪都",
+        "checked": "2026-12-10"
+      }
+    ],
+    "verified": true,
+    "verifyNote": "营州—柳城—龙城—今朝阳的对应由《新唐书》《隋书》与朝阳市政府页面逐段衔接，没有核对谭其骧《中国历史地图集》的图幅；答案坐标取 repo 城邑 prc:朝阳 一带。"
+  },
+  {
+    "id": "geo-005",
+    "module": "geo",
+    "type": "choice",
+    "stem": "关于我国的湖泊，下列说法正确的是（ ）",
+    "options": [
+      { "key": "A", "text": "青海湖是我国最大的淡水湖" },
+      { "key": "B", "text": "鄱阳湖是我国最大的淡水湖" },
+      { "key": "C", "text": "洞庭湖是我国最大的淡水湖" },
+      { "key": "D", "text": "太湖是我国第二大淡水湖" }
+    ],
+    "answer": "B",
+    "explanation": "鄱阳湖在江西北部、长江南岸，是我国第一大淡水湖；第二是洞庭湖，第三是太湖。青海湖面积虽大，却是内陆咸水湖，不在淡水湖之列。",
+    "trap": "一看到“最大”就选青海湖是常见错误，它是咸水湖。鄱阳湖的面积随水位涨落变化极大，江西的介绍里平水位时约3150平方公里，低水位时只有约500平方公里，比较湖泊面积时要先看按什么水位算。",
+    "examPoint": "地理/中国之最/湖泊",
+    "difficulty": 1,
+    "map": {
+      "focus": { "center": [108.0, 32.0], "zoom": 1.6 },
+      "highlight": [
+        { "kind": "lake", "ref": "Poyang Hu", "role": "answer" },
+        { "kind": "lake", "ref": "Dongting Hu", "role": "distractor", "label": "洞庭湖（第二大淡水湖）" },
+        { "kind": "lake", "ref": "Tai Hu", "role": "distractor", "label": "太湖（第三大淡水湖）" },
+        { "kind": "lake", "ref": "Qinghai Hu", "role": "distractor", "label": "青海湖（内陆咸水湖）" }
+      ]
+    },
+    "sources": [
+      {
+        "kind": "official",
+        "title": "江西人大新闻网《鄱阳湖》（2012-05-28）",
+        "loc": "检索“是中国第一大淡水”“位于江西省北部”",
+        "url": "https://www.jxrd.gov.cn/system/2012/05/28/011994183.shtml",
+        "note": "江西人大新闻网：鄱阳湖为第一大淡水湖，位于赣北、长江南岸，列出不同水位时的面积",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "湖南省林业局《刘兴文：关于洞庭湖湿地生态保护与修复的思考》（2022-06-01）",
+        "loc": "检索“是我国第一”",
+        "url": "http://lyj.hunan.gov.cn/ztzl/jzlt/202206/t20220606_25263760.html",
+        "note": "湖南省林业局文章：鄱阳湖、洞庭湖分列第一、第二大淡水湖",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "江苏省人民政府《新一轮太湖综合治理成效新闻发布会》（2024-02-27）",
+        "loc": "检索“太湖作为我国第三”",
+        "url": "https://www.jiangsu.gov.cn/art/2024/2/27/art_46548_289.html",
+        "note": "江苏省政府发布会：太湖是我国第三大淡水湖",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "青海省人民政府网·青海概览",
+        "loc": "检索“青海湖是我国最大”",
+        "url": "http://www.qinghai.gov.cn/dmqh/glp/",
+        "note": "青海省政府：青海湖是我国最大的内陆咸水湖",
+        "checked": "2026-12-10"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "geo-006",
+    "module": "geo",
+    "type": "choice",
+    "stem": "黄河干流流经的省级行政区不包括（ ）",
+    "options": [
+      { "key": "A", "text": "四川" },
+      { "key": "B", "text": "宁夏" },
+      { "key": "C", "text": "河北" },
+      { "key": "D", "text": "山西" }
+    ],
+    "answer": "C",
+    "explanation": "黄河干流依次经过青海、四川、甘肃、宁夏、内蒙古、山西、陕西、河南、山东9个省区，在山东东营垦利区入海。选项中只有河北不在这个名单里。",
+    "trap": "四川最容易漏掉：黄河上游有一段流经川西北。河北今天不在黄河干流上；切换到北宋图层时，地图上能看到“北宋北流”故道经过今河北境内，不要把历史河道当成现状。",
+    "examPoint": "地理/水文/流经省区",
+    "difficulty": 1,
+    "map": {
+      "focus": { "center": [108.0, 36.0], "zoom": 1.6 },
+      "highlight": [
+        { "kind": "label", "ref": "黄河", "when": "before" },
+        { "kind": "province", "ref": 630000, "role": "context" },
+        { "kind": "province", "ref": 510000, "role": "context" },
+        { "kind": "province", "ref": 620000, "role": "context" },
+        { "kind": "province", "ref": 640000, "role": "context" },
+        { "kind": "province", "ref": 150000, "role": "context" },
+        { "kind": "province", "ref": 140000, "role": "context" },
+        { "kind": "province", "ref": 610000, "role": "context" },
+        { "kind": "province", "ref": 410000, "role": "context" },
+        { "kind": "province", "ref": 370000, "role": "context" },
+        { "kind": "province", "ref": 130000, "role": "answer", "label": "河北：黄河干流不经过" }
+      ]
+    },
+    "sources": [
+      {
+        "kind": "official",
+        "title": "宁夏回族自治区水利厅《黄河》（2021-12-01）",
+        "loc": "检索“流经青海”“在山东省垦利区注”",
+        "url": "https://slt.nx.gov.cn/xxgk_281/fdzdgknr/slkp/jhzl/202112/t20211201_3176821.html",
+        "note": "宁夏水利厅：黄河干流流经的9个省区名单及入海地点",
+        "checked": "2026-12-10"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "geo-007",
+    "module": "geo",
+    "type": "card",
+    "stem": "甘肃省：简称、省会与得名",
+    "explanation": "甘肃简称“甘”或“陇”，省会兰州。省名由甘州（今张掖）、肃州（今酒泉）各取一字而来。简称“甘”与西夏设甘肃军司、元代设甘肃省有关；简称“陇”则因为全省大部分在陇山（六盘山）以西，唐代又在这里设过陇右道。",
+    "trap": "“甘肃”是甘州与肃州，常见的干扰说法是“甘州加凉州”（凉州是今武威）。关于“陇”的来历，各官方介绍说法略有出入：民航西北局页面只说陇右道，中国甘肃网还提到陇西郡。",
+    "examPoint": "地理/行政区划/省级简称",
+    "difficulty": 1,
+    "map": {
+      "focus": { "center": [100.5, 37.5], "zoom": 2.2 },
+      "highlight": [
+        { "kind": "province", "ref": 620000, "when": "before" },
+        { "kind": "settlement", "ref": "prc:兰州", "role": "answer", "label": "省会兰州" },
+        { "kind": "gazetteer", "ref": "甘州", "role": "context", "label": "甘州（今张掖）" },
+        { "kind": "gazetteer", "ref": "肃州", "role": "context", "label": "肃州（今酒泉）" },
+        { "kind": "gazetteer", "ref": "凉州", "role": "distractor", "label": "凉州（今武威）" },
+        { "kind": "label", "ref": "陇山", "role": "context" }
+      ]
+    },
+    "sources": [
+      {
+        "kind": "official",
+        "title": "中国民用航空局西北地区管理局 友情链接页《甘肃省》（2016-04-28）",
+        "loc": "检索“是取甘州”“由于西夏曾置甘肃”",
+        "url": "http://www.caac.gov.cn/PHONE/GLJ_PHONE/XBGLJ/XB_YQLJ/XB_SZFMHW/201604/t20160428_36913.html",
+        "note": "民航西北局页面：甘肃省名取甘州、肃州首字，解释简称甘、陇的来历",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "media",
+        "title": "中国甘肃网《省情概览｜走进甘肃 了解甘肃》（2024-08-21）",
+        "loc": "检索“古代曾设有陇西郡”“并移治所于兰州”",
+        "url": "https://www.gscn.com.cn/province/system/2024/08/21/013188491.shtml",
+        "note": "中国甘肃网：陇的来历兼提陇西郡与陇右道；清代甘肃布政使司移治兰州",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "中国政府网《国务院关于兰州市城市总体规划的批复》（国函〔2015〕109号，国务院公报2015年第22号）",
+        "loc": "检索“国函〔2015〕”“兰州是甘肃省省会”",
+        "url": "https://www.gov.cn/gongbao/content/2015/content_2909263.htm",
+        "note": "国务院批复：兰州是甘肃省省会",
+        "checked": "2026-12-10"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "geo-008",
+    "module": "geo",
+    "type": "choice",
+    "stem": "王之涣《凉州词》：“羌笛何须怨杨柳，春风不度玉门关。”汉代玉门关遗址（俗称小方盘城）今天位于（ ）",
+    "poem": { "title": "凉州词二首·其一", "author": "王之涣", "dynasty": "唐", "text": "黄河远上白云间，一片孤城万仞山。羌笛何须怨杨柳，春风不度玉门关。" },
+    "options": [
+      { "key": "A", "text": "甘肃玉门市" },
+      { "key": "B", "text": "甘肃敦煌市西北" },
+      { "key": "C", "text": "甘肃嘉峪关市" },
+      { "key": "D", "text": "新疆哈密市" }
+    ],
+    "answer": "B",
+    "explanation": "酒泉市政府的介绍说，玉门关遗址俗称小方盘城，在敦煌市区西北约90公里的戈壁上，处在河西走廊的最西头，始建于公元前2世纪。《汉书·西域传》说汉代通西域有两条道路，都从玉门关、阳关出发。",
+    "trap": "遗址在敦煌市境内，不在今天的玉门市，不能按今地名去找。诗句写的是边塞的玉门关，要答遗址的今址，而不是同名的城市。",
+    "examPoint": "地理/诗词地名/古今对照",
+    "difficulty": 2,
+    "map": {
+      "highlight": [
+        { "kind": "pass", "ref": "yumenguan", "role": "answer" },
+        { "kind": "pass", "ref": "yangguan", "role": "context" }
+      ]
+    },
+    "sources": [
+      {
+        "w": "quantangshi",
+        "loc": "卷253 王之涣《凉州词二首》；检索“涼州詞二首”“羌笛何須怨楊柳”",
+        "url": "https://zh.wikisource.org/wiki/全唐詩/卷253",
+        "note": "王之涣《凉州词》诗文",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "酒泉市人民政府《玉门关遗址》",
+        "loc": "检索“玉门关遗址俗称”“位于敦煌市区西北”",
+        "url": "https://www.jiuquan.gov.cn/jiuquan/c103374/202311/96b98b66241b470283918daf29c026c8.shtml",
+        "note": "玉门关遗址俗名、位置（敦煌市区西北约90公里、河西走廊西端）与始建年代",
+        "checked": "2026-12-10"
+      },
+      {
+        "w": "hanshu",
+        "loc": "卷96上 西域传上；检索“陽關出西域有兩道”",
+        "url": "https://zh.wikisource.org/wiki/漢書/卷096上",
+        "note": "汉代出西域的两条道路都从玉门关、阳关出发",
+        "checked": "2026-12-10"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "geo-009",
+    "module": "geo",
+    "type": "locate",
+    "stem": "我国面积最大的沙漠，位于新疆最大的内陆盆地中部。请在地图上标出这片沙漠的大致中心。",
+    "answer": { "coord": [83.0, 39.0], "label": "塔克拉玛干沙漠", "modern": "新疆塔里木盆地中部", "radiusKm": 200 },
+    "explanation": "塔克拉玛干沙漠是我国最大的沙漠，也是世界第二大流动沙漠，坐落在塔里木盆地中部；它大致在北纬36°50′至41°10′、东经77°40′至88°20′之间，东西约1000千米，南北约400千米。所在的塔里木盆地是我国最大的内陆盆地，北有天山，南有昆仑山。",
+    "trap": "常见错误是点到北疆：准噶尔盆地中部的古尔班通古特沙漠排全国第二。塔克拉玛干在天山以南、昆仑山以北，沙丘以流沙为主。面积数字各来源略有不同（新疆林草局写33万多平方千米，中科院地理所写33.7万平方千米）。",
+    "examPoint": "地理/地形/沙漠与盆地",
+    "difficulty": 1,
+    "map": {
+      "focus": { "center": [85.0, 41.0], "zoom": 2.5 },
+      "highlight": [
+        { "kind": "label", "ref": "天山", "when": "before" },
+        { "kind": "label", "ref": "昆仑山", "when": "before" },
+        { "kind": "point", "coord": [83.0, 39.0], "label": "塔克拉玛干沙漠（范围中心）", "role": "answer" },
+        { "kind": "label", "ref": "塔里木河", "role": "context" },
+        { "kind": "point", "coord": [88.08, 45.54], "label": "古尔班通古特沙漠（全国第二大，准噶尔盆地中央）", "role": "distractor" }
+      ]
+    },
+    "sources": [
+      {
+        "kind": "official",
+        "title": "新疆维吾尔自治区林业和草原局《小石榴说科普·沙①丨新疆沙漠，和你想的不一样》（2023-02-13，来源新疆日报）",
+        "loc": "检索“塔克拉玛干沙漠位”“东西长约1000”",
+        "url": "https://lcj.xinjiang.gov.cn/lcj/mllc/202302/ece53c9e75d94cf18eeba7d827974b3b.shtml",
+        "note": "新疆林草局：塔克拉玛干是全国最大、世界第二大流动沙漠，给出长宽与面积；古尔班通古特居第二",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "中国科学院地理科学与资源研究所·科普阅读《塔克拉玛干沙漠》（2007-04-06）",
+        "loc": "检索“塔克拉玛干沙漠是”“介于北纬36°5”",
+        "url": "https://igsnrr.cas.cn/cbkx/kpyd/zgdl/cndm/202009/t20200910_5692338.html",
+        "note": "中科院地理所：塔克拉玛干的经纬度范围、面积，沙丘以流沙为主",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "中国科学院地理科学与资源研究所·科普阅读《中国的盆地》（2007-04-24）",
+        "loc": "检索“塔里木盆地中国最”",
+        "url": "https://igsnrr.cas.cn/cbkx/kpyd/zgdl/cndm/202009/t20200910_5692367.html",
+        "note": "中科院地理所：塔里木盆地是最大的内陆盆地，位于天山与昆仑山之间",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "中国科学院地理科学与资源研究所·科普阅读《古尔班通古特沙漠》（2007-04-06）",
+        "loc": "检索“古尔班通古特沙漠”“位于准噶尔盆地的”",
+        "url": "https://igsnrr.cas.cn/cbkx/kpyd/zgdl/cndm/202009/t20200910_5692337.html",
+        "note": "中科院地理所：古尔班通古特为第二大沙漠，在准噶尔盆地中部，给出经纬度范围",
+        "checked": "2026-12-10"
+      }
+    ],
+    "verified": true,
+    "verifyNote": "沙漠没有单点坐标，答案坐标是中科院地理所给出的经纬度范围中点，满分半径取200公里。中科院地理所的科普页注明内容来自《中国大百科全书·中国地理》。"
+  },
+  {
+    "id": "geo-010",
+    "module": "geo",
+    "type": "locate",
+    "stem": "2008年，国家测绘局公告了我国陆地最低点的海拔高程新数据。请在地图上标出这个最低点所在的洼地。",
+    "answer": { "coord": [89.271, 42.658], "label": "艾丁湖洼地", "modern": "新疆吐鲁番市南", "radiusKm": 25 },
+    "explanation": "国家测绘局2008年9月28日发布第6号公告，把新疆吐鲁番艾丁湖洼地确定为我国陆地最低点，海拔高程为-154.31米，并要求政府管理、媒体、对外交流和教学等场合统一采用这个数据。艾丁湖洼地在吐鲁番市以南。",
+    "trap": "陆地最低点不在塔里木或柴达木盆地，而在吐鲁番市南面的艾丁湖洼地。旧资料的数字不一样：1979年新疆测绘局首次测得约-155米，现在以2008年公告的-154.31米为准。",
+    "examPoint": "地理/中国之最/陆地最低点",
+    "difficulty": 2,
+    "map": {
+      "focus": { "center": [88.0, 42.3], "zoom": 3 },
+      "highlight": [
+        { "kind": "label", "ref": "天山", "when": "before" },
+        { "kind": "point", "coord": [89.271, 42.658], "label": "艾丁湖洼地（-154.31米）", "role": "answer" }
+      ]
+    },
+    "sources": [
+      {
+        "kind": "official",
+        "title": "自然资源部天地图·重要地理信息数据《国家测绘局关于启用中国陆地最低点（新疆吐鲁番艾丁湖洼地）高程新数据的公告》（2008-09-28）",
+        "loc": "检索“国家测绘局关于启”“-154.31米”",
+        "url": "https://zydm.tianditu.gov.cn/gg/",
+        "note": "国家测绘局第6号公告：陆地最低点为艾丁湖洼地，高程-154.31米，规定使用场合",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "media",
+        "title": "新浪网转载新华网《我国陆地最低点新疆艾丁湖数据公布》（2008-09-28）",
+        "loc": "检索“艾丁湖洼地位于新”“1979年”",
+        "url": "https://news.sina.com.cn/c/2008-09-28/183716378091.shtml",
+        "note": "新华网报道：艾丁湖洼地在吐鲁番市南；1979年首次测定为-155米",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "encyclopedia",
+        "title": "维基百科「艾丁湖」",
+        "loc": "检索“42°39′27”",
+        "url": "https://zh.wikipedia.org/wiki/艾丁湖",
+        "note": "艾丁湖坐标（答案点位）",
+        "checked": "2026-12-10"
+      }
+    ],
+    "verified": true,
+    "verifyNote": "答案坐标取自维基百科；湖面随季节干涸或扩大。满分半径取25公里，图上约33公里外的吐鲁番不算答对。"
+  },
+  {
+    "id": "geo-011",
+    "module": "geo",
+    "type": "choice",
+    "stem": "按中国政府网《中华人民共和国版图》的表述，我国领土的最东端在（ ）",
+    "options": [
+      { "key": "A", "text": "吉林珲春的图们江口一带" },
+      { "key": "B", "text": "黑龙江与乌苏里江的汇合处" },
+      { "key": "C", "text": "辽宁丹东的鸭绿江口一带" },
+      { "key": "D", "text": "黑龙江漠河附近的黑龙江江心" }
+    ],
+    "answer": "B",
+    "explanation": "《中华人民共和国版图》给出领土四至：北到漠河附近的黑龙江江心，南到南沙群岛的曾母暗沙，西到帕米尔高原，东到黑龙江与乌苏里江的汇合处。三明市自然资源局的问答说得更具体：最东端在黑龙江省抚远境内两江主航道汇合处的抚远三角洲。",
+    "trap": "最东端在东北内陆的两江交汇处，不在东部沿海；漠河附近的黑龙江江心是最北端，不要混淆。最南端是南沙群岛的曾母暗沙，不在海南岛。",
+    "examPoint": "地理/疆域/领土四至",
+    "difficulty": 2,
+    "map": {
+      "focus": { "center": [133.0, 47.5], "zoom": 2.5 },
+      "highlight": [{ "kind": "label", "ref": "黑龙江", "role": "context" }, { "kind": "label", "ref": "乌苏里江", "role": "context" }]
+    },
+    "sources": [
+      {
+        "kind": "official",
+        "title": "中央人民政府驻香港特别行政区联络办公室网站转载中国政府网《中华人民共和国版图》（2014-01-04）",
+        "loc": "检索“北起漠河附近的黑”“西起帕米尔高原”",
+        "url": "https://www.locpg.gov.cn/zggq/2014-01/04/c_125956262.htm",
+        "note": "领土四至：北、南、西、东四端各在何处",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "三明市人民政府网·智能问答（市自然资源局）《我国陆地面积有多大？领土的……四至点大概在哪里？》（2018-09-26）",
+        "loc": "检索“最东端位于黑龙江”“领土最北端位于黑”",
+        "url": "http://www.sm.gov.cn/wz/hdjlzsk/gtj/chdlxxgl/201809/t20180926_1205904.htm",
+        "note": "最东端在抚远境内黑龙江与乌苏里江主航道汇合处；最北端在漠河附近黑龙江主航道",
+        "checked": "2026-12-10"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "geo-012",
+    "module": "geo",
+    "type": "choice",
+    "stem": "2020年12月8日，中国和尼泊尔共同宣布了世界最高峰的最新高程。这座山峰及其公布的高程是（ ）",
+    "options": [
+      { "key": "A", "text": "珠穆朗玛峰，8844.43米" },
+      { "key": "B", "text": "洛子峰，8516米" },
+      { "key": "C", "text": "珠穆朗玛峰，8848.13米" },
+      { "key": "D", "text": "珠穆朗玛峰，8848.86米" }
+    ],
+    "answer": "D",
+    "explanation": "珠穆朗玛峰是喜马拉雅山脉的主峰、世界第一高峰，喜马拉雅山脉位于青藏高原南缘。2020年12月8日中尼两国共同宣布珠峰新高程8848.86米，这是以全球高程基准测得的雪面高程；我国1975年测得8848.13米，2005年测得峰顶岩石面高程8844.43米。尼泊尔旅游局的资料说，洛子峰经南坳与珠峰相连，高8516米，是世界第四高峰，是另一座山。",
+    "trap": "8844.43米是2005年测的岩石面高程，有些旧科普页面（包括中科院地理所的《喜马拉雅山脉》）还在用；现在通用的是2020年公布的雪面高程8848.86米。洛子峰紧挨珠峰，在地图上几乎与珠峰重合，但它是另一座山峰。",
+    "examPoint": "地理/中国之最/珠峰高程",
+    "difficulty": 1,
+    "map": {
+      "focus": { "center": [87.0, 31.0], "zoom": 2 },
+      "highlight": [
+        { "kind": "point", "coord": [86.925, 27.988], "label": "珠穆朗玛峰（8848.86米）", "role": "answer" },
+        { "kind": "label", "ref": "喜马拉雅山", "role": "context" },
+        { "kind": "point", "coord": [86.934, 27.9625], "label": "洛子峰（8516米）", "role": "distractor" }
+      ]
+    },
+    "sources": [
+      {
+        "kind": "official",
+        "title": "西藏自治区外事办公室《珠峰新高度公布！》（2020-12-09，转自西藏日报）",
+        "loc": "检索“12月8日”“2020年12月”",
+        "url": "http://wsb.xizang.gov.cn/xzjx/lyjd/202012/t20201209_183989.html",
+        "note": "西藏外办：2020年12月8日两国共同宣布珠峰高程8848.86米",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "media",
+        "title": "新华网转载人民日报《8848.86米 珠峰新高程》（2020-12-09）",
+        "loc": "检索“1975年”“2005年”",
+        "url": "http://www.xinhuanet.com/politics/2020-12/09/c_1126837804.htm",
+        "note": "人民日报：1975年、2005年两次测量结果，2020年数据为雪面高程",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "中国科学院地理科学与资源研究所·科普阅读《喜马拉雅山脉》（2007-04-24）",
+        "loc": "检索“分布于青藏高原南”“主峰珠穆朗玛峰海”",
+        "url": "https://igsnrr.cas.cn/cbkx/kpyd/zgdl/cndm/202009/t20200910_5692386.html",
+        "note": "中科院地理所：喜马拉雅山脉在青藏高原南缘，主峰为珠峰（页面仍用2005年数据）",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "encyclopedia",
+        "title": "维基百科「珠穆朗玛峰」",
+        "loc": "检索“27°59′18”",
+        "url": "https://zh.wikipedia.org/wiki/珠穆朗玛峰",
+        "note": "珠峰坐标（答案点位）",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "尼泊尔旅游局《Lhotse》技术资料",
+        "loc": "Lhotse 条目首段；检索“fourth highest”“South Col”",
+        "url": "https://ntb.gov.np/en/lhotse",
+        "note": "洛子峰高8516米，世界第四高峰，经南坳与珠峰相连；峰顶坐标（地图点位）",
+        "checked": "2026-12-10"
+      }
+    ],
+    "verified": true,
+    "verifyNote": "地图只作揭晓示意，不作判分：珠峰点取维基百科坐标，洛子峰点取尼泊尔旅游局资料的峰顶坐标，两点相距约3公里。"
+  },
+  {
+    "id": "geo-013",
+    "module": "geo",
+    "type": "choice",
+    "stem": "长江干流流经的省级行政区不包括（ ）",
+    "options": [
+      { "key": "A", "text": "贵州" },
+      { "key": "B", "text": "西藏" },
+      { "key": "C", "text": "江西" },
+      { "key": "D", "text": "安徽" }
+    ],
+    "answer": "A",
+    "explanation": "长江水利委员会介绍，长江干流长6300多千米，自西向东经过青海、四川、西藏、云南、重庆、湖北、湖南、江西、安徽、江苏、上海11个省级行政区后入东海；贵州、甘肃、陕西、河南、浙江、广西、广东、福建只有支流伸入。",
+    "trap": "西藏最容易漏掉：长江上游的金沙江经过青海、西藏、四川、云南。贵州虽在长江流域内，却只有支流，没有干流；“流域涉及”和“干流流经”口径不同，问干流时贵州不算。",
+    "examPoint": "地理/水文/流经省区",
+    "difficulty": 1,
+    "map": {
+      "focus": { "center": [106.0, 30.0], "zoom": 1.6 },
+      "highlight": [
+        { "kind": "label", "ref": "长江", "when": "before" },
+        { "kind": "label", "ref": "金沙江", "role": "context" },
+        { "kind": "province", "ref": 630000, "role": "context" },
+        { "kind": "province", "ref": 540000, "role": "context" },
+        { "kind": "province", "ref": 510000, "role": "context" },
+        { "kind": "province", "ref": 530000, "role": "context" },
+        { "kind": "province", "ref": 500000, "role": "context" },
+        { "kind": "province", "ref": 420000, "role": "context" },
+        { "kind": "province", "ref": 430000, "role": "context" },
+        { "kind": "province", "ref": 360000, "role": "context" },
+        { "kind": "province", "ref": 340000, "role": "context" },
+        { "kind": "province", "ref": 320000, "role": "context" },
+        { "kind": "province", "ref": 310000, "role": "context" },
+        { "kind": "province", "ref": 520000, "role": "answer", "label": "贵州：属长江流域，只有支流流经" }
+      ]
+    },
+    "sources": [
+      {
+        "kind": "official",
+        "title": "水利部长江水利委员会·长江水利网《长江流域》",
+        "loc": "检索“干流全长6300”“自西而东流经青海”",
+        "url": "http://www.cjw.gov.cn/zjzx/lypgk/zjly/",
+        "note": "长江水利委员会：干流长度、流经的11个省级行政区及仅有支流进入的8个省区",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "四川省水利厅·河湖简介《长江（金沙江）》（2021-08-30）",
+        "loc": "检索“干流自西向东分别”“于崇明岛以东注入”",
+        "url": "https://slt.sc.gov.cn/scsslt/hhjj/2021/8/30/304a10dee5994647bddaa6ff40d77dd9.shtml",
+        "note": "四川省水利厅：干流流经省区与入海处；金沙江流经青海、西藏、四川、云南",
+        "checked": "2026-12-10"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "geo-014",
+    "module": "geo",
+    "type": "choice",
+    "stem": "长江三峡中，位于最西端、以“雄”著称的是（ ）",
+    "options": [
+      { "key": "A", "text": "瞿塘峡" },
+      { "key": "B", "text": "巫峡" },
+      { "key": "C", "text": "西陵峡" },
+      { "key": "D", "text": "虎跳峡" }
+    ],
+    "answer": "A",
+    "explanation": "长江三峡由瞿塘峡、巫峡、西陵峡组成，西起重庆奉节白帝城，东到湖北宜昌南津关。最西的瞿塘峡从白帝城到大溪，是三峡的入口；向东依次是巫峡（大宁河口到官渡口）和西陵峡（东到南津关）。重庆市政府的介绍用“雄、幽、险”分别概括这三段峡谷。",
+    "trap": "虎跳峡在长江上游，三峡在中游，虎跳峡不属于三峡。三峡全长各处写法不同（中科院地理所两篇科普分别写204千米和208千米），考题一般只考顺序和特点。三峡大坝建在西陵峡中段的三斗坪，不在瞿塘峡。",
+    "examPoint": "地理/水文/长江三峡",
+    "difficulty": 1,
+    "map": {
+      "focus": { "center": [110.3, 31.0], "zoom": 5 },
+      "highlight": [
+        { "kind": "label", "ref": "长江", "when": "before" },
+        { "kind": "gazetteer", "ref": "白帝城", "role": "answer", "label": "瞿塘峡：白帝城至大溪，三峡上口" },
+        { "kind": "gazetteer", "ref": "巫峡", "role": "context", "label": "巫峡：大宁河口至官渡口" },
+        { "kind": "gazetteer", "ref": "西陵峡", "role": "context", "label": "西陵峡：东段止于南津关" },
+        { "kind": "settlement", "ref": "prc:宜昌", "role": "context", "label": "宜昌南津关：三峡东口" }
+      ]
+    },
+    "sources": [
+      {
+        "kind": "official",
+        "title": "重庆市人民政府网《壮美三峡》（2024-09-12）",
+        "loc": "检索“长江三峡是瞿塘峡”“瞿塘峡雄”",
+        "url": "https://www.cq.gov.cn/zjcq/202409/t20240912_13620984.html",
+        "note": "重庆市政府：三峡的组成、起讫点及三峡各自的特点",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "中国科学院地理科学与资源研究所·科普阅读《长江三峡》（2007-04-24）",
+        "loc": "检索“西起奉节白帝城”“白帝城至大溪”",
+        "url": "https://igsnrr.cas.cn/cbkx/kpyd/zgdl/cndm/202009/t20200910_5692351.html",
+        "note": "中科院地理所：各峡起讫点、瞿塘峡为三峡上口、全长208千米、大坝位于三斗坪",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "中国科学院地理科学与资源研究所·科普阅读《著名的长江三峡》（2007-02-27）",
+        "loc": "检索“统称为长江三峡”",
+        "url": "https://igsnrr.cas.cn/cbkx/kpyd/dlzs/land/202009/t20200910_5692533.html",
+        "note": "中科院地理所另一篇：三峡全长204千米",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "中国科学院地理科学与资源研究所·科普阅读《长江》（2007-03-30）",
+        "loc": "检索“在长江上游和中游”",
+        "url": "https://igsnrr.cas.cn/cbkx/kpyd/zgdl/cnszy/202009/t20200910_5692425.html",
+        "note": "中科院地理所：长江上游有虎跳峡，中游有三峡",
+        "checked": "2026-12-10"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "geo-015",
+    "module": "geo",
+    "type": "choice",
+    "stem": "京杭大运河贯通的五大水系中，不包括（ ）",
+    "options": [
+      { "key": "A", "text": "海河" },
+      { "key": "B", "text": "淮河" },
+      { "key": "C", "text": "钱塘江" },
+      { "key": "D", "text": "珠江" }
+    ],
+    "answer": "D",
+    "explanation": "京杭大运河北起北京、南到杭州，长约1794千米，经过北京、天津和河北、山东、江苏、浙江，把海河、黄河、淮河、长江、钱塘江五大水系连在一起。把长江水系和珠江水系接起来的，是广西兴安连通湘江与漓江的灵渠。",
+    "trap": "珠江与长江靠灵渠相通，与京杭大运河无关。还要分清两个范围：京杭大运河流经4省2市；“中国大运河”包括京杭大运河、隋唐大运河、浙东运河，全长近3200千米，流经8个省市，比前者多了河南、安徽。京杭大运河的长度也有1794千米、约1797千米两种写法。",
+    "examPoint": "地理/水文/运河",
+    "difficulty": 2,
+    "map": {
+      "focus": { "center": [117.0, 33.0], "zoom": 1.8 },
+      "highlight": [
+        { "kind": "province", "ref": 110000, "role": "context" },
+        { "kind": "province", "ref": 120000, "role": "context" },
+        { "kind": "province", "ref": 130000, "role": "context" },
+        { "kind": "province", "ref": 370000, "role": "context" },
+        { "kind": "province", "ref": 320000, "role": "context" },
+        { "kind": "province", "ref": 330000, "role": "context" },
+        { "kind": "settlement", "ref": "prc:北京", "role": "context", "label": "北端：北京" },
+        { "kind": "settlement", "ref": "prc:杭州", "role": "context", "label": "南端：杭州" },
+        { "kind": "label", "ref": "珠江", "role": "answer", "label": "珠江水系：经灵渠与长江水系相通" }
+      ]
+    },
+    "sources": [
+      {
+        "kind": "media",
+        "title": "科普中国·科普吉林（吉林省科学技术协会）《探索丨我国最古老的运河-京杭大运河》（2025-08-01）",
+        "loc": "检索“京杭大运河”“贯通海河”",
+        "url": "https://www.kepuchina.cn/article/articleinfo?business_type=100&ar_id=622796",
+        "note": "科普吉林：京杭大运河起讫、长度、流经两市四省及贯通的五大水系",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "遂宁市水利局《京杭大运河（古代运河）》",
+        "loc": "检索“途经今浙江”“大运河全长约17”",
+        "url": "https://slj.suining.gov.cn/xinwen/show/3521dd2f06d444bcbb79e1866ab656c2.html",
+        "note": "遂宁市水利局：流经四省两市、贯通五大水系，长度写作约1797公里",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "福建省文物局《文脉华章｜大运河是祖先留给我们的宝贵遗产，是流动的文化》（2024-06-24）",
+        "loc": "检索“中国大运河由京杭”“流经北京”",
+        "url": "http://wwj.wlt.fujian.gov.cn/xwzx/wbyw/202406/t20240624_6472923.htm",
+        "note": "福建省文物局：中国大运河的三个组成部分、总长与流经的8个省市",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "水利部水利风景区《弘扬古运河文化，打造全域旅游新亮点——桂林灵渠水利风景区高质量发展典型案例》（2024-04-08）",
+        "loc": "检索“灵渠位于桂林兴安”“沟通了湘江和漓江”",
+        "url": "http://slfjq.mwr.gov.cn/zyzt/slfjqgzlfzdxalzs/zdtjmd/03/202404/t20240408_1742186.html",
+        "note": "水利部风景区案例：灵渠在兴安，连通湘江、漓江和长江、珠江两大水系",
+        "checked": "2026-12-10"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "geo-016",
+    "module": "geo",
+    "type": "choice",
+    "stem": "我国三大平原中，面积最大的是（ ）",
+    "options": [
+      { "key": "A", "text": "华北平原" },
+      { "key": "B", "text": "长江中下游平原" },
+      { "key": "C", "text": "东北平原" },
+      { "key": "D", "text": "河套平原" }
+    ],
+    "answer": "C",
+    "explanation": "三大平原指东北平原、华北平原和长江中下游平原。东北平原夹在大兴安岭与长白山之间，覆盖黑、吉、辽三省和内蒙古一部分，面积约35万平方千米，是我国最大的平原；华北平原约30万平方千米，长江中下游平原约20万平方千米。",
+    "trap": "华北平原也叫黄淮海平原，跨京、津、冀、鲁、豫、皖、苏7省市，容易被误认为最大；按面积是东北＞华北＞长江中下游。东北平原又由北部的松嫩平原、南部的辽河平原和东北部的三江平原组成。河套平原不在三大平原之列。",
+    "examPoint": "地理/地形/三大平原",
+    "difficulty": 1,
+    "map": {
+      "focus": { "center": [120.0, 40.0], "zoom": 1.6 },
+      "highlight": [
+        { "kind": "label", "ref": "大兴安岭", "role": "context" },
+        { "kind": "label", "ref": "长白山", "role": "context" },
+        { "kind": "province", "ref": 230000, "role": "answer", "label": "东北平原（黑、吉、辽三省及内蒙古一部分）" },
+        { "kind": "province", "ref": 220000, "role": "answer" },
+        { "kind": "province", "ref": 210000, "role": "answer" }
+      ]
+    },
+    "sources": [
+      {
+        "kind": "official",
+        "title": "中国科学院地理科学与资源研究所·科普阅读《中国的平原》（2007-04-24）",
+        "loc": "检索“长江中下游平原合”“东北平原中国最大”",
+        "url": "https://igsnrr.cas.cn/cbkx/kpyd/zgdl/cndm/202009/t20200910_5692362.html",
+        "note": "中科院地理所：三大平原名称与面积，东北平原最大，华北平原又名黄淮海平原及所跨省市",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "media",
+        "title": "中国网·中国发展门户网《我国面积最大的平原是哪里？》（2015-01-21）",
+        "loc": "检索“东北平原在大兴安”“面积约35万平方”",
+        "url": "http://cn.chinagate.cn/economics/2015-01/21/content_34619256.shtml",
+        "note": "中国网：东北平原的位置、所含省区、面积及三个组成部分",
+        "checked": "2026-12-10"
+      }
+    ],
+    "verified": true,
+    "verifyNote": "“河套平原不在三大平原之列”依据的是两条出处都只列东北、华北、长江中下游三大平原，没有单独出处。"
+  },
+  {
+    "id": "geo-017",
+    "module": "geo",
+    "type": "choice",
+    "stem": "关于我国四大盆地，下列说法正确的是（ ）",
+    "options": [
+      { "key": "A", "text": "准噶尔盆地是我国最大的内陆盆地" },
+      { "key": "B", "text": "柴达木盆地位于新疆维吾尔自治区东南部" },
+      { "key": "C", "text": "四川盆地是四大盆地中纬度最南、海拔最低的盆地" },
+      { "key": "D", "text": "塔里木盆地位于阿尔泰山与天山之间" }
+    ],
+    "answer": "C",
+    "explanation": "四大盆地是塔里木、准噶尔、柴达木和四川盆地。塔里木盆地是我国最大的内陆盆地，夹在天山与昆仑山之间；准噶尔盆地在阿尔泰山和天山之间；柴达木盆地在青海西北部；四川盆地形态最典型，纬度最低、海拔也最低，以红层广布著称。",
+    "trap": "两个新疆盆地容易对调：南边的塔里木在天山与昆仑山之间，北边的准噶尔在阿尔泰山与天山之间。四川盆地的面积有两种口径：中科院地理所连同周边山地算作26万余平方千米，四川省政府页面写16.5万平方千米。",
+    "examPoint": "地理/地形/四大盆地",
+    "difficulty": 2,
+    "map": {
+      "focus": { "center": [95.0, 38.0], "zoom": 1.4 },
+      "highlight": [
+        { "kind": "label", "ref": "阿尔泰山", "when": "before" },
+        { "kind": "label", "ref": "天山", "when": "before" },
+        { "kind": "label", "ref": "昆仑山", "when": "before" },
+        { "kind": "label", "ref": "祁连山", "when": "before" },
+        { "kind": "province", "ref": 510000, "role": "answer", "label": "四川盆地：四川省东部" },
+        { "kind": "province", "ref": 650000, "role": "context", "label": "新疆：塔里木盆地与准噶尔盆地" },
+        { "kind": "province", "ref": 630000, "role": "distractor", "label": "柴达木盆地：青海省西北部" }
+      ]
+    },
+    "sources": [
+      {
+        "kind": "official",
+        "title": "中国科学院地理科学与资源研究所·科普阅读《中国的盆地》（2007-04-24）",
+        "loc": "检索“柴达木盆地和四川”“塔里木盆地中国最”",
+        "url": "https://igsnrr.cas.cn/cbkx/kpyd/zgdl/cndm/202009/t20200910_5692367.html",
+        "note": "中科院地理所：四大盆地的位置与特点，四川盆地纬度、海拔最低，面积26万余平方千米",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "四川省人民政府《四川概况》",
+        "loc": "检索“东部四川盆地是中”",
+        "url": "https://www.sc.gov.cn/10462/10462/wza2012/scgk/scgk.shtml",
+        "note": "四川省政府：四川盆地面积16.5万平方千米",
+        "checked": "2026-12-10"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "geo-018",
+    "module": "geo",
+    "type": "choice",
+    "stem": "按面积计，我国第二大岛是（ ）",
+    "options": [
+      { "key": "A", "text": "海南岛" },
+      { "key": "B", "text": "台湾岛" },
+      { "key": "C", "text": "崇明岛" },
+      { "key": "D", "text": "舟山岛" }
+    ],
+    "answer": "A",
+    "explanation": "据《中华人民共和国版图》，我国海域有岛屿约7600个，台湾岛最大，面积35798平方千米。海南省政府介绍，海南岛面积3.39万平方千米，仅次于台湾岛，排第二。上海市政府介绍，崇明岛陆域面积1269平方千米，是世界最大的河口冲积岛，在国内排第三。",
+    "trap": "崇明岛常被说成“最大”，那是指世界最大的河口冲积岛，按面积只排全国第三。海南省是全国面积最大的省份，这是把西沙、中沙、南沙群岛的岛礁和海域都算进去的结果；海南岛本身排第二。",
+    "examPoint": "地理/中国之最/岛屿",
+    "difficulty": 1,
+    "map": {
+      "focus": { "center": [115.0, 25.0], "zoom": 1.6 },
+      "highlight": [
+        { "kind": "province", "ref": 460000, "role": "answer", "label": "海南岛：第二大岛" },
+        { "kind": "province", "ref": 710000, "role": "distractor", "label": "台湾岛：第一大岛" },
+        { "kind": "settlement", "ref": "prc:上海", "role": "distractor", "label": "崇明岛属上海崇明区：第三大岛" }
+      ]
+    },
+    "sources": [
+      {
+        "kind": "official",
+        "title": "海南省人民政府网《海南概览》",
+        "loc": "检索“面积3.39万平”“是全国面积最大的”",
+        "url": "https://www.hainan.gov.cn/hainan/hngl/list1_tt.shtml",
+        "note": "海南省政府：海南岛面积及排名第二；海南省辖区包括三沙岛礁和海域，是面积最大的省",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "中央人民政府驻香港特别行政区联络办公室网站转载中国政府网《中华人民共和国版图》（2014-01-04）",
+        "loc": "检索“海域分布有大小岛”",
+        "url": "https://www.locpg.gov.cn/zggq/2014-01/04/c_125956262.htm",
+        "note": "版图：海域岛屿数量，台湾岛最大及其面积",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "上海市人民政府网《崇明区》",
+        "loc": "检索“崇明岛陆域面积1”“崇明区由崇明”",
+        "url": "https://www.shanghai.gov.cn/chongming/index.html",
+        "note": "上海市政府：崇明岛面积，世界最大河口冲积岛、全国第三大岛",
+        "checked": "2026-12-10"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "geo-019",
+    "module": "geo",
+    "type": "match",
+    "stem": "将我国四大高原与其最突出的地表特征一一对应。",
+    "options": {
+      "left": [
+        { "key": "L1", "text": "青藏高原" },
+        { "key": "L2", "text": "内蒙古高原" },
+        { "key": "L3", "text": "黄土高原" },
+        { "key": "L4", "text": "云贵高原" }
+      ],
+      "right": [
+        { "key": "R1", "text": "地面崎岖，石灰岩广布，喀斯特地貌典型" },
+        { "key": "R2", "text": "地面坦荡，起伏平缓，山脉不多" },
+        { "key": "R3", "text": "号称“世界屋脊”，约占全国陆地面积的四分之一" },
+        { "key": "R4", "text": "黄土覆盖最广、黄土地貌最典型，沟壑纵横" }
+      ]
+    },
+    "answer": { "L1": "R3", "L2": "R2", "L3": "R4", "L4": "R1" },
+    "explanation": "中科院地理所对四大高原的概括是：青藏高原号称“世界屋脊”，黄土高原的黄土分布与黄土地貌在世界上最典型，云贵高原地面极其崎岖，内蒙古高原地势坦荡。科普中国进一步说明，云贵高原石灰岩多、喀斯特地形典型，黄土高原地表破碎、沟壑纵横。",
+    "trap": "内蒙古高原与黄土高原大致以长城为界，一个平坦开阔、一个支离破碎，不要因为同在北方就对调。青藏高原约占全国陆地面积的四分之一，中科院地理所称它是世界最高的大高原，不能说成世界面积最大的高原。",
+    "examPoint": "地理/地形/四大高原",
+    "difficulty": 2,
+    "map": {
+      "focus": { "center": [103.0, 35.0], "zoom": 1.4 },
+      "highlight": [
+        { "kind": "province", "ref": 540000, "role": "context", "label": "青藏高原（西藏、青海绝大部分）" },
+        { "kind": "province", "ref": 150000, "role": "context", "label": "内蒙古高原（内蒙古大部分）" },
+        { "kind": "province", "ref": 140000, "role": "context", "label": "黄土高原（山西大部分及陕、甘、宁一部分）" },
+        { "kind": "province", "ref": 520000, "role": "context", "label": "云贵高原（云南、贵州大部分）" }
+      ]
+    },
+    "sources": [
+      {
+        "kind": "official",
+        "title": "中国科学院地理科学与资源研究所·科普阅读《中国的高原》（2007-04-24）",
+        "loc": "检索“世界屋脊”“世界上黄土分布最”",
+        "url": "https://igsnrr.cas.cn/cbkx/kpyd/zgdl/cndm/202009/t20200910_5692376.html",
+        "note": "中科院地理所：四大高原各自的地表特征，青藏高原面积约占全国陆地四分之一、为世界最高大高原",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "media",
+        "title": "科普中国·科学百科《中国四大高原》（2021-12-31）",
+        "loc": "检索“地势崎岖不平”“石灰岩分布广”",
+        "url": "https://www.kepuchina.cn/article/articleinfo?business_type=100&ar_id=349492",
+        "note": "科普中国：四大高原的范围与地貌特征，内蒙古高原与黄土高原大致以长城为界",
+        "checked": "2026-12-10"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "geo-020",
+    "module": "geo",
+    "type": "match",
+    "stem": "将下列海峡与其所在位置一一对应。",
+    "options": {
+      "left": [{ "key": "L1", "text": "琼州海峡" }, { "key": "L2", "text": "台湾海峡" }, { "key": "L3", "text": "渤海海峡" }],
+      "right": [
+        { "key": "R1", "text": "辽东半岛老铁山角与山东半岛北岸蓬莱角之间，沟通渤海与黄海" },
+        { "key": "R2", "text": "海南岛与广东雷州半岛之间，是海南省与广东省的分界" },
+        { "key": "R3", "text": "福建与台湾之间" }
+      ]
+    },
+    "answer": { "L1": "R2", "L2": "R3", "L3": "R1" },
+    "explanation": "海南省政府介绍，海南北面隔琼州海峡与广东分界，海南岛与广东雷州半岛最近处约10海里。福建的概况说福建东面隔台湾海峡与台湾相望。《中华人民共和国版图》说明，渤海经由辽东半岛老铁山角与山东半岛蓬莱角之间的渤海海峡和黄海相通，海峡口有庙岛群岛。",
+    "trap": "渤海海峡连接的是渤海和黄海，不是东海；东海与南海以广东南澳到台湾岛南端一线为界。琼州海峡北岸是广东的雷州半岛，不是广西。",
+    "examPoint": "地理/海洋/海峡",
+    "difficulty": 2,
+    "map": {
+      "focus": { "center": [116.0, 29.0], "zoom": 1.3 },
+      "highlight": [
+        { "kind": "province", "ref": 460000, "role": "context", "label": "琼州海峡南岸：海南" },
+        { "kind": "province", "ref": 440000, "role": "context", "label": "琼州海峡北岸：广东雷州半岛" },
+        { "kind": "province", "ref": 350000, "role": "context", "label": "台湾海峡西岸：福建" },
+        { "kind": "province", "ref": 710000, "role": "context", "label": "台湾海峡东岸：台湾" },
+        { "kind": "province", "ref": 210000, "role": "context", "label": "渤海海峡北岸：辽东半岛" },
+        { "kind": "province", "ref": 370000, "role": "context", "label": "渤海海峡南岸：山东半岛" }
+      ]
+    },
+    "sources": [
+      {
+        "kind": "official",
+        "title": "海南省人民政府网《海南概览》",
+        "loc": "检索“北以琼州海峡与广”“海南岛北与广东雷”",
+        "url": "https://www.hainan.gov.cn/hainan/hngl/list1_tt.shtml",
+        "note": "海南省政府：琼州海峡是海南与广东的分界，海南岛与雷州半岛最近距离",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "福建省委台港澳工作办公室·福建概况《自然地理》（2013-06-08）",
+        "loc": "检索“福建位于我国东南”",
+        "url": "http://www.fjtb.gov.cn/intro/201306/t20130608_4295965.htm",
+        "note": "福建概况：福建东隔台湾海峡与台湾相望",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "中央人民政府驻香港特别行政区联络办公室网站转载中国政府网《中华人民共和国版图》（2014-01-04）",
+        "loc": "检索“渤海位于辽东半岛”“有庙岛群岛绵亘峡”",
+        "url": "https://www.locpg.gov.cn/zggq/2014-01/04/c_125956262.htm",
+        "note": "版图：渤海海峡位置及与黄海相通；东海与南海的分界线",
+        "checked": "2026-12-10"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "geo-021",
+    "module": "geo",
+    "type": "order",
+    "stem": "长江干流不同河段有不同的名称。请按从源头到下游的顺序排列下列河段。",
+    "options": [
+      { "key": "A", "text": "金沙江", "sortLabel": "巴塘河口—宜宾", "ref": { "kind": "label", "ref": "金沙江" } },
+      {
+        "key": "B",
+        "text": "荆江",
+        "sortLabel": "枝城—城陵矶",
+        "ref": { "kind": "lake", "ref": "Dongting Hu", "label": "荆江止于洞庭湖出口城陵矶" }
+      },
+      { "key": "C", "text": "沱沱河", "sortLabel": "江源—当曲口", "ref": { "kind": "river", "ref": "Tuotuo" } },
+      {
+        "key": "D",
+        "text": "川江",
+        "sortLabel": "宜宾—宜昌",
+        "ref": { "kind": "settlement", "ref": "prc:宜宾", "label": "川江起点：宜宾" }
+      },
+      { "key": "E", "text": "通天河", "sortLabel": "当曲口—巴塘河口", "ref": { "kind": "river", "ref": "Tongtian" } }
+    ],
+    "answer": ["C", "E", "A", "D", "B"],
+    "explanation": "中科院地理所介绍长江各段名称：源头到当曲口叫沱沱河，是长江正源；当曲口到玉树巴塘河口叫通天河；巴塘河口到宜宾岷江口叫金沙江；宜宾以下统称长江，其中宜宾到宜昌一段叫川江，湖北枝城到湖南城陵矶一段叫荆江，扬州、镇江以下又叫扬子江。",
+    "trap": "金沙江不是长江最上游的名字，它的上面还有沱沱河、通天河。川江在宜昌以上，荆江在宜昌以下；川江下段从奉节到南津关就是三峡，不要把三峡归到荆江。",
+    "examPoint": "地理/水文/长江河段名称",
+    "difficulty": 3,
+    "map": {
+      "focus": { "center": [102.0, 31.0], "zoom": 1.5 },
+      "highlight": [{ "kind": "label", "ref": "长江", "when": "before" }]
+    },
+    "sources": [
+      {
+        "kind": "official",
+        "title": "中国科学院地理科学与资源研究所·科普阅读《长江》（2007-03-30）",
+        "loc": "检索“长江源头至当曲口”“当曲口至青海省玉”",
+        "url": "https://igsnrr.cas.cn/cbkx/kpyd/zgdl/cnszy/202009/t20200910_5692425.html",
+        "note": "中科院地理所：沱沱河、通天河、金沙江、川江、荆江、扬子江的起讫点",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "安康市水利局·水利百科《长江流域》（2007-09-24）",
+        "loc": "检索“当曲至玉树巴塘河”“宜宾至宜昌长约1”",
+        "url": "https://slj.ankang.gov.cn/Content-128788.html",
+        "note": "安康市水利局：各河段起讫与长度，川江下段奉节至南津关为三峡",
+        "checked": "2026-12-10"
+      }
+    ],
+    "verified": true,
+    "verifyNote": "各段长度两条出处略有出入（如通天河813千米与约820千米），题目只考顺序。"
+  },
+  {
+    "id": "geo-022",
+    "module": "geo",
+    "type": "order",
+    "stem": "按国家公布的山峰高程，将五岳从高到低排序。",
+    "options": [
+      { "key": "A", "text": "东岳泰山（玉皇顶）", "sortLabel": "1532.7米", "ref": { "kind": "gazetteer", "ref": "泰山" } },
+      { "key": "B", "text": "西岳华山（南峰）", "sortLabel": "2154.9米", "ref": { "kind": "gazetteer", "ref": "华山" } },
+      { "key": "C", "text": "南岳衡山（祝融峰）", "sortLabel": "1300.2米", "ref": { "kind": "gazetteer", "ref": "衡山" } },
+      { "key": "D", "text": "北岳恒山（天峰岭）", "sortLabel": "2016.1米", "ref": { "kind": "gazetteer", "ref": "恒山" } },
+      { "key": "E", "text": "中岳嵩山（峻极峰）", "sortLabel": "1491.7米", "ref": { "kind": "gazetteer", "ref": "嵩山" } }
+    ],
+    "answer": ["B", "D", "A", "E", "C"],
+    "explanation": "2007年4月，国家测绘局与建设部公告了泰山等第一批19座名山的高程新数据。五岳中，华山南峰2154.9米，恒山天峰岭2016.1米，泰山玉皇顶1532.7米，嵩山峻极峰1491.7米，衡山祝融峰1300.2米：华山最高，衡山最低。",
+    "trap": "常见误判是以为名气最大的泰山最高，其实它只排第三。恒山与衡山同音，高程却差700多米：北岳恒山天峰岭2016.1米排第二，南岳衡山祝融峰1300.2米最低。",
+    "examPoint": "地理/山地/五岳高程",
+    "difficulty": 3,
+    "map": { "focus": { "center": [113.0, 33.5], "zoom": 2.2 } },
+    "sources": [
+      {
+        "kind": "official",
+        "title": "自然资源部天地图·重要地理信息数据《国家测绘局 建设部关于启用泰山等第一批19座著名山峰高程新数据的公告》（2007-04-27）",
+        "loc": "检索“国家测绘局建设部”“泰山玉皇顶”",
+        "url": "https://zydm.tianditu.gov.cn/gg/",
+        "note": "2007年公告：五岳所列山峰的高程数据",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "文化和旅游部·展览《美在五岳——中国美术馆五岳题材美术作品展》（2024-12-11至2025-04-08）",
+        "loc": "检索“具体所指又几经变”",
+        "url": "https://www.mct.gov.cn/ggfw/zyjzzt/zhanlan/zhanlanwqhg/202501/t20250106_957677.html",
+        "note": "文旅部展览介绍：五岳的指称最终固定为泰山、华山、衡山、恒山、嵩山",
+        "checked": "2026-12-10"
+      }
+    ],
+    "verified": true,
+    "verifyNote": "排序按公告点名的山峰（如嵩山峻极峰）计，没有核实各岳的最高峰是否都是公告所列的那一座。"
+  },
+  {
+    "id": "geo-023",
+    "module": "geo",
+    "type": "card",
+    "stem": "黄土高原：范围、地貌与水土流失",
+    "explanation": "黄土高原是世界上著名的黄土大面积覆盖区，跨青、甘、宁、内蒙古、陕、晋、豫7省区，海拔大多在1000至2000米。长期流水侵蚀把地面切割得十分破碎，沟壑纵横，沟与沟之间的高地分为塬、梁、峁几类。太行山、吕梁山、六盘山把高原分成山西高原、陕甘黄土高原和陇西高原三块。",
+    "trap": "面积数字相差一倍：中科院地理所写约30万平方千米，黄河水利委员会和国家林草局写约64万平方千米，引用时要说明出处。黄河的泥沙主要来自这里；黄河水利委员会引用1990年的全国遥感普查结果，说黄土高原水土流失面积约45.4万平方千米。",
+    "examPoint": "地理/地形/黄土高原",
+    "difficulty": 2,
+    "map": {
+      "focus": { "center": [108.0, 37.0], "zoom": 2 },
+      "highlight": [
+        { "kind": "province", "ref": 630000, "role": "context" },
+        { "kind": "province", "ref": 620000, "role": "context" },
+        { "kind": "province", "ref": 640000, "role": "context" },
+        { "kind": "province", "ref": 150000, "role": "context" },
+        { "kind": "province", "ref": 610000, "role": "context" },
+        { "kind": "province", "ref": 140000, "role": "context" },
+        { "kind": "province", "ref": 410000, "role": "context" },
+        { "kind": "label", "ref": "太行山", "role": "context" },
+        { "kind": "label", "ref": "吕梁山", "role": "context" },
+        { "kind": "label", "ref": "陇山", "role": "context", "label": "六盘山（陇山）" },
+        { "kind": "label", "ref": "黄河", "role": "context" }
+      ]
+    },
+    "sources": [
+      {
+        "kind": "official",
+        "title": "中国科学院地理科学与资源研究所·科普阅读《黄土高原》（2007-04-24）",
+        "loc": "检索“高原横跨青”“面积约30万平方”",
+        "url": "https://igsnrr.cas.cn/cbkx/kpyd/zgdl/cndm/202009/t20200910_5692372.html",
+        "note": "中科院地理所：黄土高原跨7省区、面积约30万平方千米、海拔、侵蚀地貌及塬梁峁，三条山脉把高原分为三部分",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "国家林业和草原局政府网转载新华网《黄土高原的“黄绿之变”》（2026-06-05）",
+        "loc": "检索“是地球上分布最集”",
+        "url": "https://www.forestry.gov.cn/lyj/1/stgtlh/20260605/674023.html",
+        "note": "国家林草局转载新华网：黄土高原总面积64万平方公里",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "水利部黄河水利委员会《黄河流域泥沙系统治理科学研究与工程实践》（2024-06-25）",
+        "loc": "检索“泥沙主要来自于世”“黄土高原总面积6”",
+        "url": "http://www.yrcc.gov.cn/hdjl/jypl/202406/t20240625_432858.html",
+        "note": "黄河水利委员会：黄河泥沙主要来自黄土高原，总面积64.06万平方千米，1990年普查水土流失面积45.4万平方千米",
+        "checked": "2026-12-10"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "geo-024",
+    "module": "geo",
+    "type": "card",
+    "stem": "柴达木盆地：位置、得名与“聚宝盆”",
+    "explanation": "柴达木盆地在青海西北部，四面有昆仑山、祁连山和阿尔金山围绕，面积约25万平方千米，地面从西北向东南缓缓降低，海拔约从3000米降到2600米。“柴达木”在蒙古语里是“盐泽”的意思，盆地低处多盐湖和沼泽。它素有“聚宝盆”之称，海西州政府公布已探明钠盐3216.17亿吨，居全国第一。",
+    "trap": "柴达木盆地在青海，不在新疆。四大盆地中只有它位于地势第一级阶梯，被称为世界海拔最高的盆地；塔里木、准噶尔和四川盆地都在第二级阶梯。“聚宝盆”首先指盐湖资源，也包括石油、煤和多种金属矿。",
+    "examPoint": "地理/地形/四大盆地",
+    "difficulty": 2,
+    "map": {
+      "focus": { "center": [95.0, 37.5], "zoom": 2.5 },
+      "highlight": [
+        { "kind": "province", "ref": 630000, "when": "before" },
+        { "kind": "label", "ref": "昆仑山", "role": "context" },
+        { "kind": "label", "ref": "祁连山", "role": "context" }
+      ]
+    },
+    "sources": [
+      {
+        "kind": "official",
+        "title": "中国科学院地理科学与资源研究所·科普阅读《柴达木盆地》（2007-04-24）",
+        "loc": "检索“位于青海省西北部”“四周被昆仑山脉”",
+        "url": "https://igsnrr.cas.cn/cbkx/kpyd/zgdl/cndm/202009/t20200910_5692364.html",
+        "note": "中科院地理所：柴达木盆地位置、四周山脉、面积、海拔变化、蒙古语含义及盐湖沼泽",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "青海省人民政府网《青海概览》",
+        "loc": "检索“柴达木盆地以”",
+        "url": "http://www.qinghai.gov.cn/dmqh/glp/",
+        "note": "青海省政府：柴达木盆地有“聚宝盆”之称",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "海西州人民政府《柴达木盆地已探明钠盐储量3216.17亿吨居中国首位》（2020-09-22）",
+        "loc": "检索“其中已探明钠盐3”“发布时间”",
+        "url": "https://www.haixi.gov.cn/info/4430/220333.htm",
+        "note": "海西州政府：已探明钠盐储量3216.17亿吨，居全国首位",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "media",
+        "title": "科普中国网《柴达木盆地为什么被称作高原聚宝盆》（2020-08-11）",
+        "loc": "检索“一个处于第一阶梯”“柴达木盆地享有”",
+        "url": "https://www.kepuchina.cn/qinghai/sthj/202008/t20200811_1951859.shtml",
+        "note": "科普中国：四大盆地中唯一处在第一阶梯、世界海拔最高；聚宝盆所指资源",
+        "checked": "2026-12-10"
+      }
+    ],
+    "verified": true,
+    "verifyNote": "钠盐储量各来源不一：海西州政府页面写已探明钠盐3216.17亿吨，科普中国页面写初步探明氯化钠3263亿吨；卡片采用政府页面的数字。"
+  },
+  {
+    "id": "geo-025",
+    "module": "geo",
+    "type": "locate",
+    "stem": "李白《蜀道难》写道：“剑阁峥嵘而崔嵬，一夫当关，万夫莫开。”请在地图上标出古蜀道金牛道上的要隘剑门关。",
+    "poem": { "title": "蜀道难（节选）", "author": "李白", "dynasty": "唐", "text": "剑阁峥嵘而崔嵬，一夫当关，万夫莫开。所守或匪亲，化为狼与豺。" },
+    "answer": { "coord": [105.563, 32.215], "label": "剑门关", "modern": "四川广元剑阁县剑门关镇", "radiusKm": 80 },
+    "explanation": "剑门关在四川广元市剑阁县剑门关镇，处在四川盆地北缘的剑门山中，是古蜀道上的要隘。川北古时有金牛道、阴平道、米仓道三条蜀道，剑门所在的一条就是最重要的金牛道；据人民文摘的介绍，三国时诸葛亮在大剑山中段沿山崖垒石为门，建起剑门关。",
+    "trap": "剑门关在川北的广元剑阁，不在汉中，也不在成都附近；它守的是金牛道，不要和阴平道、米仓道相混。剑门关镇又名剑阁，名字来自诸葛亮在大、小剑山之间架设的阁道。",
+    "examPoint": "地理/关隘/蜀道关隘",
+    "difficulty": 2,
+    "map": {
+      "year": 263,
+      "highlight": [
+        { "kind": "label", "ref": "秦岭", "when": "before" },
+        { "kind": "label", "ref": "嘉陵江", "when": "before" },
+        { "kind": "pass", "ref": "jianmenguan", "role": "answer" },
+        { "kind": "settlement", "ref": "sanguo:成都", "role": "context" }
+      ]
+    },
+    "sources": [
+      {
+        "w": "quantangshi",
+        "loc": "卷162 李白《蜀道难》；检索“劍閣崢嶸而崔嵬”“所守或匪親”",
+        "url": "https://zh.wikisource.org/wiki/全唐詩/卷162",
+        "note": "李白《蜀道难》诗文",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "文化和旅游部数据服务栏目《5A级旅游景区—广元市剑门蜀道剑门关旅游景区》（评定年份2015）",
+        "loc": "检索“位于四川省广元市”“景区地处四川盆地”",
+        "url": "https://sjfw.mct.gov.cn/site/dataservice/culdetails?id=35055&curId=10",
+        "note": "文旅部5A景区资料：剑门关位于剑阁县剑门关镇、四川盆地北缘，是古蜀道要隘",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "media",
+        "title": "人民网·人民文摘《广元千年蜀道的历史印记》（2014-10）",
+        "loc": "检索“古代川北有三条蜀”“剑门蜀道就是其中”",
+        "url": "http://paper.people.com.cn/rmwz/html/2014-10/01/content_1505352.htm",
+        "note": "人民文摘：川北三条蜀道，剑门蜀道即金牛道，诸葛亮垒石建关与剑阁得名",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "encyclopedia",
+        "title": "维基百科「剑门关」",
+        "loc": "检索“唐置剑门关”“三国时诸葛亮修建”",
+        "url": "https://zh.wikipedia.org/wiki/剑门关",
+        "note": "维基百科引《读史方舆纪要》的唐代设关说",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "encyclopedia",
+        "title": "Wikipedia: Jianmen Pass",
+        "loc": "检索“32.21500”",
+        "url": "https://en.wikipedia.org/wiki/Jianmen_Pass",
+        "note": "剑门关坐标（答案点位）",
+        "checked": "2026-12-10"
+      }
+    ],
+    "verified": true,
+    "verifyNote": "设关年代说法不一：文化和旅游部页面与人民文摘说是诸葛亮设关，维基百科引《读史方舆纪要》说唐代置剑门关。题目只考位置，不考设关年代。"
+  },
+  {
+    "id": "geo-026",
+    "module": "geo",
+    "type": "choice",
+    "stem": "2009年国家文物局和国家测绘局公布明长城资源调查成果：明长城西至甘肃嘉峪关，东端起点是（ ）",
+    "options": [
+      { "key": "A", "text": "河北山海关" },
+      { "key": "B", "text": "辽宁虎山" },
+      { "key": "C", "text": "北京八达岭" },
+      { "key": "D", "text": "天津黄崖关" }
+    ],
+    "answer": "B",
+    "explanation": "国家文物局2009年公布的明长城调查数据：明长城东端起于辽宁虎山（约东经124°31′、北纬40°13′），西端到甘肃嘉峪关，自东向西经过辽宁、河北、天津、北京、山西、内蒙古、陕西、宁夏、甘肃、青海10个省区市的156个县，总长8851.8千米。",
+    "trap": "山海关虽被称作“天下第一关”（明洪武十四年，即1381年由徐达主持修建），却不是明长城的东端，它以东还有辽宁境内的一段。西端的嘉峪关始建于洪武五年（1372），比山海关早九年。",
+    "examPoint": "地理/长城/明长城起止",
+    "difficulty": 2,
+    "map": {
+      "focus": { "center": [112.0, 40.0], "zoom": 1.5 },
+      "highlight": [
+        { "kind": "point", "coord": [124.516, 40.222], "label": "辽宁虎山（明长城东端）", "role": "answer" },
+        { "kind": "pass", "ref": "shanhaiguan", "role": "distractor", "label": "山海关（天下第一关，不是东端）" },
+        { "kind": "pass", "ref": "jiayuguan", "role": "context", "label": "嘉峪关（明长城西端）" },
+        { "kind": "event", "ref": "ming:1372", "role": "context", "label": "嘉峪关始建（1372年）" }
+      ]
+    },
+    "sources": [
+      {
+        "kind": "official",
+        "title": "国家文物局《明长城总长8851.8千米》（2009-04-18）",
+        "loc": "检索“明长城东起辽宁虎”“东经124°30”",
+        "url": "http://www.ncha.gov.cn/art/2009/4/18/art_722_112099.html",
+        "note": "国家文物局：明长城东起辽宁虎山（附坐标，用作答案点位）、西至嘉峪关，经10省区市156县，总长8851.8千米",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "河北省人民政府网《山海关景区》（2024-08-09）",
+        "loc": "检索“天下第一关是明洪”",
+        "url": "http://www.hebei.gov.cn/columns/a69ebe8a-e43f-466e-8406-1de577535972/202408/09/94c60101-e566-43f8-82cb-c0c2d9bbe6a2.html",
+        "note": "河北省政府：山海关于明洪武十四年由徐达主持修建",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "media",
+        "title": "中国甘肃网《【小陇画报·550期】嘉峪雄关遥望丝路 边塞烽烟回响千年》（2026-08-31）",
+        "loc": "检索“明代万里长城的西”“明洪武五年”",
+        "url": "http://gansu.gscn.com.cn/system/2026/08/31/013548688.shtml",
+        "note": "中国甘肃网：嘉峪关为明长城西端起点，洪武五年冯胜选址筑关",
+        "checked": "2026-12-10"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "geo-027",
+    "module": "geo",
+    "type": "order",
+    "stem": "将下列长城关隘按所在位置由西向东排列。",
+    "options": [
+      { "key": "A", "text": "居庸关", "sortLabel": "东经116.1°", "ref": { "kind": "pass", "ref": "juyongguan" } },
+      { "key": "B", "text": "嘉峪关", "sortLabel": "东经98.2°", "ref": { "kind": "pass", "ref": "jiayuguan" } },
+      { "key": "C", "text": "山海关", "sortLabel": "东经119.8°", "ref": { "kind": "pass", "ref": "shanhaiguan" } },
+      { "key": "D", "text": "娘子关", "sortLabel": "东经113.9°", "ref": { "kind": "pass", "ref": "niangziguan" } },
+      { "key": "E", "text": "雁门关", "sortLabel": "东经112.9°", "ref": { "kind": "pass", "ref": "yanmenguan" } }
+    ],
+    "answer": ["B", "E", "D", "A", "C"],
+    "explanation": "按经度由西向东：嘉峪关约在东经98.2°（甘肃，明长城西端），雁门关约112.9°（山西代县），娘子关约113.9°（山西平定，地处井陉西口），居庸关约116.1°（北京昌平），山海关约119.8°（河北秦皇岛）。",
+    "trap": "雁门关、娘子关都在山西，最容易排反：雁门关在晋北代县，娘子关在晋东的平定，紧挨河北，更靠东。居庸关在北京昌平，是从北面进入北京的门户；山海关在秦皇岛的渤海边，是这五关中最东的一座。",
+    "examPoint": "地理/关隘/长城关隘方位",
+    "difficulty": 3,
+    "map": {
+      "focus": { "center": [109.0, 39.5], "zoom": 1.5 },
+      "highlight": [{ "kind": "label", "ref": "太行山", "role": "context" }]
+    },
+    "sources": [
+      {
+        "kind": "official",
+        "title": "国家文物局《明长城总长8851.8千米》（2009-04-18）",
+        "loc": "检索“西至甘肃嘉峪关”",
+        "url": "http://www.ncha.gov.cn/art/2009/4/18/art_722_112099.html",
+        "note": "国家文物局：明长城西至嘉峪关",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "media",
+        "title": "光明网转中国新闻网《雁门关下文旅兴 长城古隘焕新机》（2025-09-15）",
+        "loc": "检索“走进位于山西省忻”",
+        "url": "https://m.gmw.cn/2025-09/15/content_1304148841.htm",
+        "note": "中国新闻网：雁门关景区在山西忻州代县",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "media",
+        "title": "长城国家文化公园网《娘子关》（2022-05-30）",
+        "loc": "检索“娘子关位于山西省”“太行山脉西侧河北”",
+        "url": "http://changcheng.ctnews.com.cn/2022-05/30/content_124352.html",
+        "note": "长城国家文化公园网：娘子关在平定县东北、太行山西侧、井陉县西口",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "河北省人民政府网《山海关景区》（2024-08-09）",
+        "loc": "检索“天下第一关位于河”“在渤海之滨闪耀”",
+        "url": "http://www.hebei.gov.cn/columns/a69ebe8a-e43f-466e-8406-1de577535972/202408/09/94c60101-e566-43f8-82cb-c0c2d9bbe6a2.html",
+        "note": "河北省政府：山海关在秦皇岛山海关古城、渤海之滨",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "encyclopedia",
+        "title": "Wikipedia: Jiayu Pass",
+        "loc": "检索“39.80139”",
+        "url": "https://en.wikipedia.org/wiki/Jiayu_Pass",
+        "note": "嘉峪关坐标（排序用经度）",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "encyclopedia",
+        "title": "Wikipedia: Yanmen Pass",
+        "loc": "检索“39.18694”",
+        "url": "https://en.wikipedia.org/wiki/Yanmen_Pass",
+        "note": "雁门关坐标（排序用经度）",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "encyclopedia",
+        "title": "Wikipedia: Niangzi Pass",
+        "loc": "检索“37.96703”",
+        "url": "https://en.wikipedia.org/wiki/Niangzi_Pass",
+        "note": "娘子关坐标（排序用经度）",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "encyclopedia",
+        "title": "Wikipedia: Juyong Pass",
+        "loc": "检索“40.2882°”",
+        "url": "https://en.wikipedia.org/wiki/Juyong_Pass",
+        "note": "居庸关坐标（排序用经度）",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "encyclopedia",
+        "title": "Wikipedia: Shanhai Pass",
+        "loc": "检索“40.00944”",
+        "url": "https://en.wikipedia.org/wiki/Shanhai_Pass",
+        "note": "山海关坐标（排序用经度）",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "media",
+        "title": "北京日报客户端《打卡昌平新地标——居庸关长城》（2024-10-08）",
+        "loc": "检索“打卡昌平新地标”“居庸关是从北面进”",
+        "url": "https://xinwen.bjd.com.cn/content/s6704f8f0d5de1334fd9f3407.html",
+        "note": "居庸关是昌平的长城关隘，是从北面进入北京的门户",
+        "checked": "2026-12-10"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "geo-028",
+    "module": "geo",
+    "type": "choice",
+    "stem": "太行山中段，山西通往河北的井陉西口有一座关隘，原名“苇泽关”，后来因唐代平阳公主的“娘子军”而改了名字。这座关隘是（ ）",
+    "options": [
+      { "key": "A", "text": "雁门关" },
+      { "key": "B", "text": "居庸关" },
+      { "key": "C", "text": "紫荆关" },
+      { "key": "D", "text": "娘子关" }
+    ],
+    "answer": "D",
+    "explanation": "据长城国家文化公园网的介绍，娘子关在山西平定县东北，位于太行山西侧、河北井陉县西口。它本名苇泽关，唐代平阳公主曾领兵守在这里，她的部队被称为“娘子军”，关名由此而来；现存关城是明代修筑的，有“万里长城第九关”之称。",
+    "trap": "同在太行山一线：紫荆关在河北易县西北，处在“太行八陉”的第七陉蒲阴陉，与居庸关、倒马关合称“内三关”；居庸关在北京昌平，也在太行八陉之列。雁门关在晋北忻州代县，离井陉很远。",
+    "examPoint": "地理/关隘/太行八陉",
+    "difficulty": 2,
+    "map": {
+      "focus": { "center": [114.3, 38.9], "zoom": 3.2 },
+      "highlight": [
+        { "kind": "label", "ref": "太行山", "when": "before" },
+        { "kind": "pass", "ref": "niangziguan", "role": "answer" },
+        { "kind": "gazetteer", "ref": "井陉", "role": "context", "label": "井陉" },
+        { "kind": "pass", "ref": "zijingguan", "role": "distractor", "label": "紫荆关（易县·蒲阴陉）" },
+        { "kind": "pass", "ref": "juyongguan", "role": "distractor", "label": "居庸关（北京昌平）" },
+        { "kind": "pass", "ref": "yanmenguan", "role": "distractor", "label": "雁门关（代县）" }
+      ]
+    },
+    "sources": [
+      {
+        "kind": "media",
+        "title": "长城国家文化公园网《娘子关》（2022-05-30）",
+        "loc": "检索“娘子关位于山西省”“太行山脉西侧河北”",
+        "url": "http://changcheng.ctnews.com.cn/2022-05/30/content_124352.html",
+        "note": "长城国家文化公园网：娘子关位置、原名苇泽关、得名于平阳公主的娘子军、现存关城为明代所筑",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "易县人民政府网《紫荆关》",
+        "loc": "检索“坐落在河北省保定”“与居庸关”",
+        "url": "https://www.bdyixian.gov.cn/col/1673577921821/2023/01/16/1673849542096.html",
+        "note": "易县政府：紫荆关位置、内三关、太行八陉第七陉（页面把“陉”误作“径”）",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "media",
+        "title": "光明网转中国新闻网《雁门关下文旅兴 长城古隘焕新机》（2025-09-15）",
+        "loc": "检索“走进位于山西省忻”",
+        "url": "https://m.gmw.cn/2025-09/15/content_1304148841.htm",
+        "note": "中国新闻网：雁门关在忻州代县",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "media",
+        "title": "北京日报客户端《打卡昌平新地标——居庸关长城》（2024-10-08）",
+        "loc": "检索“打卡昌平新地标”“太行八陉”",
+        "url": "https://xinwen.bjd.com.cn/content/s6704f8f0d5de1334fd9f3407.html",
+        "note": "居庸关是昌平的长城关隘，属“天下九塞”“太行八陉”之列",
+        "checked": "2026-12-10"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "geo-029",
+    "module": "geo",
+    "type": "choice",
+    "stem": "《吕氏春秋·有始》列“天下九塞”：大汾、冥阨、荆阮、方城、殽、井陉、令疵、句注、居庸。其中今位于北京昌平、属于“太行八陉”的一塞是（ ）",
+    "options": [
+      { "key": "A", "text": "井陉" },
+      { "key": "B", "text": "居庸" },
+      { "key": "C", "text": "句注" },
+      { "key": "D", "text": "殽" }
+    ],
+    "answer": "B",
+    "explanation": "九塞中的“居庸”就是居庸关。北京日报介绍，居庸关是北京昌平的长城关隘，是“天下九塞”之一，也在“太行八陉”之列，是从北面进入北京的门户。",
+    "trap": "井陉也在九塞之中，但它在河北井陉一带，西口是山西平定的娘子关，不在北京。题干中“今位于北京昌平”是区分两者的关键。",
+    "examPoint": "地理/关隘/天下九塞",
+    "difficulty": 2,
+    "map": {
+      "focus": { "center": [115.5, 39.6], "zoom": 3.2 },
+      "highlight": [
+        { "kind": "label", "ref": "太行山", "when": "before" },
+        { "kind": "pass", "ref": "juyongguan", "role": "answer", "label": "居庸关（天下九塞之一）" },
+        { "kind": "gazetteer", "ref": "井陉", "role": "distractor", "label": "井陉（九塞之一，在河北）" },
+        { "kind": "pass", "ref": "niangziguan", "role": "context", "label": "娘子关（井陉西口）" }
+      ]
+    },
+    "sources": [
+      {
+        "kind": "primary",
+        "title": "《吕氏春秋》卷十三 有始览·有始（维基文库）",
+        "loc": "卷十三 有始览·有始；检索“何謂九塞”",
+        "url": "https://zh.wikisource.org/wiki/呂氏春秋/卷十三",
+        "note": "《吕氏春秋·有始》列出九塞名单",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "media",
+        "title": "北京日报客户端《打卡昌平新地标——居庸关长城》（2024-10-08）",
+        "loc": "检索“打卡昌平新地标”“太行八陉”",
+        "url": "https://xinwen.bjd.com.cn/content/s6704f8f0d5de1334fd9f3407.html",
+        "note": "北京日报：居庸关是昌平的长城关隘，为天下九塞之一、太行八陉之一，是从北面进入北京的门户",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "media",
+        "title": "长城国家文化公园网《娘子关》（2022-05-30）",
+        "loc": "检索“娘子关位于山西省”“太行山脉西侧河北”",
+        "url": "http://changcheng.ctnews.com.cn/2022-05/30/content_124352.html",
+        "note": "长城国家文化公园网：娘子关在平定、井陉西口",
+        "checked": "2026-12-10"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "geo-030",
+    "module": "geo",
+    "type": "locate",
+    "stem": "《史记·孟尝君列传》载孟尝君逃离秦国，夜半至函谷关，“关法鸡鸣而出客”，门客学鸡叫才得出关。请在地图上标出战国时秦国函谷关的位置。",
+    "answer": { "coord": [110.92, 34.63], "label": "函谷关（秦关）", "modern": "河南三门峡灵宝市", "radiusKm": 40 },
+    "explanation": "秦函谷关在今河南三门峡市灵宝境内，处在豫、陕、晋三省交界处。关建在山谷里，又深又险，像个匣子，所以叫“函谷”。它西靠高原、东临深涧、南连秦岭、北边是黄河，是古时西往长安、东去洛阳的必经之路，孟尝君学鸡叫出关的故事就发生在这里。",
+    "trap": "《汉书·武帝纪》记元鼎三年把函谷关迁到新安，旧关所在设弘农县，所以今洛阳新安县还有一座汉函谷关遗址。题目问的是战国秦关，应落在灵宝，不是更靠东的新安。",
+    "examPoint": "地理/关隘/古今对照",
+    "difficulty": 2,
+    "map": {
+      "year": -300,
+      "highlight": [
+        { "kind": "label", "ref": "黄河", "when": "before" },
+        { "kind": "label", "ref": "渭水", "when": "before" },
+        { "kind": "pass", "ref": "hanguguan", "role": "answer" },
+        { "kind": "settlement", "ref": "zhanguo:洛阳", "role": "context" }
+      ]
+    },
+    "sources": [
+      {
+        "w": "shiji",
+        "loc": "卷75 孟尝君列传；检索“夜半至函谷關”“關法鷄鳴而出客”",
+        "url": "https://zh.wikisource.org/wiki/史記/卷075",
+        "note": "《史记·孟尝君列传》：孟尝君夜半到函谷关，关法鸡鸣才放行，门客学鸡叫得以出关",
+        "checked": "2026-12-10"
+      },
+      {
+        "w": "hanshu",
+        "loc": "卷6 武帝纪 元鼎三年；检索“元鼎元年夏五月”“徙函谷關於新安”",
+        "url": "https://zh.wikisource.org/wiki/漢書/卷006",
+        "note": "元鼎三年迁函谷关于新安，旧关所在设弘农县",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "灵宝市人民政府《函谷关历史文化旅游区》（2026-01-16）",
+        "loc": "检索“位于豫秦晋三省交”“因关在谷中”",
+        "url": "https://www.lingbao.gov.cn/16031/616500000/1265843.html",
+        "note": "灵宝市政府：函谷关在三省交界的灵宝境内，得名原因及四面地形",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "三门峡市人民政府《函谷关》（2026-06-15）",
+        "loc": "检索“是古代西去长安”",
+        "url": "https://www.smx.gov.cn/4138/614864448/732657.html",
+        "note": "三门峡市政府：函谷关是长安与洛阳之间的交通要道",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "encyclopedia",
+        "title": "Wikipedia: Hangu Pass",
+        "loc": "检索“34.63°N1”“theQin-e”",
+        "url": "https://en.wikipedia.org/wiki/Hangu_Pass",
+        "note": "函谷关坐标（答案点位）；英文维基区分灵宝秦关与新安汉关",
+        "checked": "2026-12-10"
+      }
+    ],
+    "verified": true,
+    "verifyNote": "满分半径取40公里，图上约55、60公里外的安邑、蒲坂不算答对。"
+  },
+  {
+    "id": "geo-031",
+    "module": "geo",
+    "type": "choice",
+    "stem": "唐开元四年（716年），张九龄奉命开凿大庾岭新路；北宋时，岭上又筑起关楼，立石“梅关”。梅关今位于（ ）",
+    "options": [
+      { "key": "A", "text": "广东南雄与江西大余交界处" },
+      { "key": "B", "text": "湖南郴州与广东韶关交界处" },
+      { "key": "C", "text": "广西兴安与湖南永州交界处" },
+      { "key": "D", "text": "福建浦城与浙江江山交界处" }
+    ],
+    "answer": "A",
+    "explanation": "梅岭即大庾岭，是五岭中最东的一座。唐开元四年（716），韶州曲江人张九龄告病回乡时路过这里，奏请另开新路，修成了能容五辆马车并行的大道；北宋嘉祐八年（1063）岭上又建关楼、立石题名“梅关”。大庾岭横在广东、江西之间，梅关就在今广东南雄与江西大余的交界处。",
+    "trap": "要分清“开路”和“筑关”：张九龄开的是大庾岭路（716年），“梅关”关楼到北宋才建。广西兴安一带位于湘桂走廊，那里著名的古代工程是连通湘江与漓江的灵渠，与梅关无关。",
+    "examPoint": "地理/交通/古道关隘",
+    "difficulty": 2,
+    "map": {
+      "year": 716,
+      "highlight": [
+        { "kind": "label", "ref": "南岭", "when": "before" },
+        { "kind": "pass", "ref": "meiguan", "role": "answer" },
+        { "kind": "event", "ref": "tang:716", "role": "context" },
+        { "kind": "gazetteer", "ref": "韶州", "role": "context", "label": "韶州（张九龄故乡曲江）" },
+        { "kind": "gazetteer", "ref": "赣州", "role": "context" }
+      ]
+    },
+    "sources": [
+      {
+        "w": "quantangwen",
+        "loc": "卷291 张九龄《开大庾岭路记》；检索“開大庾嶺路記”“開元四載冬十有一”",
+        "url": "https://zh.wikisource.org/wiki/全唐文/卷0291",
+        "note": "张九龄《开大庾岭路记》：开元四年受命开路，路宽可并行五辆车",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "广东省人民政府地方志办公室《韶关史话｜不一样的“梅岭三章”》（2023-08-17）",
+        "loc": "检索“居五岭最东”“韶州曲江人”",
+        "url": "http://dfz.gd.gov.cn/zjgd/content/mpost_4237761.html",
+        "note": "广东省地方志办公室：梅岭居五岭最东；张九龄716年开路；1063年筑关楼立“梅关”石",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "广东省科学院广州地理研究所《梅关古道：古代南北经济文化交流的枢纽》",
+        "loc": "检索“横亘在粤赣两省之”“时任广东转运使的”",
+        "url": "http://www.gig.gdas.ac.cn/kxcb/dlzs/t18788.html",
+        "note": "广东省科学院地理所：大庾岭在南雄与大余交界处；记筑关者为蔡抗",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "中央纪委国家监委网站《文物说史丨汉风越韵润岭南，一起欣赏广州秦汉考古成果展》",
+        "loc": "检索“兴安位于湘桂走廊”“灵渠沟通了湘江和”",
+        "url": "http://m.ccdi.gov.cn/content/ba/29/80927.html",
+        "note": "中纪委网站展览介绍：兴安位于湘桂走廊，灵渠连通湘江、漓江",
+        "checked": "2026-12-10"
+      }
+    ],
+    "verified": true,
+    "verifyNote": "筑梅关的人说法不一：广东省地方志办公室说是江西提刑蔡挺，广东省科学院广州地理研究所说是广东转运使蔡抗。两说都在北宋，不影响答案，解析只写“北宋嘉祐八年筑关”。"
+  },
+  {
+    "id": "geo-032",
+    "module": "geo",
+    "type": "locate",
+    "stem": "《史记》载秦攻百越时“使监禄凿渠运粮”。这条沟通湘江与漓江的运河就是灵渠，请在地图上标出它的位置。",
+    "answer": { "coord": [110.69, 25.599], "label": "灵渠", "modern": "广西桂林兴安县", "radiusKm": 40 },
+    "explanation": "广西文旅厅的介绍说，灵渠在广西兴安县，公元前214年开通。渠水由东向西，一头接兴安东面的海洋河（湘江源头），一头接西面的大溶江（漓江源头）。湘江属长江水系，漓江属珠江水系，灵渠因此把两大水系连了起来。",
+    "trap": "灵渠在广西兴安，不在湖南。兴安处在越城岭与海洋山之间的湘桂走廊上，北流的海洋河和南流的大溶江在这里相距很近，灵渠就开在两者之间。它连接的是长江与珠江两个水系，不是黄河与淮河。",
+    "examPoint": "地理/水利工程/古代运河",
+    "difficulty": 2,
+    "map": {
+      "year": -214,
+      "highlight": [
+        { "kind": "label", "ref": "湘水", "when": "before" },
+        { "kind": "label", "ref": "珠江", "when": "before" },
+        { "kind": "label", "ref": "南岭", "when": "before" },
+        { "kind": "event", "ref": "qin:-214", "role": "answer" },
+        { "kind": "milestone", "ref": "qin:-214", "role": "context" }
+      ]
+    },
+    "sources": [
+      {
+        "w": "shiji",
+        "loc": "卷112 平津侯主父列传 严安上书；检索“使監祿鑿渠運糧”“南攻百越”",
+        "url": "https://zh.wikisource.org/wiki/史記/卷112",
+        "note": "《史记》严安上书：秦攻百越时派监禄开渠运粮",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "广西壮族自治区人民政府门户网站《灵渠》（2022-12-08，来源广西壮族自治区文化和旅游厅）",
+        "loc": "检索“位于广西壮族自治”“灵渠流向由东向西”",
+        "url": "http://www.gxzf.gov.cn/mlgxi/gxly_29594/lsrwjg/t14178879.shtml",
+        "note": "广西政府网：灵渠位置、开通年份、流向及所接的海洋河与大溶江",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "中央纪委国家监委网站《文物说史丨汉风越韵润岭南，一起欣赏广州秦汉考古成果展》",
+        "loc": "检索“漓江属于珠江水系”“湘江属于长江水系”",
+        "url": "http://m.ccdi.gov.cn/content/ba/29/80927.html",
+        "note": "中纪委网站：湘江属长江水系、漓江属珠江水系，灵渠沟通两者；兴安位于湘桂走廊",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "encyclopedia",
+        "title": "维基百科「灵渠」",
+        "loc": "检索“25.59893”",
+        "url": "https://zh.wikipedia.org/wiki/灵渠",
+        "note": "灵渠坐标（答案点位）",
+        "checked": "2026-12-10"
+      }
+    ],
+    "verified": true,
+    "verifyNote": "满分半径取40公里，图上约54公里外的桂林不算答对。"
+  },
+  {
+    "id": "geo-033",
+    "module": "geo",
+    "type": "choice",
+    "stem": "都江堰三大主体工程中，作为内江进水口、形似瓶颈，除引水外还能控制进水流量的是（ ）",
+    "options": [
+      { "key": "A", "text": "鱼嘴" },
+      { "key": "B", "text": "飞沙堰" },
+      { "key": "C", "text": "宝瓶口" },
+      { "key": "D", "text": "百丈堤" }
+    ],
+    "answer": "C",
+    "explanation": "都江堰在四川都江堰市城西的岷江上，公元前256年由秦蜀郡守李冰父子主持修建。三大主体工程各有分工：鱼嘴是江心的分水堤，把岷江分成用于灌溉的内江和用于排洪的外江；飞沙堰在分水堤中段，负责泄洪并减少泥沙淤积；宝瓶口是内江的进水口，形状像瓶颈，既引水又能控制进水量。",
+    "trap": "鱼嘴管分水，飞沙堰管泄洪排沙，宝瓶口管引水控流，三者常被张冠李戴。百丈堤、人字堤是附属工程，不在三大主体工程之内。",
+    "examPoint": "地理/水利工程/都江堰",
+    "difficulty": 1,
+    "map": {
+      "focus": { "center": [103.9, 30.85], "zoom": 4 },
+      "highlight": [
+        { "kind": "label", "ref": "岷江", "role": "context" },
+        { "kind": "event", "ref": "zhanguo:-256", "role": "context", "label": "都江堰（前256年）" },
+        { "kind": "settlement", "ref": "prc:成都", "role": "context" }
+      ]
+    },
+    "sources": [
+      {
+        "kind": "official",
+        "title": "四川省人民政府网站《都江堰》（2024-04-19）",
+        "loc": "检索“宝瓶口三大主体工”“人字堤等附属工程”",
+        "url": "https://www.sc.gov.cn/10462/c112190/2024/4/19/4aa0284ab79d4d858e0b6989108fa68b.shtml",
+        "note": "四川省政府：三大主体工程及各自作用，百丈堤、人字堤属附属工程",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "水利部水利文明网《以水为师都江堰》（2022-09-03）",
+        "loc": "检索“都江堰位于四川省”“在蜀守李冰父子的”",
+        "url": "http://slwm.mwr.gov.cn/wllm/rhal/n01/202209/t20220903_1337304.html",
+        "note": "水利文明网：都江堰位置，公元前256年李冰父子主持修建",
+        "checked": "2026-12-10"
+      },
+      {
+        "w": "shiji",
+        "loc": "卷29 河渠书；检索“蜀守冰鑿離碓”",
+        "url": "https://zh.wikisource.org/wiki/史記/卷029",
+        "note": "《史记·河渠书》：蜀守李冰开凿离碓、消除水患",
+        "checked": "2026-12-10"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "geo-034",
+    "module": "geo",
+    "type": "match",
+    "stem": "将下列古代水利工程与其特征一一对应。",
+    "options": {
+      "left": [
+        { "key": "L1", "text": "鸿沟" },
+        { "key": "L2", "text": "郑国渠" },
+        { "key": "L3", "text": "邗沟" },
+        { "key": "L4", "text": "坎儿井" }
+      ],
+      "right": [
+        { "key": "R1", "text": "由竖井、暗渠、明渠、涝坝构成，利用渗入戈壁的冰雪融水灌溉" },
+        { "key": "R2", "text": "在荥阳一带引黄河水向东南，与济、汝、淮、泗等水相通" },
+        { "key": "R3", "text": "春秋末吴国所开，自扬州至淮安，连接长江与淮河" },
+        { "key": "R4", "text": "引泾水沿北山向东注入洛水，使关中成为沃野" }
+      ]
+    },
+    "answer": { "L1": "R2", "L2": "R4", "L3": "R3", "L4": "R1" },
+    "explanation": "《史记·河渠书》记载，在荥阳一带引黄河水向东南开鸿沟，与济、汝、淮、泗等水相通；韩国水工郑国替秦国开渠，引泾水沿北山东流注入洛水，关中从此成为沃野。《左传》记吴国“城邗，沟通江、淮”，即公元前486年吴王夫差开凿的邗沟。吐鲁番的坎儿井由竖井、暗渠、明渠、涝坝组成，水源是渗入戈壁的冰雪融水。",
+    "trap": "郑国渠引的是泾水、注入洛水，不是渭水；鸿沟引的是黄河；邗沟连接长江与淮河，是大运河最早开凿的一段。坎儿井虽叫“井”，其实是一条地下水渠，竖井只用于施工和通风。",
+    "examPoint": "地理/水利工程/古代运河与灌渠",
+    "difficulty": 3,
+    "map": {
+      "year": -246,
+      "focus": { "center": [104.0, 37.0], "zoom": 1.4 },
+      "highlight": [
+        { "kind": "milestone", "ref": "zhanguo:-246", "role": "context" },
+        { "kind": "label", "ref": "泾水", "role": "context" },
+        { "kind": "settlement", "ref": "prc:扬州", "role": "context", "label": "邗沟起点（今扬州）" },
+        { "kind": "settlement", "ref": "prc:淮安", "role": "context", "label": "邗沟入淮处（今淮安）" }
+      ]
+    },
+    "sources": [
+      {
+        "w": "shiji",
+        "loc": "卷29 河渠书；检索“滎陽下引河東南為”“與濟、汝、淮、泗”",
+        "url": "https://zh.wikisource.org/wiki/史記/卷029",
+        "note": "《史记·河渠书》：鸿沟引黄河东南流与济汝淮泗相会；郑国渠引泾注洛，关中成沃野",
+        "checked": "2026-12-10"
+      },
+      {
+        "w": "zuozhuanzhengyi",
+        "loc": "卷58 哀公九年；检索“吳城邗，溝通江、”",
+        "url": "https://zh.wikisource.org/wiki/春秋左傳正義/卷58",
+        "note": "《左传》哀公九年：吴筑邗城，开沟连通长江与淮河",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "media",
+        "title": "中国新闻网《大运河开凿始于春秋时期 吴王夫差开凿“邗沟”》（2014-06-23）",
+        "loc": "检索“吴王夫差开凿了从”“这是大运河最早的”",
+        "url": "https://www.chinanews.com.cn/cul/2014/06-23/6308850.shtml",
+        "note": "中国新闻网：公元前486年吴王夫差开凿扬州至淮安的邗沟，是大运河最早的河段",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "新疆维吾尔自治区人民政府网《我国新添4处世界灌溉工程遗产 吐鲁番坎儿井入选》（2024-09-03）",
+        "loc": "检索“主要由竖井”“它虽然叫做井”",
+        "url": "https://www.xinjiang.gov.cn/xinjiang/dzdt/202409/5692c03a0b764300891619cbea0ae726.shtml",
+        "note": "新疆政府网：坎儿井的四个组成部分；名为井实为渠，竖井用于施工和通风",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "吐鲁番市人民政府网《地下长城－坎儿井》（2015-08-22）",
+        "loc": "检索“吐鲁番盆地北有博”“大量冰雪融水”",
+        "url": "https://www.tlf.gov.cn/tlfs/c106449/201508/05548b2bde6d49dbbf2ef4d9f8b07dc5.shtml",
+        "note": "吐鲁番市政府：盆地北面山地的冰雪融水渗入戈壁形成潜流，是坎儿井水源",
+        "checked": "2026-12-10"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "geo-035",
+    "module": "geo",
+    "type": "choice",
+    "stem": "中国古都学会认定的“八大古都”中不包括（ ）",
+    "options": [
+      { "key": "A", "text": "安阳" },
+      { "key": "B", "text": "郑州" },
+      { "key": "C", "text": "杭州" },
+      { "key": "D", "text": "咸阳" }
+    ],
+    "answer": "D",
+    "explanation": "2004年11月，中国古都学会确认郑州为第八大古都。郑州市文物局转载的《郑州日报》列出的八大古都是北京、西安、杭州、南京、洛阳、开封、安阳、郑州，咸阳不在其中。",
+    "trap": "郑州是2004年最后加入的第八个，容易被误以为不在名单里；安阳则是原先“七大古都”里最后认定的。八大古都是中国古都学会确认的名单，不能凭“当过都城”去推断。",
+    "examPoint": "地理/人文地理/八大古都",
+    "difficulty": 1,
+    "map": {
+      "focus": { "center": [114.0, 34.0], "zoom": 1.8 },
+      "highlight": [
+        { "kind": "settlement", "ref": "prc:咸阳", "role": "answer", "label": "咸阳：不在八大古都名单" },
+        { "kind": "settlement", "ref": "prc:北京", "role": "context" },
+        { "kind": "settlement", "ref": "prc:西安", "role": "context" },
+        { "kind": "settlement", "ref": "prc:杭州", "role": "context" },
+        { "kind": "settlement", "ref": "prc:南京", "role": "context" },
+        { "kind": "settlement", "ref": "prc:洛阳", "role": "context" },
+        { "kind": "settlement", "ref": "prc:开封", "role": "context" },
+        { "kind": "settlement", "ref": "prc:安阳", "role": "context" },
+        { "kind": "settlement", "ref": "prc:郑州", "role": "context", "label": "郑州（2004年列为第八大古都）" }
+      ]
+    },
+    "sources": [
+      {
+        "kind": "official",
+        "title": "郑州市文物局转载《郑州日报》《郑州荣列中国八大古都20年》（2024-08-21）",
+        "loc": "检索“郑州八大古都”“郑州在中国古都学”",
+        "url": "https://wwj.zhengzhou.gov.cn/mtgz/8623170.jhtml",
+        "note": "郑州市文物局转载：八大古都名单，2004年11月郑州被列为第八大古都",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "media",
+        "title": "新浪网转大河报《河南郑州获中国古都学会正式确认为第八大古都》（2004-11-04）",
+        "loc": "检索“中国古都学会正式”“安阳是最后一个被”",
+        "url": "http://news.sina.com.cn/c/2004-11-04/12254812352.shtml",
+        "note": "大河报：中国古都学会确认郑州为第八大古都；安阳是七大古都中最后认定的",
+        "checked": "2026-12-10"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "geo-036",
+    "module": "geo",
+    "type": "choice",
+    "stem": "南京素有“六朝古都”之称。下列曾在南京建都的政权中，不属于“六朝”的是（ ）",
+    "options": [
+      { "key": "A", "text": "孙吴" },
+      { "key": "B", "text": "东晋" },
+      { "key": "C", "text": "南朝陈" },
+      { "key": "D", "text": "南唐" }
+    ],
+    "answer": "D",
+    "explanation": "南京市的“南京与台湾”网站介绍：公元229年孙权在南京建都，之后东晋以及南朝的宋、齐、梁、陈先后定都于此，合称“六朝”。唐朝灭亡后的南唐也以金陵为都，但不算在六朝里。“金陵”一名来自前333年楚威王在石头城修筑的金陵邑。",
+    "trap": "“六朝”是孙吴、东晋和南朝宋、齐、梁、陈。南唐、明朝、太平天国和1927年成立的南京国民政府也都在南京建过都，但不属于“六朝”。",
+    "examPoint": "地理/人文地理/古都",
+    "difficulty": 2,
+    "map": {
+      "year": 937,
+      "highlight": [
+        { "kind": "milestone", "ref": "wudai:937", "role": "answer", "label": "937年南唐定都金陵（不属六朝）" },
+        { "kind": "event", "ref": "dongjin:317", "role": "context", "label": "建康：东晋建立（317年）" },
+        { "kind": "settlement", "ref": "sanguo:建业", "role": "context", "label": "建业（孙吴都城，229年起）" }
+      ]
+    },
+    "sources": [
+      {
+        "kind": "official",
+        "title": "南京市“南京与台湾”网站《南京历史沿革》（2021-08-24）",
+        "loc": "检索“于石头城筑金陵邑”“229年”",
+        "url": "https://tb.nanjing.gov.cn/njjj/lsyg/",
+        "note": "南京市台办网站：金陵得名；孙权建都与六朝；南唐定都金陵；太平天国与南京国民政府也定都南京",
+        "checked": "2026-12-10"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "geo-037",
+    "module": "geo",
+    "type": "match",
+    "stem": "将下列古地名与今地名一一对应。",
+    "options": {
+      "left": [
+        { "key": "L1", "text": "金陵" },
+        { "key": "L2", "text": "临安" },
+        { "key": "L3", "text": "江陵" },
+        { "key": "L4", "text": "北宋东京" },
+        { "key": "L5", "text": "北宋西京" }
+      ],
+      "right": [
+        { "key": "R1", "text": "洛阳" },
+        { "key": "R2", "text": "荆州" },
+        { "key": "R3", "text": "南京" },
+        { "key": "R4", "text": "开封" },
+        { "key": "R5", "text": "杭州" }
+      ]
+    },
+    "answer": { "L1": "R3", "L2": "R5", "L3": "R2", "L4": "R4", "L5": "R1" },
+    "explanation": "南京古称金陵，名字来自前333年楚威王在石头城修筑的金陵邑。《宋史·地理志》记临安府原为杭州，东京即开封，河南府为西京（洛阳）。荆州古时又叫江陵，春秋战国时是楚国国都所在地。",
+    "trap": "北宋东京是开封，西京才是洛阳，不要把两京对调。古江陵指今荆州市荆州区，不是今天荆州市下辖的江陵县。",
+    "examPoint": "地理/古今地名/都城与名城",
+    "difficulty": 2,
+    "map": {
+      "focus": { "center": [115.5, 32.5], "zoom": 2.2 },
+      "highlight": [
+        { "kind": "settlement", "ref": "prc:南京", "role": "context", "label": "金陵—今南京" },
+        { "kind": "settlement", "ref": "prc:杭州", "role": "context", "label": "临安—今杭州" },
+        { "kind": "settlement", "ref": "prc:荆州", "role": "context", "label": "江陵—今荆州" },
+        { "kind": "settlement", "ref": "prc:开封", "role": "context", "label": "北宋东京—今开封" },
+        { "kind": "settlement", "ref": "prc:洛阳", "role": "context", "label": "北宋西京—今洛阳" }
+      ]
+    },
+    "sources": [
+      {
+        "kind": "official",
+        "title": "南京市“南京与台湾”网站《南京历史沿革》（2021-08-24）",
+        "loc": "检索“于石头城筑金陵邑”",
+        "url": "https://tb.nanjing.gov.cn/njjj/lsyg/",
+        "note": "南京市台办网站：金陵之名源于楚威王筑金陵邑",
+        "checked": "2026-12-10"
+      },
+      {
+        "w": "songshi",
+        "loc": "卷88 地理志四 两浙路 临安府；检索“大都督府”",
+        "url": "https://zh.wikisource.org/wiki/宋史/卷088",
+        "note": "临安府原为杭州",
+        "checked": "2026-12-10"
+      },
+      {
+        "w": "songshi",
+        "loc": "卷85 地理志一 京城、京西北路 河南府；检索“汴之開封也”“晉之舊爲西京”",
+        "url": "https://zh.wikisource.org/wiki/宋史/卷085",
+        "note": "东京为开封；河南府（洛阳）为西京",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "media",
+        "title": "洛阳网《河洛地理：寻迹洛阳十三朝 后唐》（2024-05-28）",
+        "loc": "检索“洛阳是北宋西京”",
+        "url": "https://news.lyd.com.cn/system/2024/05/28/032454607.shtml",
+        "note": "洛阳网：洛阳为北宋西京",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "荆州市文化和旅游局《荆州，一座传奇的城市》（2023-04-19）",
+        "loc": "检索“古时又称”“是春秋战国时楚国”",
+        "url": "http://wlj.jingzhou.gov.cn/xxdt/dtyw/202304/t20230419_828538.shtml",
+        "note": "荆州市文旅局：荆州古称江陵，是楚国都城所在地",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "荆州市民政局《亘古荆州焕异彩》（2024-01-19）",
+        "loc": "检索“国务院确定荆州所”“江陵县人民政府”",
+        "url": "http://mzj.jingzhou.gov.cn/ztzl/qgdecdmpc/202401/t20240119_900631.shtml",
+        "note": "荆州市民政局：古江陵即今荆州区，另有江陵县",
+        "checked": "2026-12-10"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "geo-038",
+    "module": "geo",
+    "type": "card",
+    "stem": "湖南与湖北：省名、简称与分界之湖",
+    "explanation": "湖南在长江中游，全省大部分地区位于洞庭湖南面，因此叫湖南；省内最大的河流湘江贯穿全境，所以简称“湘”，省会长沙，全省主要由湘、资、沅、澧四大水系覆盖。湖北同在长江中游，位于洞庭湖北面，因此叫湖北，简称“鄂”，省会武汉。",
+    "trap": "两省省名里的“湖”都是洞庭湖。湖南简称“湘”来自湘江，湖北简称“鄂”，不要对调。湖南省政府的说法是“大部分区域”在洞庭湖以南，并不是全省都在湖的南边。",
+    "examPoint": "地理/行政区划/省级简称",
+    "difficulty": 1,
+    "map": {
+      "focus": { "center": [112.5, 29.5], "zoom": 2.8 },
+      "highlight": [
+        { "kind": "label", "ref": "洞庭", "role": "answer", "label": "洞庭湖：湖南、湖北以它得名" },
+        { "kind": "province", "ref": 430000, "role": "context", "label": "湖南：洞庭湖以南，简称湘" },
+        { "kind": "province", "ref": 420000, "role": "context", "label": "湖北：洞庭湖以北，简称鄂" },
+        { "kind": "label", "ref": "湘水", "role": "context" },
+        { "kind": "settlement", "ref": "prc:长沙", "role": "context" },
+        { "kind": "settlement", "ref": "prc:武汉", "role": "context" }
+      ]
+    },
+    "sources": [
+      {
+        "kind": "official",
+        "title": "湖南省人民政府门户网站《省情介绍》（2026-03-24）",
+        "loc": "检索“湖南省位于我国中”“因大部分区域处于”",
+        "url": "http://www.hunan.gov.cn/hnszf/jxxx/hngk/sqjs/202003/t20200319_4976917.html",
+        "note": "湖南省政府：省名来自地处洞庭湖以南，简称湘源于湘江，省会长沙，四大水系",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "湖北省统计局《湖北省情概况》（2014-09-11）",
+        "loc": "检索“湖北位于中国中部”“省会武汉”",
+        "url": "http://tjj.hubei.gov.cn/ztzl/wqzl/tjkf/hbsq/201910/t20191025_21172.shtml",
+        "note": "湖北省统计局：省名来自地处洞庭湖以北，简称鄂，省会武汉",
+        "checked": "2026-12-10"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "geo-039",
+    "module": "geo",
+    "type": "card",
+    "stem": "河南与河北：省名、简称与得名",
+    "explanation": "河南的大部分地区在黄河南面，因而得名；古代属豫州，所以简称“豫”，又因豫州处在九州中央，也称中州、中原，省会郑州。河北在黄河下游北面，因而得名；它古属冀州，简称“冀”，省会石家庄；战国时这里大部分属赵国和燕国，所以又称燕赵之地。",
+    "trap": "两省名字里的“河”都是黄河，不是海河或淮河。官方说法是河南“大部分地区”在黄河以南，不是全省都在南岸。简称不要对调：河南是“豫”，河北是“冀”。",
+    "examPoint": "地理/行政区划/省级简称",
+    "difficulty": 1,
+    "map": {
+      "focus": { "center": [114.5, 36.5], "zoom": 2.5 },
+      "highlight": [
+        { "kind": "label", "ref": "黄河", "role": "answer", "label": "黄河：河南、河北以它得名" },
+        { "kind": "province", "ref": 410000, "role": "context", "label": "河南：简称豫" },
+        { "kind": "province", "ref": 130000, "role": "context", "label": "河北：简称冀" },
+        { "kind": "settlement", "ref": "prc:郑州", "role": "context" },
+        { "kind": "settlement", "ref": "prc:石家庄", "role": "context" }
+      ]
+    },
+    "sources": [
+      {
+        "kind": "official",
+        "title": "国务院侨务办公室网站《河南省省情概况》（2009-09-23）",
+        "loc": "检索“因大部分地区在黄”“因古时为豫州”",
+        "url": "https://www.gqb.gov.cn/news/2009/0923/15831.shtml",
+        "note": "国务院侨办网站：河南得名、简称豫、又称中州中原、省会郑州",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "media",
+        "title": "中国新闻网《河北简称“冀”代称“燕赵”与大禹治水有关》（2003-09-16）",
+        "loc": "检索“是因为它位于中国”“中头一个就是冀州”",
+        "url": "https://www.chinanews.com.cn/n/2003-09-16/26/347180.html",
+        "note": "中国新闻网：河北因在黄河下游以北得名，属古冀州，简称冀",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "河北省人民政府网《河北概况》（2026-04-13）",
+        "loc": "检索“省会石家庄”“河北在战国时期大”",
+        "url": "http://www.hebei.gov.cn/columns/2287a951-8b80-47c8-be3a-ab7983ba5fd0/index.html",
+        "note": "河北省政府：简称冀、省会石家庄，战国时多属赵、燕，称燕赵之地",
+        "checked": "2026-12-10"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "geo-040",
+    "module": "geo",
+    "type": "card",
+    "stem": "山西与山东：名称中的“山”与简称",
+    "explanation": "山西位于太行山以西，因而得名；春秋战国时是晋国的地方，简称“晋”，韩、赵、魏三家分晋后又称“三晋”，古时也叫河东。“山东”起初是个地理范围，指崤山、华山或太行山以东的黄河流域；金大定八年（1168）设山东东、西两路，开始用作政区名，清初设山东省后才成为本省专名；因周公旦受封于鲁，简称“鲁”。",
+    "trap": "山西的“山”指太行山；山东省政府对“山东”之“山”的说法是崤山、华山或太行山，不只太行山。“山东”用作政区名始于金代，而不是明洪武元年设山东行中书省时。两省简称分别来自先秦的晋国和鲁国。",
+    "examPoint": "地理/行政区划/省名由来",
+    "difficulty": 2,
+    "map": {
+      "focus": { "center": [114.5, 36.0], "zoom": 2.4 },
+      "highlight": [
+        { "kind": "label", "ref": "太行山", "role": "answer", "label": "太行山：山西在其西" },
+        { "kind": "province", "ref": 140000, "role": "context", "label": "山西：简称晋" },
+        { "kind": "province", "ref": 370000, "role": "context", "label": "山东：简称鲁" },
+        { "kind": "gazetteer", "ref": "崤山", "role": "context" },
+        { "kind": "gazetteer", "ref": "华山", "role": "context" }
+      ]
+    },
+    "sources": [
+      {
+        "kind": "official",
+        "title": "山西省人民政府网《省情概貌》（2020-07-24）",
+        "loc": "检索“因地属太行山以西”“春秋战国时期属晋”",
+        "url": "https://www.shanxi.gov.cn/zjsx/zlssx/sqgk/202007/t20200724_6045048.shtml",
+        "note": "山西省政府：因在太行山以西得名，简称晋，又称三晋",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "山西省人民政府网《走进山西》",
+        "loc": "检索“因居太行山之西而”“古称河东”",
+        "url": "https://www.shanxi.gov.cn/zjsx/",
+        "note": "山西省政府：因居太行山西得名，古称河东",
+        "checked": "2026-12-10"
+      },
+      {
+        "kind": "official",
+        "title": "山东省人民政府网《山东概况》（2024-02-18）",
+        "loc": "检索“主要指崤山”“金大定八年”",
+        "url": "http://m.shandong.gov.cn/art/2024/2/18/art_97863_261076.html",
+        "note": "山东省政府：“山东”原指崤山、华山或太行山以东；1168年始为政区名；明设行中书省，清初成为省名；简称鲁的来历",
+        "checked": "2026-12-10"
+      }
+    ],
+    "verified": true
+  }
+]

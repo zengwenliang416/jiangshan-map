@@ -1,0 +1,232 @@
+{
+ "lines": [
+  {
+   "line": "tang",
+   "source": "唐朝帝系校对稿（2026年12月），对照《新唐书》本纪（卷四、卷五、卷十）、《资治通鉴》卷二〇三与卷二六二、《旧唐书》卷二十下",
+   "nodes": [
+    {
+     "year": 618,
+     "name": "李渊",
+     "restoration": false
+    },
+    {
+     "year": 626,
+     "name": "李世民",
+     "restoration": false
+    },
+    {
+     "year": 649,
+     "name": "李治",
+     "restoration": false
+    },
+    {
+     "year": 684,
+     "name": "李显",
+     "restoration": false
+    },
+    {
+     "year": 684,
+     "name": "李旦",
+     "restoration": false
+    },
+    {
+     "year": 690,
+     "name": "武曌",
+     "restoration": false
+    },
+    {
+     "year": 705,
+     "name": "李显",
+     "restoration": true
+    },
+    {
+     "year": 710,
+     "name": "李重茂",
+     "restoration": false
+    },
+    {
+     "year": 710,
+     "name": "李旦",
+     "restoration": true
+    },
+    {
+     "year": 712,
+     "name": "李隆基",
+     "restoration": false
+    },
+    {
+     "year": 756,
+     "name": "李亨",
+     "restoration": false
+    },
+    {
+     "year": 762,
+     "name": "李豫",
+     "restoration": false
+    },
+    {
+     "year": 779,
+     "name": "李适",
+     "restoration": false
+    },
+    {
+     "year": 805,
+     "name": "李诵",
+     "restoration": false
+    },
+    {
+     "year": 805,
+     "name": "李纯",
+     "restoration": false
+    },
+    {
+     "year": 820,
+     "name": "李恒",
+     "restoration": false
+    },
+    {
+     "year": 824,
+     "name": "李湛",
+     "restoration": false
+    },
+    {
+     "year": 827,
+     "name": "李昂",
+     "restoration": false
+    },
+    {
+     "year": 840,
+     "name": "李炎",
+     "restoration": false
+    },
+    {
+     "year": 846,
+     "name": "李忱",
+     "restoration": false
+    },
+    {
+     "year": 859,
+     "name": "李漼",
+     "restoration": false
+    },
+    {
+     "year": 873,
+     "name": "李儇",
+     "restoration": false
+    },
+    {
+     "year": 888,
+     "name": "李晔",
+     "restoration": false
+    },
+    {
+     "year": 900,
+     "name": "李裕",
+     "restoration": false
+    },
+    {
+     "year": 901,
+     "name": "李晔",
+     "restoration": true
+    },
+    {
+     "year": 904,
+     "name": "李柷",
+     "restoration": false
+    }
+   ]
+  }
+ ],
+ "shortReigns": [
+  {
+   "line": "tang",
+   "year": 710,
+   "name": "李重茂",
+   "source": "《新唐书》卷5 睿宗纪；《资治通鉴》卷209 景龙四年六月"
+  },
+  {
+   "line": "tang",
+   "year": 805,
+   "name": "李诵",
+   "source": "《新唐书》卷7 顺宗纪"
+  },
+  {
+   "line": "tang",
+   "year": 900,
+   "name": "李裕",
+   "source": "《资治通鉴》卷262 光化三年十一月"
+  },
+  {
+   "line": "nansong",
+   "year": 1129,
+   "name": "赵旉",
+   "source": "《宋史》卷25 高宗纪二 建炎三年；卷246 元懿太子传"
+  },
+  {
+   "line": "jin",
+   "year": 1234,
+   "name": "完颜承麟",
+   "source": "《金史》卷18 哀宗纪下 天兴三年正月"
+  },
+  {
+   "line": "beiwei",
+   "year": 528,
+   "name": "元姑娘",
+   "source": "《魏书》卷9 肃宗纪 武泰元年二月"
+  },
+  {
+   "line": "ming",
+   "year": 1620,
+   "name": "朱常洛",
+   "source": "《明史》卷21 光宗纪"
+  },
+  {
+   "line": "xihan",
+   "year": -74,
+   "name": "刘贺",
+   "source": "《汉书》卷68 霍光传"
+  },
+  {
+   "line": "yuan",
+   "year": 1329,
+   "name": "和世㻋",
+   "source": "《元史》卷31 明宗纪"
+  },
+  {
+   "line": "yuan",
+   "year": 1332,
+   "name": "懿璘质班",
+   "source": "《元史》卷37 宁宗纪"
+  },
+  {
+   "line": "beiliao",
+   "year": 1122,
+   "name": "耶律淳",
+   "source": "《辽史》卷30 天祚皇帝纪四 保大二年"
+  },
+  {
+   "line": "beiliao",
+   "year": 1122,
+   "name": "萧普贤女",
+   "source": "《辽史》卷30 天祚皇帝纪四（德妃为皇太后，称制，改元德兴）"
+  },
+  {
+   "line": "beiwei",
+   "year": 529,
+   "name": "元颢",
+   "source": "《资治通鉴》卷153 中大通元年"
+  },
+  {
+   "line": "liang",
+   "year": 548,
+   "name": "萧正德",
+   "source": "《资治通鉴》卷161 太清二年十一月"
+  },
+  {
+   "line": "houjing-han",
+   "year": 551,
+   "name": "侯景",
+   "source": "《资治通鉴》卷164 大宝二年十一月"
+  }
+ ]
+}
