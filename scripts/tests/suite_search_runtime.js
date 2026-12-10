@@ -682,8 +682,8 @@ async function runSearchRuntimeSuite(ctx) {
 
         // 4d. Anti-wrapper guard (<script id="atlas-wrapper-guard"> in index.html):
         //     hard-blocks unauthorized mini-program <web-view> shells and non-embed cross-origin
-        //     iframes, shows a provenance banner on unofficial mirrors, and allows normal social
-        //     browsers (WeChat chat, etc.), same-origin iframes, and official ?embed=1 embeds.
+        //     iframes, and allows normal social browsers (WeChat chat, etc.), same-origin iframes,
+        //     and ?embed=1 embeds.
         {
           const indexHtmlText = require('fs').readFileSync(path.join(ROOT, 'index.html'), 'utf8');
           const guardMatch = indexHtmlText.match(
@@ -814,13 +814,6 @@ async function runSearchRuntimeSuite(ctx) {
             'Cross-origin iframe without ?embed=1 must hard-block'
           );
 
-          // P1: Unofficial mirror hostname provenance banner
-          expectVerdict(
-            { ...baseEnv, hostname: 'copycat-atlas.example.com' },
-            { kind: 'mirror', mode: 'banner' },
-            'Unofficial mirror domain must trigger non-dismissible provenance banner'
-          );
-
           // Canonical URL builder strips embed params while preserving deep-link state
           assert.strictEqual(
             guard.buildOfficialUrl('?embed=1&year=741&from=618&to=907&lock=1&autoplay=1'),
@@ -841,7 +834,6 @@ async function runSearchRuntimeSuite(ctx) {
           assert(guardSandbox.atlasApp && guardSandbox.atlasApp.__guardBlocked === true, 'Hard block must seed window.atlasApp sentinel to prevent controller boot');
           assert(classSet.has('is-wrapper-blocked'), 'Late block must add is-wrapper-blocked to <html>');
 
-          // Mirror hostname must queue a __ATLAS_MIXINS wrapper that canonicalizes _embedOpenUrl
           const mirrorSandbox = {
             URLSearchParams,
             navigator: { userAgent: 'Mozilla/5.0 Safari/604.1' },
@@ -857,7 +849,8 @@ async function runSearchRuntimeSuite(ctx) {
           mirrorSandbox.self = mirrorSandbox;
           mirrorSandbox.top = mirrorSandbox;
           vm.runInNewContext(guardMatch[1], mirrorSandbox, { filename: 'atlas-wrapper-guard-mirror' });
-          assert(Array.isArray(mirrorSandbox.__ATLAS_MIXINS) && mirrorSandbox.__ATLAS_MIXINS.length === 1, 'Unofficial mirror must register __ATLAS_MIXINS _embedOpenUrl canonicalizer');
+          assert.strictEqual(mirrorSandbox.__ATLAS_WRAPPER_GUARD.applyGuard(), null, 'A standalone deployment on another host must not activate the wrapper guard');
+          assert(Array.isArray(mirrorSandbox.__ATLAS_MIXINS) && mirrorSandbox.__ATLAS_MIXINS.length === 1, 'The embed open-link on other hosts must still point to the canonical atlas');
           function FakeCtrl() {}
           FakeCtrl.prototype._embedOpenUrl = () => 'https://fake-mirror.example.com/jiangshan-map/?year=1104&trace=101.778,36.617';
           mirrorSandbox.__ATLAS_MIXINS[0](FakeCtrl);

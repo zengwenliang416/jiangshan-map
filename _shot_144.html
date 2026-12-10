@@ -5,9 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <script id="atlas-wrapper-guard">
     // Anti-wrapper guard: hard-blocks unauthorized mini-program <web-view> shells and non-embed
-    // cross-origin iframes before heavy atlas assets download; adds a non-dismissible provenance
-    // bar on unofficial mirror hosts. Normal social in-app browsers (WeChat chat, Xiaohongshu,
-    // Zhihu, etc.), same-origin iframes (topics/*.html), and official ?embed=1 embeds are allowed.
+    // cross-origin iframes before heavy atlas assets download. Normal social in-app browsers
+    // (WeChat chat, Xiaohongshu, Zhihu, etc.), same-origin iframes, and ?embed=1 embeds are allowed.
     (function () {
       var OFFICIAL_ORIGIN = 'https://deanchen.me/jiangshan-map/';
       var OFFICIAL_HOSTS = {
@@ -58,9 +57,6 @@
         }
         if (Boolean(e.inIframe) && !e.sameOriginTop && !EMBED_PARAM_RE.test(search)) {
           return { kind: 'iframe', mode: 'block' };
-        }
-        if (!isOfficialHost(e.hostname, e.protocol)) {
-          return { kind: 'mirror', mode: 'banner' };
         }
         return null;
       }
@@ -157,9 +153,6 @@
             openBtn: '前往官方网址打开',
             miniHint: '复制后请粘贴到手机浏览器（Safari / Chrome）打开',
             iframeHint: '博客、Notion 或课程站如需合法嵌入地图，请在链接中添加 ?embed=1 参数',
-            mirrorMsg: '第三方部署或镜像站点 · 《江山时序》唯一免费官方站：deanchen.me/jiangshan-map（切勿向第三方付费）',
-            mirrorOpen: '访问官网',
-            mirrorCopy: '复制链接',
           },
           'zh-tw': {
             seal: '江山時序',
@@ -172,9 +165,6 @@
             openBtn: '前往官方網址開啟',
             miniHint: '複製後請貼上到手機瀏覽器（Safari / Chrome）開啟',
             iframeHint: '部落格、Notion 或課程站如需合法嵌入地圖，請在連結中加入 ?embed=1 參數',
-            mirrorMsg: '第三方部署或鏡像站點 · 《江山時序》唯一免費官方站：deanchen.me/jiangshan-map（切勿向第三方付費）',
-            mirrorOpen: '造訪官網',
-            mirrorCopy: '複製連結',
           },
           en: {
             seal: 'Jiangshan Atlas',
@@ -187,17 +177,11 @@
             openBtn: 'Open Official Site',
             miniHint: 'Paste the copied URL into Safari, Chrome, or your system browser',
             iframeHint: 'Embedding in a blog, Notion page, or course site? Add ?embed=1 to the iframe URL.',
-            mirrorMsg: 'Third-party mirror · Official free site: deanchen.me/jiangshan-map (never pay third parties)',
-            mirrorOpen: 'Official Site',
-            mirrorCopy: 'Copy URL',
           },
         }[loc];
 
         if (verdict.mode === 'block') {
           if (document.getElementById('wrapper-guard-overlay')) return;
-          var existingBanner = document.getElementById('official-source-banner');
-          if (existingBanner && existingBanner.parentNode) existingBanner.parentNode.removeChild(existingBanner);
-          document.documentElement.classList.remove('has-mirror-banner');
           document.documentElement.classList.add('is-wrapper-blocked');
           if (window.atlasApp && typeof window.atlasApp.stopAutoplay === 'function') {
             try { window.atlasApp.stopAutoplay(); } catch (_) {}
@@ -258,49 +242,12 @@
           document.body.appendChild(overlay);
           return;
         }
-
-        if (verdict.mode === 'banner') {
-          if (document.getElementById('official-source-banner') || document.getElementById('wrapper-guard-overlay')) return;
-          document.documentElement.classList.add('has-mirror-banner');
-          var bar = document.createElement('div');
-          bar.id = 'official-source-banner';
-          bar.setAttribute('role', 'region');
-          bar.setAttribute('aria-label', copy.seal);
-
-          var msg = document.createElement('span');
-          msg.className = 'mirror-banner-text';
-          msg.textContent = copy.mirrorMsg;
-          bar.appendChild(msg);
-
-          var barActions = document.createElement('span');
-          barActions.className = 'mirror-banner-actions';
-
-          var go = document.createElement('a');
-          go.className = 'mirror-banner-btn mirror-banner-primary';
-          go.href = officialUrl;
-          go.target = '_blank';
-          go.rel = 'noopener';
-          go.textContent = copy.mirrorOpen;
-          barActions.appendChild(go);
-
-          var cp = document.createElement('button');
-          cp.type = 'button';
-          cp.className = 'mirror-banner-btn';
-          cp.textContent = copy.mirrorCopy;
-          cp.addEventListener('click', function () {
-            copyText(officialUrl, cp, copy.copied, copy.mirrorCopy);
-          });
-          barActions.appendChild(cp);
-
-          bar.appendChild(barActions);
-          document.body.insertBefore(bar, document.body.firstChild);
-        }
       }
 
       function applyGuard() {
-        var verdict = detectWrapperContext(snapshotEnv());
-        if (!verdict) return null;
-        if (verdict.kind === 'mirror') {
+        var env = snapshotEnv();
+        var verdict = detectWrapperContext(env);
+        if (!verdict && !isOfficialHost(env.hostname, env.protocol)) {
           window.__ATLAS_OFFICIAL_ORIGIN = OFFICIAL_ORIGIN;
           window.__ATLAS_MIXINS = window.__ATLAS_MIXINS || [];
           if (!window.__ATLAS_MIRROR_MIXIN_ADDED) {
@@ -316,6 +263,7 @@
             });
           }
         }
+        if (!verdict) return null;
         if (verdict.mode === 'block') {
           window.__ATLAS_GUARD_BLOCKED = verdict.kind;
           if (!window.atlasApp) window.atlasApp = { __guardBlocked: true };
@@ -401,7 +349,7 @@
     })();
   </script>
   <title>江山时序 · 中国历史地图时间轴（战国至现代历代疆域、州郡政区与古今地名沿革）</title>
-  <link rel="stylesheet" href="css/style.css?v=8253885a" />
+  <link rel="stylesheet" href="css/style.css?v=c52c19a1" />
   <script defer src="js/china_geo_data.js?v=aa50363b"></script>
   <script defer src="js/atlas_boot.js?v=e76e4c48"></script>
   <script defer src="js/map_data.js?v=fe6f2589"></script>
